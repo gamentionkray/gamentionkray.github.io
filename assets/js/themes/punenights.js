@@ -146,7 +146,7 @@ void main(){
 })();
 /* ---------- the flight: every scene opens inside the depth of the one before ---------- */
 (()=>{
- const reel=$('.reel'),view=$('.lens canvas'),shots=$$('.place');if(reduced||!reel)return;
+ const reel=$('.reel'),view=$('.lens canvas'),shots=$$('.reel .place');if(reduced||!reel)return;
  const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
  const FS=`precision highp float;uniform sampler2D A,ZA,B,ZB;uniform vec2 res,look,ca,cb;uniform float u,t,time;
 vec2 fit(vec2 f,vec2 c){float ra=res.x/res.y,ri=1.7778;vec2 s=ra<ri?vec2(ra/ri,1.):vec2(1.,ri/ra);return (1.-s)*vec2(c.x,.5)+f*s;}
