@@ -15,19 +15,19 @@
   "interaction": "One quiet column. Projects open in place, and focus mode hides everything else."
  },
  {
-  "slug": "grandpuneauto",
-  "name": "Grand Pune Auto",
+  "slug": "punenights",
+  "name": "Pune Nights",
   "category": "New",
-  "description": "An open-world game parody where the auto is a rickshaw. Missions, a radio, cheat codes and hidden chai.",
+  "description": "Pune as an open-world game. Drive an auto, pick missions on the map, tune the radio and hunt for secrets.",
   "bg": "#15122e",
   "fg": "#ffffff",
   "accent": "#ffb0c8",
   "font": "sans",
   "layout": "open-world",
   "projects": "open-world",
-  "file": "grandpuneauto.html",
+  "file": "punenights.html",
   "new": true,
-  "interaction": "An open-world game parody where the auto is a rickshaw. Missions, a radio, cheat codes and hidden chai."
+  "interaction": "Pune as an open-world game. Drive an auto, pick missions on the map, tune the radio and hunt for secrets."
  },
  {
   "slug": "timemachine",
