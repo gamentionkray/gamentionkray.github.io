@@ -13,7 +13,8 @@ for(const t of themes){
  assert.equal((html.match(/<h1[ >]/g)||[]).length,1,`${t.file}: heading hierarchy`);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(ids.length,new Set(ids).size,`${t.file}: duplicate IDs`);
- for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+ for(let [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+  if(url.startsWith('assets/')){assert(/\?v=[0-9a-f]{8}$/.test(url),`${t.file}: unversioned ${url}`);url=url.split('?')[0];}
   if(url.startsWith('#'))assert(ids.includes(url.slice(1)),`${t.file}: broken anchor ${url}`);
   else if(!/^[a-z]+:/i.test(url))assert(fs.existsSync(path.join(root,url)),`${t.file}: missing local asset ${url}`);
  }

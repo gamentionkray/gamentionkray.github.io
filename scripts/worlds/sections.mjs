@@ -3,7 +3,7 @@ export default h=>{
  const {p,e,all,pad,stack,intro,about,resume,image,name,bar,button,contact,visit}=h;
  const jobs=p.experience,groups=Object.entries(p.skills);
  const short=c=>c.replace(/ (Pvt\. )?Ltd\./,'');
- const years=d=>d.replace(/[A-Z][a-z]{2} /g,'');
+ const years=d=>d.replace(/[A-Z][a-z]{2} /g,'').replace(/^(\d{4}) – \1$/,'$1');
  const pts=(j,cl='')=>`<ul class="${cl}">${all(j.points,s=>`<li>${e(s)}</li>`)}</ul>`;
  const usedAt=list=>jobs.filter(j=>j.stack.some(s=>list.includes(s))).map(j=>short(j.company)).filter((c,i,a)=>a.indexOf(c)===i);
  const sec=(id,title,body,cl='')=>`<section id="${id}" class="${cl}"><h2>${title}</h2>${body}</section>`;
@@ -17,7 +17,7 @@ export default h=>{
   +sec('skills','Toolkit',`<p class="prose">${all(groups,([k,v])=>`<span><b>${e(k)}</b> ${v.map(e).join(', ')}. </span>`)}</p>`)
   +sec('education','Education',`<p class="prose">${deg(x=>`<span><b>${e(x.degree)}</b>, ${e(x.school)}, ${e(x.dates)}, ${e(x.score)}. </span>`)}</p><details class="line"><summary><span>${p.certifications.length}</span><span>Certifications</span></summary><ul>${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></details>`),
 
- nordic:()=>sec('experience','The trail so far',`<div class="trail"><svg viewBox="0 0 200 1500" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0C190 90 190 200 100 300S10 510 100 600 190 810 100 900 10 1110 100 1200 190 1410 100 1500"/></svg>${all(jobs,(j,i)=>`<article class="hut"><i aria-hidden="true"><svg viewBox="0 0 60 50"><path d="M8 48V24L30 6l22 18v24z"/><rect x="24" y="30" width="12" height="18"/></svg></i><div><p class="when">${e(j.dates)}</p><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}${stack(j.stack)}</div></article>`)}</div>`)
+ nordic:()=>sec('experience','The trail so far',`<div class="trail">${all(jobs,(j,i)=>`<article class="hut">${i<jobs.length-1?`<svg class="path" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0C${i%2?10:190} 30 ${i%2?10:190} 70 100 100"/></svg>`:''}<i aria-hidden="true"><svg viewBox="0 0 60 50"><path d="M8 48V24L30 6l22 18v24z"/><rect x="24" y="30" width="12" height="18"/></svg></i><div><p class="when">${e(j.dates)}</p><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}${stack(j.stack)}</div></article>`)}</div>`)
   +sec('skills','On the workshop wall',`<div class="wall">${all(groups,([k,v])=>`<div class="rail"><h3>${e(k)}</h3><ul>${all(v,s=>`<li>${e(s)}</li>`)}</ul></div>`)}</div>`)
   +sec('education','Studies',`<div class="prints">${deg((x,i)=>`<figure class="pr${i}"><div aria-hidden="true"></div><figcaption><h3>${e(x.degree)}</h3><p>${e(x.school)}</p><p>${e(x.dates)}<br>${e(x.score)}</p></figcaption></figure>`)}<div class="books"><h3>Courses along the way</h3><ul>${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></div></div>`),
 
@@ -48,7 +48,7 @@ export default h=>{
   <section id="projects" class="projects"><h2>Things I built</h2><div class="pages" tabindex="0" role="group" aria-label="Project pages, scroll sideways">${all(p.projects,(x,i)=>`<article class="work pg" id="project-${x.id}"><svg class="dood" viewBox="0 0 88 76" aria-hidden="true">${doodles[i]}</svg><p class="work-meta">${e(x.category)}</p><h3>${e(x.name)}</h3><p class="subtitle">${e(x.subtitle)}</p><p>${e(x.description)}</p><p class="ps">P.S. ${e(x.detail)}</p>${stack(x.stack)}${visit(x)}<b class="pn">${i+1}</b></article>`)}</div></section>
   <section class="pg note">${about()}</section>
   <section id="experience" class="diary pg"><h2>Dear diary,</h2>${all(jobs,j=>`<article class="day"><p class="when">${e(j.dates)}</p><div><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}<p class="with">with ${j.stack.map(e).join(', ')}</p></div></article>`)}</section>
-  <section id="skills" class="map"><h2>What’s in my head</h2><div class="mind"><b class="me">me</b>${all(groups,([k,v],i)=>`<div class="branch b${i}"><h3>${e(k)}</h3><ul>${all(v,s=>`<li>${e(s)}</li>`)}</ul></div>`)}</div></section>
+  <section id="skills" class="map"><h2>What’s in my head</h2><div class="mind"><svg class="spokes" aria-hidden="true"></svg><b class="me">me</b>${all(groups,([k,v],i)=>`<div class="branch b${i}"><h3>${e(k)}</h3><ul>${all(v,s=>`<li>${e(s)}</li>`)}</ul></div>`)}</div></section>
   <section id="education" class="exam pg"><h2>Answer sheets</h2>${deg(x=>`<div class="ans"><div><h3>${e(x.degree)}</h3><p>${e(x.school)}</p><p>${e(x.dates)}</p></div><b class="mark">${e(x.score)}</b></div>`)}<h3>Certificates</h3><ul class="ticks">${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></section>
   ${contact('Pass me a note')}</main>`;}
  };
