@@ -1,6 +1,6 @@
 [
  {
-  "slug": "index",
+  "slug": "minimal",
   "name": "Minimal",
   "category": "Modern",
   "description": "One quiet column. Projects open in place, and focus mode hides everything else.",
@@ -10,7 +10,7 @@
   "font": "sans",
   "layout": "intro",
   "projects": "list",
-  "file": "index.html",
+  "file": "minimal.html",
   "new": false,
   "interaction": "One quiet column. Projects open in place, and focus mode hides everything else."
  },

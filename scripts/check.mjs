@@ -39,6 +39,11 @@ for(const t of themes){
  const css=path.join(root,`assets/css/themes/${t.slug}.css`);assert(fs.existsSync(css),`${t.file}: stylesheet missing`);
  for(const [,u] of fs.readFileSync(css,'utf8').matchAll(/url\(['"]?(\.\.[^'")]+)/g))assert(fs.existsSync(path.join(path.dirname(css),u)),`${t.slug}.css: missing ${u}`);
 }
+// Home page: a choice of every theme, never a theme itself.
+const front=fs.readFileSync(path.join(root,'index.html'),'utf8');
+for(const t of themes)assert(front.includes(`href="${t.file}"`),`index.html: missing ${t.file}`);
+assert(!themes.some(t=>t.file==='index.html'),'index.html must stay the chooser');
+for(const f of fs.readdirSync(root).filter(f=>f.endsWith('.html')))assert(!/pulse-widget|pulse\.hire\.rest/.test(fs.readFileSync(path.join(root,f),'utf8')),`${f}: Pulse widget must stay removed`);
 const picker=fs.readFileSync(path.join(root,'assets/js/template-switcher.js'),'utf8');
 assert(picker.includes('attachShadow'),'Picker styles must stay isolated');
 assert(!picker.includes('iframe'),'Picker must not recursively load whole themed pages');

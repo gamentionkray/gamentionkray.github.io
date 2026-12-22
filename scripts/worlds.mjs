@@ -19,7 +19,7 @@ export function createWorlds(p){
  const about=()=>`<p class="about">${e(p.about)}</p>`;
  const resume=(text='Download résumé ↓')=>`<a class="link resume" href="resume.pdf" download="krishna-thorat-resume.pdf">${text}</a>`;
  const links=(l=['Work','Career','Toolkit','Contact'])=>all(['projects','experience','skills','contact'],(id,i)=>`<a href="#${id}">${l[i]}</a>`);
- const bar=(brand,extra='',l)=>`<nav class="world-nav" aria-label="Portfolio navigation"><a class="brand" href="#main">${brand}</a><div>${links(l)}</div>${extra}<a class="theme-fallback" href="themes.html">Themes</a></nav>`;
+ const bar=(brand,extra='',l)=>`<nav class="world-nav" aria-label="Portfolio navigation"><a class="brand" href="#main">${brand}</a><div>${links(l)}</div>${extra}<a class="theme-fallback" href="index.html">Themes</a></nav>`;
  const stack=a=>`<ul class="stack">${all(a,s=>`<li>${e(s)}</li>`)}</ul>`;
  const visit=x=>x.url?`<a class="link visit" href="${x.url}" target="_blank" rel="noopener">Visit ${e(x.name)} ↗</a>`:'';
  const facts=x=>`<p class="desc">${e(x.description)}</p><p class="detail">${e(x.detail)}</p>${stack(x.stack)}${visit(x)}`;
