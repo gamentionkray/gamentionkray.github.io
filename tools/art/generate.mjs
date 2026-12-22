@@ -44,7 +44,13 @@ async function make(j) {
 }
 const jobs = JSON.parse(fs.readFileSync(opt('jobs') || path.join(home, 'jobs.json'))).filter(j => only.length ? only.includes(j.name) : true).filter(j => args.includes('--again') || !versions(j.name).length);
 let failed = 0;
-await Promise.all(Array.from({length: +opt('at-once', 10)}, async () => { while (jobs.length) { const j = jobs.shift(); try { console.log(await make(j)); } catch (e) { failed++; console.log(`FAILED ${j.name}: ${e.message}`); } } }));
+// A job waits until every picture it refers to has been made.
+const ready = j => (j.refs || []).every(f => fs.existsSync(path.join(home, f)) || fs.existsSync(path.join(root, f)));
+while (jobs.some(ready)) {
+  const wave = jobs.filter(ready); for (const j of wave) jobs.splice(jobs.indexOf(j), 1);
+  await Promise.all(Array.from({length: +opt('at-once', 10)}, async () => { while (wave.length) { const j = wave.shift(); try { console.log(theme, await make(j)); } catch (e) { failed++; console.log(`FAILED ${theme} ${j.name}: ${e.message}`); } } }));
+}
+for (const j of jobs) { failed++; console.log(`FAILED ${theme} ${j.name}: waits for ${j.refs}`); }
 const total = fs.readFileSync(log, 'utf8').trim().split('\n').slice(1).reduce((a, l) => a + +l.split(',')[4], 0);
 console.log(`Total so far $${total.toFixed(2)}`);
 process.exitCode = failed ? 1 : 0;

@@ -13,3 +13,8 @@ export function pic(name,{alt='',cls='',lazy=true,sizes='100vw',attrs=''}={}){
  const [w,h]=size(name+'.webp'),small=fs.existsSync(`${art}${name}-s.webp`);
  return `<img${cls?` class="${cls}"`:''} src="assets/art/${name}.webp"${small?` srcset="assets/art/${name}-s.webp ${size(name+'-s.webp')[0]}w, assets/art/${name}.webp ${w}w" sizes="${sizes}"`:''} alt="${alt}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async"${attrs?' '+attrs:''}>`;
 }
+// A painting that comes alive (assets/js/scene.js). Needs <name>-depth.webp beside it; alt light is optional.
+export function scene(name,{alt='',cls='',light='',when='',fx='',line='',move='',lazy=false,sizes='100vw'}={}){
+ const data=Object.entries({depth:`assets/art/${name}-depth.webp`,alt:light&&`assets/art/${light}.webp`,when,fx,line,move}).filter(([,v])=>v).map(([k,v])=>` data-${k}="${v}"`).join('');
+ return `<div class="scene${cls?' '+cls:''}"${data}>${pic(name,{alt,lazy,sizes})}</div>`;
+}

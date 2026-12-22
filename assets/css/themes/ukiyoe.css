@@ -18,3 +18,21 @@ footer{position:relative;margin-inline:calc(50% - 50vw);padding:4rem max(1.1rem,
 .seals{display:grid;gap:0}.sealrow{display:grid;grid-template-columns:210px 1fr;gap:1.5rem;align-items:center;border-top:1px solid var(--in);padding:1.1rem 0}.sealrow h3{margin:0;font-size:1.6rem}.sealrow ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}.sealrow li{min-width:76px;min-height:66px;display:grid;place-items:center;text-align:center;padding:.5rem .8rem;background:var(--re);color:#fff6e6;border-radius:7px 5px 9px 6px;box-shadow:inset 0 0 0 3px var(--re),inset 0 0 0 5px #fff6e6;font-weight:600;line-height:1.1;mix-blend-mode:multiply}.sealrow .neg{background:#f7efdc;color:#a5281b;box-shadow:inset 0 0 0 3px #a5281b}
 .fans{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.fan{aspect-ratio:2/1.08;clip-path:path('M0 0');clip-path:ellipse(50% 100% at 50% 100%);background:radial-gradient(ellipse 13% 24% at 50% 100%,#3b2413 98%,#0000),repeating-conic-gradient(from -90deg at 50% 100%,#1c3d5714 0 5deg,#0000 5deg 10deg),radial-gradient(ellipse 50% 100% at 50% 100%,#f7efdc 84%,var(--re) 85%);text-align:center;padding:17% 21% 0;line-height:1.3}.fan h3{font-size:1.4rem;line-height:1.1;margin-bottom:.3rem}.fan p{margin:0 auto .1rem;font-size:.95rem}.roll{margin-top:2.5rem;background:#f7efdc;border:solid #3b2413;border-width:0 18px;padding:1.6rem 2rem;box-shadow:0 8px 18px #0003}.roll h3{font-size:1.8rem;color:var(--re)}.roll ol{columns:2;column-gap:3rem;margin:0}.roll li{break-inside:avoid;margin-bottom:.4rem}
 @media(max-width:850px){.sealrow{grid-template-columns:minmax(0,1fr);gap:.6rem}.fans{grid-template-columns:1fr}.fan{aspect-ratio:auto;clip-path:none;border-radius:50%/24px;padding:2.5rem 1.6rem;background:#f7efdc;border:8px solid var(--re)}.roll ol{columns:1}}
+/* painted */
+body{background:url(../../art/ukiyoe/paper.webp?v=d800501d) 0 0/520px}
+header .scene{background:#cbbf9d}
+header .scene img{object-position:60% 60%}
+.petals i{width:26px;height:26px;border-radius:0;background:url(../../art/ukiyoe/petals.webp?v=f9674642) calc(var(--n)*20%) 0/600% 100%}
+.collection{border-image:url(../../art/ukiyoe/brocade.webp?v=86161ea3) 90 round;border-block-width:26px;background:#f7efdc url(../../art/ukiyoe/paper.webp?v=d800501d) 0 0/520px}
+.panel>img{display:block;width:calc(100% + 3.4rem);max-width:none;height:auto;margin:0 -1.7rem 1.4rem;aspect-ratio:3/2;object-fit:cover;border-bottom:2px solid #1d2b36}
+.self .portrait{filter:none;object-fit:cover}
+.scroll{background:linear-gradient(#0000 0 74px,#f7efdc 74px calc(100% - 74px),#0000 0),url(../../art/ukiyoe/brocade.webp?v=86161ea3) 0 0/230px}
+.scroll:nth-child(even){background:linear-gradient(#0000 0 74px,#f7efdc 74px calc(100% - 74px),#0000 0),linear-gradient(#a33a28,#a33a28),url(../../art/ukiyoe/brocade.webp?v=86161ea3) 0 0/230px;background-blend-mode:normal,color,normal}
+.roll{border-width:0 22px;border-image:linear-gradient(90deg,#2a180b,#7a4d28 45%,#3b2413) 1;background:url(../../art/ukiyoe/paper.webp?v=d800501d) 0 0/520px}
+.sealrow li{border-radius:9px 4px 11px 5px/5px 10px 4px 9px;box-shadow:inset 0 0 0 3px var(--re),inset 0 0 0 4.5px #fff6e6d9,inset 0 0 14px #7d1c12}
+.sealrow .neg{box-shadow:inset 0 0 0 3px #a5281b,inset 0 0 12px #a5281b30}
+.cart{background:#f7efdc url(../../art/ukiyoe/paper.webp?v=d800501d) 0 0/420px}
+.seal{border-radius:7px 3px 8px 4px;box-shadow:inset 0 0 0 2px var(--re),inset 0 0 0 3px #fff6e6b0}
+@media(min-width:851px){.fan{clip-path:none;aspect-ratio:900/545;background:url(../../art/ukiyoe/fan-1.webp?v=46bf8852) 50%/contain no-repeat;padding:11% 22% 0}.fan:nth-child(2){background-image:url(../../art/ukiyoe/fan-2.webp?v=142a98ba)}}
+@media(min-width:851px){.fans{margin-inline:-3rem;gap:.5rem}.fan{padding:9.5% 25% 0;line-height:1.2}.fan h3{font-size:1.2rem;margin-bottom:.2rem}.fan p{font-size:.84rem;margin:0}}
+@media(min-width:851px) and (max-width:1250px){.fans{grid-template-columns:minmax(0,680px);justify-content:center}}
