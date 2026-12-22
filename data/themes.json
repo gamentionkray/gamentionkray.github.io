@@ -75,6 +75,21 @@
   "interaction": "One giant marble run. Scroll to roll the ball past a toy for every project."
  },
  {
+  "slug": "spatial",
+  "name": "Spatial",
+  "category": "New",
+  "description": "Glass windows floating around you in the Sahyadri hills. Look around, grab one and move it.",
+  "bg": "#33466b",
+  "fg": "#ffffff",
+  "accent": "#cfe3ff",
+  "font": "sans",
+  "layout": "spatial",
+  "projects": "spatial",
+  "file": "spatial.html",
+  "new": true,
+  "interaction": "Glass windows floating around you in the Sahyadri hills. Look around, grab one and move it."
+ },
+ {
   "slug": "handwritten",
   "name": "Handwritten",
   "category": "New",
