@@ -115,7 +115,7 @@ const ranges={
  sun:v=>{ // dawn, noon, dusk, night
   const s=[[[247,190,150],[252,226,190],[196,120,86],[122,66,50],[88,42,36]],[[120,190,225],[226,238,232],[222,164,104],[190,120,66],[146,84,46]],[[92,52,104],[246,136,84],[158,78,66],[96,42,52],[60,26,40]],[[10,14,40],[36,42,84],[40,40,72],[24,24,50],[13,13,30]]];
   const f=v/100*3,i=Math.min(2,Math.floor(f)),t=f-i;['--sky1','--sky2','--d1','--d2','--d3'].forEach((n,k)=>body.style.setProperty(n,mix(s[i][k],s[i+1][k],t)));
-  body.style.setProperty('--sx',(8+v*.84)+'%');body.style.setProperty('--sy',(62-Math.sin(v/100*Math.PI)*50)+'%');body.style.setProperty('--stars',Math.max(0,(v-66)/34));body.classList.toggle('night',v>62);text('[data-time]',['Dawn','Midday','Dusk','Night'][Math.round(v/100*3)]);
+  [0,1,2].forEach(k=>body.style.setProperty('--l'+k,Math.max(0,Math.min(1,f-k))));body.classList.toggle('night',v>62);text('[data-time]',['Dawn','Midday','Dusk','Night'][Math.round(v/100*3)]);
  },
  depth:v=>{const list=$$('.ocean-world .work');list.forEach((w,i)=>w.classList.toggle('active-depth',i===v));list[v]?.scrollIntoView({behavior,block:'center'});text('[data-depth]',p.projects[v].name);}
 };

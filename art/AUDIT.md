@@ -141,106 +141,111 @@ Markup: `scripts/worlds/light.mjs`. Average score 2.4. 9 pictures, about $1.98.
 | Buttons ×2 | `.world-nav button .resume` | CSS | 4 | Good | Keep |  | No change |
 
 ### Underwater (`underwater`)
+Batch two, 22 December 2026: painted and wired in. Files: `assets/art/underwater`. Style: `art/underwater/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 2.4. 10 pictures, about $1.92.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Water from surface to deep | `body` | CSS gradient | 3 | Right idea, no life | Paint | 3 at 2K | To do |
-| Light rays | `.rays` | CSS | 3 | Hard edges | Paint | 1 at 2K | To do |
-| Surface waves | `.surf` | SVG | 2 | Even bumps | Refine |  | To do |
-| Fish ×5 | `.fish` | SVG | 1 | One shape in five colours; one swims over the text | Paint | 1 at 2K | To do |
+| Water from surface to deep | `body` | CSS gradient | 3 | Right idea, no life | Paint | 3 at 2K | Done |
+| Light rays | `.rays` | CSS | 3 | Hard edges | Paint | 1 at 2K | Done |
+| Surface waves | `.surf` | SVG | 2 | Even bumps | Refine |  | Done |
+| Fish ×5 | `.fish` | SVG | 1 | One shape in five colours; one swims over the text | Paint | 1 at 2K | Done |
 | Bubbles ×18 | `.bubbles i` | CSS | 3 | Nice; vary the highlights | Refine |  | To do |
-| Dive slider and marker | `.dive` | CSS | 3 | Plain dot | Combine | 1 at 1K | To do |
-| Dive line | `.line` | CSS | 3 | Make it a rope | Refine |  | To do |
-| Portholes ×7 | `.port` | CSS ring with a letter | 2 | Letters; should show each project | Combine | 2 at 2K | To do |
+| Dive slider and marker | `.dive` | CSS | 3 | Plain dot | Combine | 1 at 1K | Done |
+| Dive line | `.line` | CSS | 3 | Make it a rope | Refine |  | Done |
+| Portholes ×7 | `.port` | CSS ring with a letter | 2 | Letters; should show each project | Combine | 2 at 2K | Done |
 | Project panels ×7 | `.work` | CSS | 3 | Readable | Keep |  | No change |
-| Coral and sea bed | `.bed` | SVG | 1 | One brown curve | Paint | 1 at 4K | To do |
-| Plants ×10 | `.kelp` | SVG | 1 | Zigzag lines | Paint | 1 at 2K | To do |
+| Coral and sea bed | `.bed` | SVG | 1 | One brown curve | Paint | 1 at 4K | Done |
+| Plants ×10 | `.kelp` | SVG | 1 | Zigzag lines | Paint | 1 at 2K | Done |
 | Career and kit panels ×12 | `.job .skill-group` | CSS | 4 | Calm | Keep |  | No change |
 
 ### Desert (`desert`)
+Batch two, 22 December 2026: painted and wired in. Files: `assets/art/desert`. Style: `art/desert/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 2.4. 11 pictures, about $2.25.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Sky for four times of day ×4 | `.sky` | CSS gradient | 4 | Live colour change works well | Combine | 1 at 4K | To do |
-| Dunes ×3 | `.dunes .d1 .d2 .d3` | SVG | 2 | Flat hills with no sand | Paint | 3 at 4K | To do |
-| Tents ×2 | `.tn .tl .tp` | SVG | 2 | Triangles | Paint | 1 at 1K | To do |
-| Camels | none yet | Missing | 1 | No life in the scene | Paint | 1 at 1K | To do |
-| Cacti ×3 | `.ca` | SVG | 2 | Wrong plant for a camel caravan; use palms and scrub | Paint | 1 at 1K | To do |
-| Campfire | none yet | Missing | 1 | Night has no warm light | Paint | 1 at 1K | To do |
-| Sun and moon | `.sun` | CSS | 3 | Sits on the name at midday | Refine |  | To do |
+| Sky for four times of day ×4 | `.sky` | CSS gradient | 4 | Live colour change works well | Combine | 1 at 4K | Done |
+| Dunes ×3 | `.dunes .d1 .d2 .d3` | SVG | 2 | Flat hills with no sand | Paint | 3 at 4K | Done |
+| Tents ×2 | `.tn .tl .tp` | SVG | 2 | Triangles | Paint | 1 at 1K | Done |
+| Camels | none yet | Missing | 1 | No life in the scene | Paint | 1 at 1K | Done |
+| Cacti ×3 | `.ca` | SVG | 2 | Wrong plant for a camel caravan; use palms and scrub | Paint | 1 at 1K | Done |
+| Campfire | none yet | Missing | 1 | Night has no warm light | Paint | 1 at 1K | Done |
+| Sun and moon | `.sun` | CSS | 3 | Sits on the name at midday | Refine |  | Done |
 | Stars ×60 | `.starf i` | CSS | 4 | Good | Keep |  | No change |
 | Time slider | `.dial input` | CSS | 4 | Clear | Keep |  | No change |
 | Section edges ×2 | `.career` | CSS clip | 2 | Jagged polygon | Refine |  | To do |
-| Project tents (cards) ×7 | `.works .work` | CSS | 3 | Rounded corner only; no picture | Combine | 1 at 2K | To do |
-| Road and markers ×9 | `.job::before .job::after` | CSS dots | 2 | Dots; make cairns | Combine | 1 at 1K | To do |
-| Saddlebag icons ×7 | `.skill-group` | Missing | 2 | Text only | Paint | 1 at 1K | To do |
-| Phone framing | `.dunes` | CSS crop | 2 | Tents are cut off on phones | Refine |  | To do |
+| Project tents (cards) ×7 | `.works .work` | CSS | 3 | Rounded corner only; no picture | Combine | 1 at 2K | Done |
+| Road and markers ×9 | `.job::before .job::after` | CSS dots | 2 | Dots; make cairns | Combine | 1 at 1K | Done |
+| Saddlebag icons ×7 | `.skill-group` | Missing | 2 | Text only | Paint | 1 at 1K | Done |
+| Phone framing | `.dunes` | CSS crop | 2 | Tents are cut off on phones | Refine |  | Done |
 
 ### Cosmic (`cosmic`)
+Batch two, 22 December 2026: painted and wired in. Files: `assets/art/cosmic`. Style: `art/cosmic/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/light.mjs`. Average score 3.0. 7 pictures, about $1.45.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Star field | `.sky` | SVG | 3 | Even dots | Combine | 1 at 4K | To do |
-| Nebula | `body` | CSS gradients | 2 | Three blurry blobs | Paint | 1 at 4K | To do |
-| Planets ×7 | `.planet i` | CSS spheres | 3 | Good light; little surface detail | Paint | 2 at 2K | To do |
-| Rings ×2 | `.planet i::after` | CSS line | 2 | A thin loop | Paint |  | To do |
-| Sun | `.sun` | CSS | 2 | Orange ball | Paint | 1 at 2K | To do |
+| Star field | `.sky` | SVG | 3 | Even dots | Combine | 1 at 4K | Done |
+| Nebula | `body` | CSS gradients | 2 | Three blurry blobs | Paint | 1 at 4K | Done |
+| Planets ×7 | `.planet i` | CSS spheres | 3 | Good light; little surface detail | Paint | 2 at 2K | Done |
+| Rings ×2 | `.planet i::after` | CSS line | 2 | A thin loop | Paint |  | Done |
+| Sun | `.sun` | CSS | 2 | Orange ball | Paint | 1 at 2K | Done |
 | Orbits | `.orbits` | SVG | 4 | Fine lines, live | Keep |  | No change |
 | Constellation line | `.lines` | SVG | 4 | Works | Keep |  | No change |
-| Constellation figures ×7 | `.skills svg` | SVG | 2 | Random zigzags with no figure | Combine | 1 at 2K | To do |
-| Mission markers ×5 | `.job::before` | CSS | 3 | Small spheres | Combine | 1 at 1K | To do |
+| Constellation figures ×7 | `.skills svg` | SVG | 2 | Random zigzags with no figure | Combine | 1 at 2K | Done |
+| Mission markers ×5 | `.job::before` | CSS | 3 | Small spheres | Combine | 1 at 1K | Done |
 | Project panel | `.project-reader` | CSS | 3 | Fine | Keep |  | No change |
 | Name | `h1` | CSS gradient | 4 | Good | Keep |  | No change |
 | Career line and nav button ×2 | `.jobs::before .world-nav button` | CSS | 4 | Fine | Keep |  | No change |
 
 ### Library (`library`)
+Batch two, 22 December 2026: painted and wired in. Files: `assets/art/library`. Style: `art/library/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 2.4. 10 pictures, about $1.96.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Room and walls | `body` | CSS gradient | 2 | Green void; no room | Paint | 1 at 4K | To do |
-| Bookcase | `.case .shelf` | CSS | 2 | Brown border | Paint | 1 at 4K | To do |
-| Project books ×7 | `.library-book` | CSS gradient | 3 | Good; needs leather and worn gold | Paint | 1 at 2K | To do |
-| Book pulled out | `.library-book[aria-pressed]` | CSS outline | 3 | White outline breaks the mood | Refine |  | To do |
-| Small books ×22 | `.shelf.low i` | CSS | 2 | Coloured bars | Paint | 1 at 2K | To do |
-| Side books ×2 | `.filler` | CSS | 2 | Slivers | Paint |  | To do |
-| Lamp | `.lamp` | CSS | 1 | Green pill on a stick | Paint | 1 at 1K | To do |
-| Ladder | none yet | Missing | 1 | Asked for in the brief | Paint | 1 at 1K | To do |
-| Open book | `.bookopen` | CSS | 3 | Paper has no fibre or stack edge | Paint | 1 at 2K | To do |
-| Portrait frame | `.portrait-frame` | CSS | 3 | Smooth gold tube | Paint | 1 at 2K | To do |
-| Nav bar wood | `.world-nav` | CSS stripes | 3 | Mechanical grain | Paint | 1 at 1K | To do |
-| Search field | `.library-search input` | CSS | 3 | Fine; add a brass edge | Refine |  | To do |
-| Career book covers ×5 | `.job` | CSS | 2 | Paper card with a coloured strip | Combine | 1 at 2K | To do |
+| Room and walls | `body` | CSS gradient | 2 | Green void; no room | Paint | 1 at 4K | Done |
+| Bookcase | `.case .shelf` | CSS | 2 | Brown border | Paint | 1 at 4K | Done |
+| Project books ×7 | `.library-book` | CSS gradient | 3 | Good; needs leather and worn gold | Paint | 1 at 2K | Done |
+| Book pulled out | `.library-book[aria-pressed]` | CSS outline | 3 | White outline breaks the mood | Refine |  | Done |
+| Small books ×22 | `.shelf.low i` | CSS | 2 | Coloured bars | Paint | 1 at 2K | Done |
+| Side books ×2 | `.filler` | CSS | 2 | Slivers | Paint |  | Done |
+| Lamp | `.lamp` | CSS | 1 | Green pill on a stick | Paint | 1 at 1K | Done |
+| Ladder | none yet | Missing | 1 | Asked for in the brief | Paint | 1 at 1K | Done |
+| Open book | `.bookopen` | CSS | 3 | Paper has no fibre or stack edge | Paint | 1 at 2K | Done |
+| Portrait frame | `.portrait-frame` | CSS | 3 | Smooth gold tube | Paint | 1 at 2K | Done |
+| Nav bar wood | `.world-nav` | CSS stripes | 3 | Mechanical grain | Paint | 1 at 1K | Done |
+| Search field | `.library-search input` | CSS | 3 | Fine; add a brass edge | Refine |  | Done |
+| Career book covers ×5 | `.job` | CSS | 2 | Paper card with a coloured strip | Combine | 1 at 2K | Done |
 | Index cards ×7 | `.skill-group` | CSS | 3 | Good lines; needs a punch hole and wear | Refine |  | To do |
 
 ### Atlas (`atlas`)
+Batch two, 22 December 2026: painted and wired in. Files: `assets/art/atlas`. Style: `art/atlas/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 2.8. 11 pictures, about $2.02.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Sea | `.chart` | Flat fill | 2 | No engraving or age | Paint | 1 at 4K | To do |
+| Sea | `.chart` | Flat fill | 2 | No engraving or age | Paint | 1 at 4K | Done |
 | Grid lines | `.grat` | SVG | 4 | Accurate | Keep |  | No change |
-| Islands ×5 | `.land isle()` | SVG | 2 | Five similar blobs | Paint | 5 at 1K | To do |
+| Islands ×5 | `.land isle()` | SVG | 2 | Five similar blobs | Paint | 5 at 1K | Done |
 | Shore lines ×5 | `.shore` | SVG | 4 | Lovely period detail | Keep |  | No change |
-| Hills on islands | `.hills` | SVG | 2 | Same sign everywhere | Paint |  | To do |
-| Sea creatures, ships ×4 | none yet | Missing | 1 | Empty ocean | Paint | 1 at 2K | To do |
+| Hills on islands | `.hills` | SVG | 2 | Same sign everywhere | Paint |  | Done |
+| Sea creatures, ships ×4 | none yet | Missing | 1 | Empty ocean | Paint | 1 at 2K | Done |
 | Route | `.route` | SVG | 4 | Must stay aligned | Keep |  | No change |
-| Compass | `.rose` | SVG | 4 | Crisp; add engraving lines | Refine |  | To do |
+| Compass | `.rose` | SVG | 4 | Crisp; add engraving lines | Refine |  | Done |
 | Map stops ×5 | `.map-stop i` | CSS | 3 | Plain rings | Refine |  | To do |
-| Title panel | `.cartouche` | CSS | 2 | A box; needs a scrolled frame | Paint | 1 at 2K | To do |
-| Parchment | `body` | Flat fill | 2 | No paper at all | Paint | 1 at 2K | To do |
-| Ship's log | `.logbook` | CSS | 3 | Fine; add page wear | Refine |  | To do |
-| Project pins ×7 | `.pin` | SVG | 3 | Same modern pin seven times | Combine | 1 at 2K | To do |
+| Title panel | `.cartouche` | CSS | 2 | A box; needs a scrolled frame | Paint | 1 at 2K | Done |
+| Parchment | `body` | Flat fill | 2 | No paper at all | Paint | 1 at 2K | Done |
+| Ship's log | `.logbook` | CSS | 3 | Fine; add page wear | Refine |  | Done |
+| Project pins ×7 | `.pin` | SVG | 3 | Same modern pin seven times | Combine | 1 at 2K | Done |
 | Contour pattern ×7 | `.work` | CSS rings | 3 | Good; one centre only | Refine |  | To do |
-| Portrait oval | `.mid .portrait` | CSS | 3 | Photo needs engraving treatment | Combine | 1 at 2K | To do |
+| Portrait oval | `.mid .portrait` | CSS | 3 | Photo needs engraving treatment | Combine | 1 at 2K | Done |
 
 ### Weathered (`weathered`)
 

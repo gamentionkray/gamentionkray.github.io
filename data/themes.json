@@ -634,7 +634,7 @@
   "name": "Underwater",
   "category": "Nature",
   "description": "Sink from the bright surface to the sea bed, passing a project at each stop.",
-  "bg": "#1ba0c4",
+  "bg": "#0f6d9c",
   "fg": "#eafcff",
   "accent": "#ffe08a",
   "font": "sans",
