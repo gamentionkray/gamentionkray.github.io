@@ -15,6 +15,7 @@ function select(id){
  $$('[data-reader]>.work').forEach(w=>w.classList.toggle('active',w.id==='project-'+id));
  press('[data-action=select]',b=>b.dataset.project===id);
  body.style.setProperty('--sel',i);body.dataset.project=id;
+ $$('.show svg').forEach((g,n)=>g.classList.toggle('on',n===i));
  const r=$('[data-reader]');if(r&&!reduced){r.classList.remove('changed');void r.offsetWidth;r.classList.add('changed');}
 }
 // Links to a record that is currently hidden in a reader open it first.
