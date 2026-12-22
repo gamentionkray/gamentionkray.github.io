@@ -1,0 +1,320 @@
+@font-face {
+  font-family: "bricolage-grotesque";
+  src: url(../../fonts/bricolage-grotesque-800.woff2) format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "hanken-grotesk";
+  src: url(../../fonts/hanken-grotesk-400.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "hanken-grotesk";
+  src: url(../../fonts/hanken-grotesk-600.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "krishna-hand";
+  src: url(../../fonts/KrishnaHand-Regular.woff2) format("woff2");
+  font-display: swap;
+}
+:root {
+  --body:"hanken-grotesk",Arial,sans-serif;
+  --display:"bricolage-grotesque",Arial,sans-serif;
+}
+html.night {
+  --bg:#080b16 !important;
+  --fg:#edf1ff !important;
+  --accent:#ff8f73 !important;
+}
+html {
+  background: var(--bg);
+  color: var(--fg);
+}
+body {
+  font-size: 18px;
+  background: none;
+}
+.ink-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.no-ink .ink-canvas {
+  display: none;
+}
+.world-nav {
+  z-index: 5;
+}
+.ink-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.ink-tools button {
+  border: 1.5px solid;
+  border-radius: 99px;
+  background: var(--bg);
+  padding: .3em 1em;
+  font-size: .95rem;
+}
+.ink-tools button:hover,
+.ink-tools button[aria-pressed=true] {
+  background: var(--fg);
+  color: var(--bg);
+}
+.livingink {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  pointer-events: none;
+}
+.livingink :is(a, button, p, h2, h3, li) {
+  pointer-events: auto;
+}
+.slot {
+  width: 100%;
+  height: min(66vh, 620px);
+}
+h2 {
+  font-weight: 800;
+  letter-spacing: -.03em;
+  font-size: clamp(2.2rem, 5.4vw, 4.6rem);
+}
+h3 {
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+.ink-hero {
+  position: relative;
+  min-height: calc(100vh - 90px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+.ink-hero .slot {
+  position: absolute;
+  inset: -20px;
+  width: auto;
+  height: auto;
+}
+.ink-hero h1 {
+  font-weight: 800;
+  font-size: clamp(4rem, 12.6vw, 12.4rem);
+  line-height: .86;
+  letter-spacing: -.05em;
+  margin: 0 0 .28em;
+  white-space: nowrap;
+}
+.ink-hero h1 span {
+  display: block;
+  width: max-content;
+}
+.ink-hero .portrait {
+  aspect-ratio: 1;
+  object-position: 50% 20%;
+  width: min(100%, 82vh);
+  justify-self: end;
+  border-radius: 50%;
+}
+.ink-hero .role {
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: var(--accent);
+  margin-bottom: .4rem;
+}
+.ink-hero .intro {
+  max-width: 44ch;
+}
+.inked .ink-hero :is(h1, .portrait) {
+  opacity: 0;
+}
+.about {
+  font-size: clamp(1.3rem, 2.4vw, 2rem);
+  line-height: 1.4;
+  max-width: 46ch;
+  margin: 12vh 0;
+}
+#projects > h2,
+#experience > h2 {
+  margin: 0;
+}
+.work {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+  align-items: center;
+  min-height: 100vh;
+}
+.work.flip .slot {
+  order: 2;
+}
+.work h3 {
+  font-size: clamp(2.6rem, 6vw, 5.2rem);
+  margin: 0 0 .15em;
+  line-height: .98;
+}
+.work .work-meta {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+.work .subtitle {
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+.stack {
+  gap: .2rem 1.1rem;
+  font-size: 1rem;
+}
+.stack li {
+  border-bottom: 1.5px solid var(--line);
+}
+.link {
+  font-weight: 600;
+}
+.ink-years {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+}
+.ink-pin .slot {
+  position: sticky;
+  top: 20vh;
+  height: 56vh;
+}
+.jobs {
+  gap: 0;
+}
+.job {
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.job h3 {
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  margin: 0 0 .2em;
+}
+.job .dates {
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0;
+}
+.job p {
+  margin-bottom: .4rem;
+}
+#skills .slot {
+  height: min(44vh, 380px);
+  margin-bottom: 1.5rem;
+}
+#skills .stack {
+  gap: .2rem .3rem;
+}
+#skills .stack li {
+  border: 0;
+}
+#skills .stack button {
+  border: 0;
+  border-bottom: 2px solid var(--line);
+  padding: .3em .5em;
+  min-height: 40px;
+  font-size: 1.05rem;
+}
+#skills .stack button:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+#skills .stack button[aria-pressed=true] {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.ink-school {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+  align-items: center;
+}
+.ink-school .degree {
+  margin-bottom: 1.4rem;
+}
+.ink-school .degree h3 {
+  margin-bottom: .2em;
+}
+.ink-school .degree p {
+  margin: 0;
+}
+.ink-school .degree .dates {
+  color: var(--accent);
+  font-weight: 600;
+}
+.ink-sign {
+  padding-bottom: 6rem;
+}
+.ink-sign .slot {
+  height: min(56vh, 480px);
+}
+@media (max-width: 850px) {
+  body {
+    font-size: 17px;
+  }
+  .slot {
+    height: min(46vh, 380px);
+  }
+  .ink-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    align-content: start;
+    gap: .4rem;
+    padding-top: .6rem;
+  }
+  .ink-hero .portrait {
+    grid-row: 1;
+    justify-self: center;
+    width: min(100%, 46vh);
+  }
+  .ink-hero h1 {
+    font-size: clamp(3.8rem, 22vw, 8.6rem);
+    margin-bottom: .16em;
+  }
+  .work,
+  .ink-years,
+  .ink-school {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    align-content: center;
+  }
+  .work.flip .slot {
+    order: 0;
+  }
+  .ink-pin {
+    position: sticky;
+    top: 0;
+    height: 0;
+    z-index: -1;
+  }
+  .ink-pin .slot {
+    position: static;
+    height: 22vh;
+    margin-top: 1rem;
+  }
+  .job {
+    min-height: 0;
+    padding: 30vh 0 6vh;
+    justify-content: flex-start;
+  }
+  #skills .slot {
+    height: 30vh;
+  }
+  .world-nav {
+    padding-block: .5rem;
+  }
+}

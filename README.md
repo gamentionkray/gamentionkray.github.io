@@ -1,5 +1,5 @@
 # Krishna Thorat portfolio
-45 independent static theme worlds hosted on GitHub Pages. Each renderer owns its structure and interaction; shared facts live in data/profile.json.
+47 independent static theme worlds hosted on GitHub Pages. Each renderer owns its structure and interaction; shared facts live in data/profile.json.
 
 ## Build and check
 - `npm run build`: regenerates all HTML, browser data and the home page.
@@ -8,6 +8,11 @@
 
 ## Home page
 index.html lets visitors choose a theme. Its layout is in scripts/home.mjs and assets/css/home.css; the four suggested routes are listed in scripts/build.mjs.
+
+## Themes with their own script
+assets/js/themes/<slug>.js is loaded only by that theme. The 3D bundle is built from src/3d.js (three.js, MIT) with:
+`npx esbuild src/3d.js --bundle --minify --format=iife --target=es2021 --outfile=assets/js/themes/3d.js` after `npm i --no-save three@0.170 esbuild`.
+Living Ink samples assets/img/krishna-ink.webp: red holds the dark tones, green the light tones.
 
 ## Theme implementation
 - scripts/worlds.mjs: shared factual atoms (projects, career, skills, contact).

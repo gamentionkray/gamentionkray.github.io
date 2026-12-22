@@ -5,6 +5,7 @@ import light from './worlds/light.mjs';
 import vintage from './worlds/vintage.mjs';
 import play from './worlds/play.mjs';
 import places from './worlds/places.mjs';
+import wonders from './worlds/wonders.mjs';
 import sections from './worlds/sections.mjs';
 
 export function createWorlds(p){
@@ -35,6 +36,6 @@ export function createWorlds(p){
  const win=(title,body,cl='')=>`<section class="desk-window ${cl}"><header class="window-handle"><span>${title}</span><span class="window-buttons" aria-hidden="true"><i></i><i></i><i></i></span></header><div class="window-content">${body}</div></section>`;
  const h={p,e,all,pad,button,toggle,image,name,intro,about,resume,links,bar,stack,visit,facts,project,works,reader,select,career,skills,learning,contact,slider,win};
  h.sections=sections(h);
- const themes=Object.assign({handwritten:h.sections.handwritten},...[modern,bold,light,vintage,play,places].map(f=>f(h)));
+ const themes=Object.assign({handwritten:h.sections.handwritten},...[modern,bold,light,vintage,play,places,wonders].map(f=>f(h)));
  return {render:t=>{if(!themes[t.slug])throw Error('Missing world '+t.slug);return themes[t.slug]();}};
 }

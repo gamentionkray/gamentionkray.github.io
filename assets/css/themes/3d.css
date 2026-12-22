@@ -1,0 +1,269 @@
+@font-face {
+  font-family: "fredoka";
+  src: url(../../fonts/fredoka-500.woff2) format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "fredoka";
+  src: url(../../fonts/fredoka-600.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "nunito";
+  src: url(../../fonts/nunito-400.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "nunito";
+  src: url(../../fonts/nunito-700.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --body:"nunito",Arial,sans-serif;
+  --display:"fredoka",Arial,sans-serif;
+  --sky:#8fd3ff;
+}
+html,
+body {
+  background: var(--sky);
+}
+body {
+  font-size: 18px;
+}
+.run-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.run-canvas:active {
+  cursor: grabbing;
+}
+.no-run .run-canvas {
+  display: none;
+}
+.world-nav {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  font-weight: 700;
+}
+.world-nav a {
+  text-decoration: none;
+}
+.world-nav a:hover {
+  text-decoration: underline;
+}
+.world-nav .brand {
+  font: 600 1.3rem var(--display);
+}
+.run-tools {
+  display: flex;
+  gap: .5rem;
+}
+.run-tools button {
+  border: 0;
+  border-radius: 99px;
+  background: #16132b;
+  color: #fff;
+  font: 500 1rem var(--display);
+  padding: .5em 1.2em;
+}
+.run-tools button:hover {
+  background: #5a1fd1;
+}
+.marble-run {
+  position: relative;
+  z-index: 1;
+  max-width: 1360px;
+  pointer-events: none;
+}
+.slab > *,
+.skill-group,
+footer > * {
+  pointer-events: auto;
+}
+section {
+  margin: 0;
+}
+.stop {
+  min-height: 125vh;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+.stop[data-side=left] {
+  justify-content: flex-end;
+}
+.slab {
+  width: min(46%, 560px);
+}
+.slab p {
+  max-width: 50ch;
+}
+.slab {
+  position: relative;
+}
+.slab:before {
+  content: "";
+  position: absolute;
+  inset: -1.6rem -2.4rem;
+  z-index: -1;
+  background: var(--sky);
+  opacity: .8;
+  border-radius: 60px;
+  filter: blur(22px);
+  pointer-events: none;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+h1 {
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  margin-bottom: .2em;
+}
+h2 {
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+}
+.first {
+  min-height: calc(125vh - 70px);
+  align-items: flex-start;
+  padding-top: 14vh;
+}
+.first .role {
+  font: 600 1.35rem var(--display);
+  margin-bottom: .4rem;
+}
+.first .intro {
+  font-size: 1.2rem;
+}
+.first .portrait {
+  width: 120px;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  border: 6px solid #fff;
+  object-position: 50% 20%;
+}
+.hint {
+  font-weight: 700;
+}
+.work .slab > h3 {
+  font-size: clamp(2.2rem, 4.4vw, 4rem);
+  margin: 0 0 .1em;
+}
+.job .slab > h3 {
+  margin: 0 0 .1em;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+.work-meta,
+.dates {
+  font-weight: 700;
+  margin: 0;
+}
+.subtitle {
+  font: 600 1.35rem/1.3 var(--display);
+  margin-bottom: .7rem;
+}
+.stack li {
+  background: #ffffffc4;
+  border-radius: 99px;
+  padding: .1em .9em;
+  font-weight: 700;
+}
+.link {
+  font-weight: 700;
+}
+.skill-groups {
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.4rem;
+}
+.skill-group h3 {
+  font-size: 1.15rem;
+}
+.skill-group .stack {
+  gap: .3em;
+  margin: 0;
+}
+.degree {
+  margin-bottom: 1.1rem;
+}
+.degree h3 {
+  margin: 0;
+}
+.degree p {
+  margin: 0;
+}
+footer .email {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(1.05rem, 2vw, 1.6rem);
+  margin-bottom: .6rem;
+}
+.no-run .stop {
+  min-height: 0;
+  padding-block: 3rem;
+}
+.no-run .slab {
+  width: 100%;
+}
+.no-run .hint {
+  display: none;
+}
+html:not(.js) .stop {
+  min-height: 0;
+  padding-block: 3rem;
+}
+@media (max-width: 860px) {
+  body {
+    font-size: 17px;
+  }
+  .world-nav {
+    padding-block: .4rem;
+    background: var(--sky);
+  }
+  .js .world-nav .theme-fallback {
+    display: none;
+  }
+  .run-tools button {
+    padding: .4em .9em;
+  }
+  .stop,
+  .first {
+    min-height: 0;
+    padding: 56vh 0 8vh;
+    display: block;
+  }
+  .first {
+    padding-top: 44vh;
+  }
+  .slab:before {
+    display: none;
+  }
+  .slab {
+    width: 100%;
+    background: #ffffffe6;
+    border-radius: 26px;
+    padding: 1.4rem 1.3rem;
+    pointer-events: auto;
+  }
+  .stack li {
+    background: #16132b14;
+  }
+  .no-run .stop.stop {
+    padding-block: 1.2rem;
+  }
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+  .first .portrait {
+    width: 84px;
+  }
+}
