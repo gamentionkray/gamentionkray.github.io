@@ -16,3 +16,18 @@ header{position:relative;display:grid;grid-template-columns:270px 1fr;gap:3.5rem
 .jobs{gap:1.6rem}.job{display:grid;grid-template-columns:200px 1fr;gap:1.5rem}.dates{font:700 1.7rem/1.050 var(--hand);color:#7d2a1c}.job h3{font:1.6rem/1.100 var(--type);margin:0;letter-spacing:-.03em}.job .role{font:italic 1.2rem var(--body);color:inherit}
 footer .email{font-family:var(--type)}
 @media(max-width:850px){header,.pages,.job{grid-template-columns:minmax(0,1fr);gap:1.3rem}main{padding-inline:.4rem}.photo{width:210px}.stamp{bottom:auto;top:20px;right:0;width:150px;height:150px;font-size:.95rem}.ring{width:140px;height:140px}.job{gap:.2rem}}
+/* ---- painted journal ---- */
+body{background:#33231a}body:before{content:"";position:fixed;inset:0;z-index:-1;background:url(../../art/weathered/leather.webp?v=57168627) center/cover}
+.journal{background:none;clip-path:none;box-shadow:none;isolation:isolate}.journal:before{content:"";position:absolute;inset:-14px -10px;z-index:-1;border:60px solid #0000;border-image:url(../../art/weathered/page.webp?v=2bd03151) 45 fill/60px stretch;filter:drop-shadow(0 16px 26px #000b)}
+.photo:before,.photo:after{content:"";position:absolute;width:34px;height:34px;background:#4b3524;clip-path:polygon(0 0,100% 0,0 100%);left:7px;top:7px;z-index:1}.photo:after{left:auto;top:auto;right:7px;bottom:30px;rotate:180deg}
+.tape{width:170px;height:62px;top:-34px;background:url(../../art/weathered/tape.webp?v=cbb8b774) center/100% 100%;opacity:.94}.ring{border:0;box-shadow:none;background:url(../../art/weathered/ring.webp?v=c09c88d2) center/contain no-repeat;mix-blend-mode:multiply;opacity:.75}
+.fern{position:absolute;width:170px;right:-34px;bottom:-60px;rotate:28deg;filter:drop-shadow(2px 5px 4px #0006);z-index:-1}
+.sketch{float:right;width:158px;aspect-ratio:1;margin:-.6rem -.2rem .3rem 1rem;background:url(../../art/weathered/sketches.webp?v=2caf7fc6) calc(var(--i)*100%/6) 0/700% 100%;mix-blend-mode:multiply}
+.scrap,.own textarea{background-color:#f3e8cb}.scrap{position:relative;background:url(../../art/weathered/paper.webp?v=dc6b9ec6);padding-top:3rem}.string{position:absolute;width:104px;left:50%;top:-38px;translate:-50%;filter:drop-shadow(1px 4px 3px #0006)}
+.post{position:relative}.leaf,.wax{position:absolute;filter:drop-shadow(2px 6px 5px #0007)}.leaf{width:150px;right:150px;top:10px;rotate:-24deg}.wax{width:120px;right:50px;top:80px}
+.js:not(.warm) .sketch{background-image:none}
+@media(max-width:850px){body:before{background-image:url(../../art/weathered/leather-s.webp?v=dd35c25f)}.journal:before{inset:-8px -4px;border-width:34px;border-image-width:34px}.sketch{width:112px}.fern{width:110px;right:-6px;top:210px;bottom:auto}.leaf{width:96px;right:70px;top:-50px}.wax{width:82px;right:10px;top:-10px}}
+.fern{right:-46px;bottom:-150px;rotate:52deg;width:150px}.ring{right:-60px;top:-70px}.string{left:auto;right:14px;top:-30px;translate:0;width:88px;rotate:14deg}.scrap{padding-top:2.2rem}.scrap h2{padding-right:1.5rem}
+@media(max-width:850px){.fern{right:-22px;top:70px;bottom:auto;width:104px;rotate:20deg}.ring{right:-30px;top:-46px;opacity:.5}}
+.leaf,.wax,.fern,.string{height:auto}.fern{transition:opacity .4s}header:has(.stamp:not([hidden])) .fern{opacity:0}
+@media(max-width:850px){.leaf{right:52px;top:-92px;width:80px}.wax{width:66px;right:8px;top:-64px}.post h2{padding-right:120px}}

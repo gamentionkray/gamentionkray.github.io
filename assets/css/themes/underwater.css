@@ -31,3 +31,4 @@ header{overflow-x:clip;overflow-clip-margin:0;margin-inline:calc(50% - 50vw);pad
 header .fish{animation-name:reef;max-width:var(--w)}.works{overflow-x:clip;margin-inline:calc(50% - 50vw);padding-inline:max(1.1rem,calc(50vw - 542px))}
 @media(max-width:850px){header{margin-top:-130px;padding-top:calc(3rem + 130px);min-height:820px}header .f1{top:12%}header .f2{top:80%}header .f3{top:88%}}
 @media(max-width:850px){header .scene img{object-position:100% 50%}}
+.world-nav{background:linear-gradient(#04304ce6,#04304c99 60%,#04304c00);text-shadow:0 1px 3px #04304c}

@@ -1,5 +1,7 @@
+import {pic} from './pic.mjs';
 // Career, skills and education built from scratch for the themes that need their own structure.
 export default h=>{
+ const strip=(cls,i)=>`<i class="${cls}" style="--i:${i}" aria-hidden="true"></i>`;
  const {p,e,all,pad,stack,intro,about,resume,image,name,bar,button,contact,visit}=h;
  const jobs=p.experience,groups=Object.entries(p.skills);
  const short=c=>c.replace(/ (Pvt\. )?Ltd\./,'');
@@ -17,9 +19,9 @@ export default h=>{
   +sec('skills','Toolkit',`<p class="prose">${all(groups,([k,v])=>`<span><b>${e(k)}</b> ${v.map(e).join(', ')}. </span>`)}</p>`)
   +sec('education','Education',`<p class="prose">${deg(x=>`<span><b>${e(x.degree)}</b>, ${e(x.school)}, ${e(x.dates)}, ${e(x.score)}. </span>`)}</p><details class="line"><summary><span>${p.certifications.length}</span><span>Certifications</span></summary><ul>${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></details>`),
 
- nordic:()=>sec('experience','The trail so far',`<div class="trail">${all(jobs,(j,i)=>`<article class="hut">${i<jobs.length-1?`<svg class="path" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0C${i%2?10:190} 30 ${i%2?10:190} 70 100 100"/></svg>`:''}<i aria-hidden="true"><svg viewBox="0 0 60 50"><path d="M8 48V24L30 6l22 18v24z"/><rect x="24" y="30" width="12" height="18"/></svg></i><div><p class="when">${e(j.dates)}</p><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}${stack(j.stack)}</div></article>`)}</div>`)
-  +sec('skills','On the workshop wall',`<div class="wall">${all(groups,([k,v])=>`<div class="rail"><h3>${e(k)}</h3><ul>${all(v,s=>`<li>${e(s)}</li>`)}</ul></div>`)}</div>`)
-  +sec('education','Studies',`<div class="prints">${deg((x,i)=>`<figure class="pr${i}"><div aria-hidden="true"></div><figcaption><h3>${e(x.degree)}</h3><p>${e(x.school)}</p><p>${e(x.dates)}<br>${e(x.score)}</p></figcaption></figure>`)}<div class="books"><h3>Courses along the way</h3><ul>${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></div></div>`),
+ nordic:()=>sec('experience','The trail so far',`<div class="trail">${all(jobs,(j,i)=>`<article class="hut">${i<jobs.length-1?`<svg class="path" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M100 0C${i%2?10:190} 30 ${i%2?10:190} 70 100 100"/></svg>`:''}${strip('home',i)}<div><p class="when">${e(j.dates)}</p><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}${stack(j.stack)}</div></article>`)}</div>`)
+  +sec('skills','On the workshop wall',`<div class="wall">${all(groups,([k,v],i)=>`<div class="rail">${strip('tool',i)}<h3>${e(k)}</h3><ul>${all(v,s=>`<li>${e(s)}</li>`)}</ul></div>`)}</div>`)
+  +sec('education','Studies',`<div class="prints">${deg((x,i)=>`<figure class="pr${i}"><div>${pic('nordic/print'+(i+1))}</div><figcaption><h3>${e(x.degree)}</h3><p>${e(x.school)}</p><p>${e(x.dates)}<br>${e(x.score)}</p></figcaption></figure>`)}<div class="books"><h3>Courses along the way</h3><ul>${certs((n,by,i,c)=>`<li>${c}</li>`)}</ul></div></div>`),
 
  claymorphism:()=>sec('experience','A string of beads',`<div class="string" tabindex="0" role="group" aria-label="Career, scroll sideways">${all(jobs,(j,i)=>`<article class="bead" style="--i:${i}"><b class="ball" aria-hidden="true">${e(j.company[0])}</b><p class="when">${e(j.dates)}</p><h3>${e(j.company)}</h3><p class="ro">${e(j.role)}</p><p>${e(j.context)}</p>${pts(j)}${stack(j.stack)}</article>`)}</div>`)
   +sec('skills','The marble jar',`<div class="jar">${all(groups,([k,v],g)=>`<div class="scoop" style="--g:${g}"><h3>${e(k)}</h3><ul>${all(v,(s,i)=>`<li style="--n:${s.length};--r:${(i*37+g*23)%14-7}deg">${e(s)}</li>`)}</ul></div>`)}</div>`)

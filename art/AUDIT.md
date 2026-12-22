@@ -248,115 +248,120 @@ Markup: `scripts/worlds/places.mjs`. Average score 2.8. 11 pictures, about $2.02
 | Portrait oval | `.mid .portrait` | CSS | 3 | Photo needs engraving treatment | Combine | 1 at 2K | Done |
 
 ### Weathered (`weathered`)
+Batch three, 22 December 2026: painted and wired in. Files: `assets/art/weathered`. Style: `art/weathered/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/vintage.mjs`. Average score 2.4. 9 pictures, about $1.69.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Leather backing | `body` | SVG noise | 2 | Brown clouds | Paint | 1 at 2K | To do |
-| Journal page | `.journal` | SVG noise and clip | 2 | Blotches hurt reading | Paint | 1 at 4K | To do |
-| Torn edges ×2 | `.journal clip-path` | CSS clip | 2 | Straight jagged cuts | Paint | 1 at 2K | To do |
-| Photo and corners | `.photo` | CSS | 3 | Good; needs corners | Combine | 1 at 1K | To do |
-| Tape | `.tape` | CSS | 2 | Flat strip | Paint | 1 at 1K | To do |
-| Tea ring ×2 | `.ring` | CSS circle | 1 | A perfect circle | Paint | 1 at 1K | To do |
+| Leather backing | `body` | SVG noise | 2 | Brown clouds | Paint | 1 at 2K | Done |
+| Journal page | `.journal` | SVG noise and clip | 2 | Blotches hurt reading | Paint | 1 at 4K | Done |
+| Torn edges ×2 | `.journal clip-path` | CSS clip | 2 | Straight jagged cuts | Paint | 1 at 2K | Done |
+| Photo and corners | `.photo` | CSS | 3 | Good; needs corners | Combine | 1 at 1K | Done |
+| Tape | `.tape` | CSS | 2 | Flat strip | Paint | 1 at 1K | Done |
+| Tea ring ×2 | `.ring` | CSS circle | 1 | A perfect circle | Paint | 1 at 1K | Done |
 | Visit stamp | `.stamp` | CSS | 4 | Live date; roughen the edge | Refine |  | To do |
 | Heading rules ×6 | `h2 border-image` | SVG data | 3 | Fine hand-drawn line | Keep |  | No change |
 | Project dots ×7 | `.entry::before` | CSS | 2 | Small dots | Refine |  | To do |
-| Project sketches ×7 | `.entry` | Missing | 1 | No drawing beside any project | Paint | 2 at 2K | To do |
+| Project sketches ×7 | `.entry` | Missing | 1 | No drawing beside any project | Paint | 2 at 2K | Done |
 | Pinned note | `.scrap` | CSS | 3 | Needs paper and a pin | Refine |  | To do |
 | Notes field | `textarea` | CSS | 4 | Works well | Keep |  | No change |
-| Leaves, wax, string ×3 | none yet | Missing | 1 | No found objects | Paint | 1 at 2K | To do |
+| Leaves, wax, string ×3 | none yet | Missing | 1 | No found objects | Paint | 1 at 2K | Done |
 | Portrait print and stamp button ×2 | `.photo .portrait, .world-nav button` | Photo, CSS | 4 | Sepia tone is right | Keep |  | No change |
 
 ### Skeuomorphic (`skeuomorphic`)
+Batch three, 22 December 2026: painted and wired in. Files: `assets/art/skeuomorphic`. Style: `art/skeuomorphic/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/bold.mjs`. Average score 3.1. 10 pictures, about $1.76.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Desk wood | `body` | CSS stripes | 2 | Repeats every plank | Paint | 1 at 2K | To do |
+| Desk wood | `body` | CSS stripes | 2 | Repeats every plank | Paint | 1 at 2K | Done |
 | Business card | `.card` | CSS | 3 | Fine; add paper grain | Refine |  | To do |
 | Polaroid | `.polaroid` | CSS | 4 | Good | Refine |  | To do |
-| Sticky note | `.memo` | CSS | 3 | No curl | Paint | 1 at 1K | To do |
-| Push pin | `.pin` | CSS | 3 | A ball | Paint | 1 at 1K | To do |
-| Mug | `.mug` | CSS | 3 | Clean but plastic | Paint | 1 at 1K | To do |
-| Pencil | `.pencil` | CSS | 2 | Three stripes | Paint | 1 at 1K | To do |
-| Binder leather | `.binder` | CSS | 2 | Flat red | Paint | 1 at 2K | To do |
+| Sticky note | `.memo` | CSS | 3 | No curl | Paint | 1 at 1K | Done |
+| Push pin | `.pin` | CSS | 3 | A ball | Paint | 1 at 1K | Done |
+| Mug | `.mug` | CSS | 3 | Clean but plastic | Paint | 1 at 1K | Done |
+| Pencil | `.pencil` | CSS | 2 | Three stripes | Paint | 1 at 1K | Done |
+| Binder leather | `.binder` | CSS | 2 | Flat red | Paint | 1 at 2K | Done |
 | Binder rings ×6 | `.rings i` | CSS | 3 | Good metal | Refine |  | To do |
 | Binder tabs ×7 | `.tabs-side button` | CSS | 3 | Labels too faint to read | Refine |  | To do |
 | Ruled page | `.leaf .leaf::before` | CSS | 4 | Right | Keep |  | No change |
-| Clipboard and clip ×2 | `.clipboard .clip` | CSS | 3 | Clip is a grey box | Paint | 1 at 2K | To do |
+| Clipboard and clip ×2 | `.clipboard .clip` | CSS | 3 | Clip is a grey box | Paint | 1 at 2K | Done |
 | Clipboard paper | `.paper` | CSS | 4 | Good | Keep |  | No change |
-| Label drawer ×8 | `.skills .skill-group` | CSS | 3 | Dark plastic; make it steel | Paint | 1 at 2K | To do |
+| Label drawer ×8 | `.skills .skill-group` | CSS | 3 | Dark plastic; make it steel | Paint | 1 at 2K | Done |
 | Embossed labels ×48 | `.skills li` | CSS | 4 | Excellent | Keep |  | No change |
 | Stack chips ×35 | `.stack li` | CSS | 4 | Good | Keep |  | No change |
-| Gold frames ×3 | `.degree .certs` | CSS border | 2 | Banded gradient | Paint | 1 at 2K | To do |
-| Airmail envelope | `footer` | CSS border | 3 | Good edge; add paper and a stamp | Combine | 1 at 1K | To do |
+| Gold frames ×3 | `.degree .certs` | CSS border | 2 | Banded gradient | Paint | 1 at 2K | Done |
+| Airmail envelope | `footer` | CSS border | 3 | Good edge; add paper and a stamp | Combine | 1 at 1K | Done |
 | Nav bar | `.world-nav` | CSS | 3 | Matches the desk | Refine |  | To do |
 | Portrait in the polaroid | `.polaroid .portrait` | Photo | 4 | Natural | Keep |  | No change |
 | Drawer label plates ×7 | `.skills h3` | CSS | 4 | Good | Keep |  | No change |
 
 ### RPG (`rpg`)
+Batch three, 22 December 2026: painted and wired in. Files: `assets/art/rpg`. Style: `art/rpg/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/play.mjs`. Average score 2.1. 12 pictures, about $2.25.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Dark wood backdrop | `body` | CSS gradient | 2 | Brown void | Paint | 1 at 2K | To do |
-| Carved frame | `.sheet` | CSS border | 2 | Smooth gold bars | Paint | 1 at 2K | To do |
-| Corner gems ×2 | `.sheet::before .sheet::after` | CSS | 2 | Flat diamonds; two of four corners | Paint | 1 at 1K | To do |
-| Parchment panels ×13 | `.quest .job .learning` | CSS gradient | 2 | Smooth; no burnt edge | Paint | 1 at 2K | To do |
-| Painted portrait of me | `.frame .portrait` | Photo | 1 | A beach photo in a fantasy book | Paint | 1 at 4K | To do |
-| Portrait arch | `.frame` | CSS | 3 | Good shape | Paint | 1 at 2K | To do |
-| Quest seals ×7 | `.seal` | CSS with letters | 2 | Shiny buttons, not wax | Paint | 2 at 2K | To do |
-| Quest emblems ×7 | `.quest` | Missing | 1 | No picture for any quest | Paint | 1 at 2K | To do |
-| Progress bar | `.progress i` | CSS | 3 | Plain; make it a sword or vial | Combine | 1 at 1K | To do |
+| Dark wood backdrop | `body` | CSS gradient | 2 | Brown void | Paint | 1 at 2K | Done |
+| Carved frame | `.sheet` | CSS border | 2 | Smooth gold bars | Paint | 1 at 2K | Done |
+| Corner gems ×2 | `.sheet::before .sheet::after` | CSS | 2 | Flat diamonds; two of four corners | Paint | 1 at 1K | Done |
+| Parchment panels ×13 | `.quest .job .learning` | CSS gradient | 2 | Smooth; no burnt edge | Paint | 1 at 2K | Done |
+| Painted portrait of me | `.frame .portrait` | Photo | 1 | A beach photo in a fantasy book | Paint | 1 at 4K | Done |
+| Portrait arch | `.frame` | CSS | 3 | Good shape | Paint | 1 at 2K | Done |
+| Quest seals ×7 | `.seal` | CSS with letters | 2 | Shiny buttons, not wax | Paint | 2 at 2K | Done |
+| Quest emblems ×7 | `.quest` | Missing | 1 | No picture for any quest | Paint | 1 at 2K | Done |
+| Progress bar | `.progress i` | CSS | 3 | Plain; make it a sword or vial | Combine | 1 at 1K | Done |
 | Explored button | `.quest button` | CSS | 3 | Clear states | Refine |  | To do |
-| Satchel items ×7 | `.skill-group` | CSS | 2 | Text in a box | Paint | 1 at 2K | To do |
-| Chapter ornaments ×6 | `h2` | Missing | 1 | None | Paint | 1 at 1K | To do |
+| Satchel items ×7 | `.skill-group` | CSS | 2 | Text in a box | Paint | 1 at 2K | Done |
+| Chapter ornaments ×6 | `h2` | Missing | 1 | None | Paint | 1 at 1K | Done |
 | Nav bar | `.world-nav` | CSS | 3 | Fine | Refine |  | To do |
 
 ### Dieselpunk (`dieselpunk`)
+Batch three, 22 December 2026: painted and wired in. Files: `assets/art/dieselpunk`. Style: `art/dieselpunk/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/vintage.mjs`. Average score 2.6. 13 pictures, about $2.40.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Sunburst poster | `.rays` | CSS cone | 3 | Strong; no print wear | Combine | 1 at 4K | To do |
-| Gears ×3 | `.gear` | SVG | 3 | Right teeth; flat black | Paint | 1 at 2K | To do |
-| Name placard | `.placard` | CSS | 3 | Paper has no age | Combine | 1 at 1K | To do |
-| Console plate | `.console` | CSS | 2 | Smooth gradient | Paint | 1 at 2K | To do |
+| Sunburst poster | `.rays` | CSS cone | 3 | Strong; no print wear | Combine | 1 at 4K | Done |
+| Gears ×3 | `.gear` | SVG | 3 | Right teeth; flat black | Paint | 1 at 2K | Done |
+| Name placard | `.placard` | CSS | 3 | Paper has no age | Combine | 1 at 1K | Done |
+| Console plate | `.console` | CSS | 2 | Smooth gradient | Paint | 1 at 2K | Done |
 | Rivets ×32 | `.console i .rv` | CSS | 3 | Fine | Refine |  | To do |
-| Gauges ×2 | `.gauge` | SVG | 3 | Clean dial; needs brass and glass | Combine | 1 at 2K | To do |
+| Gauges ×2 | `.gauge` | SVG | 3 | Clean dial; needs brass and glass | Combine | 1 at 2K | Done |
 | Needles ×2 | `.needle` | SVG | 4 | Must stay separate and live | Keep |  | No change |
-| Engine button, stopped, pressed, running ×3 | `.lever` | CSS | 3 | Good colour; plastic shine | Paint | 3 at 1K | To do |
+| Engine button, stopped, pressed, running ×3 | `.lever` | CSS | 3 | Good colour; plastic shine | Paint | 3 at 1K | Done |
 | Engine read-out | `output` | CSS | 4 | Good | Keep |  | No change |
-| Machine plates ×7 | `.plated` | CSS | 2 | Flat grey | Paint | 1 at 2K | To do |
-| Machine pictures ×7 | `.plated` | Missing | 1 | "Machines built" shows no machine | Paint | 2 at 2K | To do |
-| Service log and workshop plates ×15 | `.job .skill-group .degree .certs` | CSS | 2 | Same grey box fifteen times | Combine |  | To do |
-| Warm lamps | none yet | Missing | 1 | Lower page is unlit | Paint | 1 at 1K | To do |
-| Wall panels | `body` | CSS | 2 | Thin lines only | Paint | 1 at 2K | To do |
+| Machine plates ×7 | `.plated` | CSS | 2 | Flat grey | Paint | 1 at 2K | Done |
+| Machine pictures ×7 | `.plated` | Missing | 1 | "Machines built" shows no machine | Paint | 2 at 2K | Done |
+| Service log and workshop plates ×15 | `.job .skill-group .degree .certs` | CSS | 2 | Same grey box fifteen times | Combine |  | Done |
+| Warm lamps | none yet | Missing | 1 | Lower page is unlit | Paint | 1 at 1K | Done |
+| Wall panels | `body` | CSS | 2 | Thin lines only | Paint | 1 at 2K | Done |
 | Nav bar | `.world-nav` | CSS | 3 | Fine; add a brass edge | Refine |  | To do |
 
 ### Nordic (`nordic`)
+Batch three, 22 December 2026: painted and wired in. Files: `assets/art/nordic`. Style: `art/nordic/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 2.9. 12 pictures, about $2.62.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Fjord mountains ×2 | `.m1 .m2` | SVG | 2 | Plain triangles | Paint | 2 at 4K | To do |
-| Lake and shore ×2 | `.lake .m3` | SVG | 2 | A flat band | Paint | 1 at 4K | To do |
-| Pines ×26 | `.trees` | SVG | 3 | Same tree, different size | Paint | 1 at 2K | To do |
-| Red cabin | `.cabin` | SVG | 3 | Charming; cut off on phones | Paint | 1 at 1K | To do |
+| Fjord mountains ×2 | `.m1 .m2` | SVG | 2 | Plain triangles | Paint | 2 at 4K | Done |
+| Lake and shore ×2 | `.lake .m3` | SVG | 2 | A flat band | Paint | 1 at 4K | Done |
+| Pines ×26 | `.trees` | SVG | 3 | Same tree, different size | Paint | 1 at 2K | Done |
+| Red cabin | `.cabin` | SVG | 3 | Charming; cut off on phones | Paint | 1 at 1K | Done |
 | Sun and moon | `.sun` | SVG | 3 | Plain disc | Refine |  | To do |
-| Evening version | `body.evening` | CSS colours | 3 | Works; painted light would lift it | Paint | 2 at 4K | To do |
+| Evening version | `body.evening` | CSS colours | 3 | Works; painted light would lift it | Paint | 2 at 4K | Done |
 | Portrait arch | `.letter .portrait` | Photo | 4 | Quiet and right | Keep |  | No change |
 | Trail path ×4 | `.hut .path` | SVG | 4 | Good | Keep |  | No change |
-| Huts ×5 | `.hut i svg` | SVG | 2 | A house icon five times | Paint | 1 at 2K | To do |
-| Workshop wall | `.wall` | CSS | 3 | Wood grain looks printed | Paint | 1 at 2K | To do |
-| Hanging tools ×7 | `.rail` | CSS labels | 2 | Only words hang here | Paint | 1 at 2K | To do |
+| Huts ×5 | `.hut i svg` | SVG | 2 | A house icon five times | Paint | 1 at 2K | Done |
+| Workshop wall | `.wall` | CSS | 3 | Wood grain looks printed | Paint | 1 at 2K | Done |
+| Hanging tools ×7 | `.rail` | CSS labels | 2 | Only words hang here | Paint | 1 at 2K | Done |
 | Tool tags ×48 | `.rail li` | CSS | 4 | Good | Keep |  | No change |
-| Landscape prints ×2 | `.prints div` | CSS gradients | 2 | Three triangles | Paint | 2 at 2K | To do |
+| Landscape prints ×2 | `.prints div` | CSS gradients | 2 | Three triangles | Paint | 2 at 2K | Done |
 | Book spines ×8 | `.books li` | CSS | 3 | Fine | Refine |  | To do |
 | Evening button | `.world-nav button` | CSS | 4 | Quiet | Keep |  | No change |
 
