@@ -34,6 +34,12 @@ Markup: `scripts/worlds/pune.mjs`. Style: `art/costa/STYLE.md`. Replaced Pune Ni
 | Free roam | `#drive` | Painted car, traffic, trees, buildings, skies and ground | Done, `assets/art/costa` |
 | Loadout, radio, trophies, phone | `#skills`, `.fm`, `#education`, `.call` | Painted objects and backgrounds | Done, `assets/art/costa` |
 
+## Text contrast to check
+
+A design checker flagged possible low-contrast text in these themes on 22 December 2026. It guesses at text over gradients, so check each by eye when redoing the theme and fix anything under 4.5 to 1 (3 to 1 for large text).
+
+aero, claymorphism, desert, dieselpunk, dossier, dota2, handwritten, isometric, kanban, maximalist, minecraft, neubrutalism, pixelart, retro, risograph, rpg, skeuomorphic, studio (hover), underwater, vaporwave, weathered.
+
 ## Group A
 
 ### Spatial (`spatial`)
