@@ -24,3 +24,8 @@ body{background:#d8cbb4 url(../../art/chalkboard/wall.webp?v=c9c51a1e) 0 0/440px
 .tray{display:block;padding:0;height:auto;margin:-1px auto 0;background:none;box-shadow:none;position:relative;z-index:1}.tray img{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 10px #0005)}.board{margin-bottom:0}.tray{margin-top:clamp(-120px,-9vw,-34px)}footer{padding-bottom:clamp(2rem,9vw,8rem)}
 .js:not(.warm) .dr{background-image:none}
 @media(max-width:850px){.dr{width:96px}}
+
+/* Measured contrast fixes */
+.job .dates{filter:brightness(1.15)}
+.job .dates{filter:none;color:#fff6d8}
+.degree .dates{color:#fff6d8}

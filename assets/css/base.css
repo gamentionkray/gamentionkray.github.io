@@ -62,3 +62,10 @@ section,article,footer{scroll-margin-top:1.5rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 /* Painted scenes: the picture fills its box and the live canvas sits exactly on top. */
 :where(.scene[data-depth]){position:absolute;inset:0;overflow:hidden}:where(.scene[data-depth]>img,.scene-view){position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+/* Arrows: one drawing, tuned by theme. */
+.arw{display:inline-block;width:.78em;height:.78em;margin-left:.1em;vertical-align:-.04em;fill:none;stroke:currentColor;stroke-width:var(--aw,2.4);stroke-linecap:var(--ac,round);stroke-linejoin:var(--ac,round)}
+:is(.theme-minimal,.theme-studio,.theme-scientific,.theme-newspaper,.theme-artdeco,.theme-spatial,.theme-origami,.theme-atlas,.theme-library) .arw{--aw:1.7}
+:is(.theme-neubrutalism,.theme-bauhaus,.theme-risograph,.theme-industrial,.theme-maximalist,.theme-3d,.theme-claymorphism,.theme-retro) .arw{--aw:4}
+:is(.theme-swiss,.theme-pixelart,.theme-minecraft,.theme-terminal,.theme-cyberpunk,.theme-blueprint,.theme-industrial,.theme-vaporwave,.theme-corporate) .arw{--ac:square}:is(.theme-swiss,.theme-corporate,.theme-blueprint) .arw path{stroke-linejoin:miter}
+:is(.theme-pixelart,.theme-minecraft,.theme-terminal,.theme-vaporwave) .arw{--aw:3;shape-rendering:crispEdges}
+:is(.theme-handwritten,.theme-chalkboard,.theme-weathered,.theme-ukiyoe) .arw{--aw:2.8;rotate:-4deg;scale:1.1}

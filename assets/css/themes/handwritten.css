@@ -33,3 +33,6 @@ body{background:#a8784a}body:before{content:"";position:fixed;inset:0;z-index:-1
 @media(max-width:800px){body:before{background-image:url(../../art/handwritten/desk-s.webp?v=c1a1be76)}.dood{width:92px;height:92px;right:8px;top:10px}.work h3{padding-right:70px}.plant{width:120px;right:-8px;bottom:-62px}.blue{width:110px;top:-40px;right:12px}.eraser{width:80px;right:-6px}.red{width:110px;top:-44px;right:-6px}.clip{width:64px;top:-38px}.note{border-width:18px 18px 56px 56px;border-image-width:18px 18px 56px 56px;padding:.5rem .5rem 0 0}}
 .projects h2,.map h2,footer h2,footer p,.footer-links a{color:#2c1a0b;text-shadow:none}.work h3{font-size:1.65em;padding-right:130px}@media(max-width:800px){.work h3{padding-right:70px}}
 @media(min-width:801px){.blue{right:-78px;top:-34px}}@media(min-width:801px) and (max-width:1330px){.blue{right:-6px;top:-74px;width:150px}}
+
+/* Measured contrast fixes */
+footer p,.footer-links a{color:#1a0d04;font-weight:700}

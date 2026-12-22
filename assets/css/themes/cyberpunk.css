@@ -52,3 +52,7 @@ header{min-height:min(88vh,900px)}
 @media(min-width:851px) and (max-width:1150px){.cards2{grid-template-columns:minmax(0,620px)}}
 @media(max-width:850px){.acard.acard:nth-child(n):not(.list){background:#0b0e1a;min-height:0}.acard:not(.list) b{position:static;display:block;margin-top:.7rem;font-size:1.4rem}}
 .js:not(.warm) :is(.acard.acard:nth-child(n):not(.list),.hub,.node:nth-child(even) .hub,.project-reader,.grid button:after){background-image:none}.js:not(.warm) .project-reader .work:before{background-image:none}
+
+/* Measured contrast fixes */
+figcaption{color:#000;font-weight:700}
+figcaption{background:#ff5c9f}

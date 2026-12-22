@@ -1,5 +1,5 @@
 /* 3D: the whole portfolio is one marble run. Scrolling rolls the ball. Built into assets/js/themes/3d.js, see README. */
-import {Scene,PerspectiveCamera,WebGLRenderer,Color,Fog,Group,Mesh,InstancedMesh,Object3D,Vector3,Quaternion,CatmullRomCurve3,TubeGeometry,SphereGeometry,CylinderGeometry,CapsuleGeometry,TorusGeometry,LatheGeometry,ExtrudeGeometry,Shape,Vector2,MeshStandardMaterial,DirectionalLight,HemisphereLight,PMREMGenerator,PCFSoftShadowMap,ACESFilmicToneMapping,PlaneGeometry,ShadowMaterial} from 'three';
+import {Scene,PerspectiveCamera,WebGLRenderer,Color,Fog,Group,Mesh,InstancedMesh,Object3D,Vector3,Quaternion,CatmullRomCurve3,TubeGeometry,SphereGeometry,CylinderGeometry,CapsuleGeometry,TorusGeometry,LatheGeometry,ExtrudeGeometry,Shape,Vector2,MeshStandardMaterial,DirectionalLight,HemisphereLight,PMREMGenerator,PCFSoftShadowMap,ACESFilmicToneMapping,PlaneGeometry,ShadowMaterial,TextureLoader,SRGBColorSpace} from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {Font} from 'three/examples/jsm/loaders/FontLoader.js';
@@ -70,12 +70,13 @@ for(let i=0;i<190;i++){const u=i/189*railEnd*.985;curve.getPointAt(u,dummy.posit
 rails.add(tie);scene.add(rails);
 const PAD=[C.orange,C.violet,C.green,C.red,C.yellow,C.blue,C.pink];
 const counts=canvas.dataset.counts.split(',').map(Number);
+const maple=mat('#ffffff',{roughness:.5});new TextureLoader().load('assets/art/3d/wood.webp',t=>{t.colorSpace=SRGBColorSpace;t.anisotropy=8;maple.map=t;maple.needsUpdate=true;wake();});
 stations.forEach((st,i)=>{
  const k=st.el.dataset.stop;let toy;
  if(k==='name'){toy=new Group();const a=text('KRISHNA',2.05,.7,[C.red,C.yellow,C.blue,C.green,C.pink,C.orange,C.violet]),b=text('THORAT',2.05,.7,[C.blue,C.green,C.red,C.violet,C.yellow,C.pink]);a.position.y=2.75;b.position.y=.45;toy.add(a,b);}
  else if(k.startsWith('year')){toy=text(k.slice(4),2.6,.8,[PAD[i%7],PAD[(i+2)%7],PAD[(i+4)%7],PAD[(i+5)%7]]);toy.children.forEach(c=>c.position.y=.25);const g=new Group();g.add(toy);toy=g;}
  else toy=k==='tray'?toys.tray(counts):toys[k]();
- const g=new Group();g.position.set(st.x,st.y-.75,k==='cup'?0:-1.5);const deck=k==='name'?mesh(box(9.4,.5,3,.2),PAD[i%7],0,-.25):mesh(cyl(3.35,3.35,.5,80),PAD[i%7],0,-.25);if(k!=='cup')g.add(deck);g.add(toy);scene.add(g);st.group=g;st.toy=toy;st.spin=0;st.v=0;st.hit=0;
+ const g=new Group();g.position.set(st.x,st.y-.75,k==='cup'?0:-1.5);const deck=k==='name'?mesh(box(9.4,.5,3,.2),maple,0,-.25):mesh(cyl(3.35,3.35,.5,80),PAD[i%7],0,-.25);if(k!=='cup')g.add(deck);g.add(toy);scene.add(g);st.group=g;st.toy=toy;st.spin=0;st.v=0;st.hit=0;
 });
 const marble=mesh(ball(R,64),mat(C.red,{roughness:.08,metalness:.1}));const stripe=mesh(new TorusGeometry(R*.985,.055,14,70),C.cream);marble.add(stripe);scene.add(marble);
 /* ---------- moving ---------- */

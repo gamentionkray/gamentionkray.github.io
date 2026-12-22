@@ -13,3 +13,7 @@ header{position:relative;display:grid;grid-template-columns:repeat(12,1fr);gap:1
 .skill-groups{grid-template-columns:repeat(4,1fr);gap:2rem 1.5rem}.skill-group{border-top:1px solid;padding-top:.8rem}.skill-group h3{font-size:1.15rem}.skill-group .stack{display:block;font-size:1rem;font-weight:300}.learning{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem}.learning h2{grid-column:1/-1}.learning h3{font-size:1.15rem;margin-bottom:.3rem}
 footer{background:#111;color:#efeeea;margin-inline:calc(clamp(1.1rem,2.5vw,2.2rem)*-1);padding:4rem clamp(1.1rem,2.5vw,2.2rem) 9rem}footer h2{font-size:clamp(2.2rem,8vw,8.5rem);font-weight:800;line-height:.92}footer .email{color:#ff8a5c;font-weight:500}.footer-links{margin:1.5rem 0}
 @media(max-width:850px){header{display:block}header>div{width:62%;margin:1.5rem 0 1.5rem auto}.work,.job,.job-body,.learning{display:block}.work h3{font-size:clamp(2rem,10.5vw,4rem);margin-bottom:.35em}.skill-groups{grid-template-columns:1fr 1fr}.job .dates{margin:0}}@media(max-width:480px){.skill-groups{grid-template-columns:1fr}}
+
+/* Finer black and white, calmer small type, name inside the first view */
+header .portrait{filter:grayscale(1) contrast(1.14) brightness(1.03)}.learning :is(h3,p,li),.skill-group :is(h3,li){line-height:1.55}.learning h3{margin-bottom:.35rem;letter-spacing:-.045em}
+@media(min-width:1000px){header .portrait{height:min(46vh,560px);width:auto;margin-left:auto;object-fit:cover;object-position:50% 25%}}

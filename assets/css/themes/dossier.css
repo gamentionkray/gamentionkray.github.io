@@ -23,3 +23,6 @@ body{background:#2c352f}body:before{content:"";position:fixed;inset:0;z-index:-1
 .js:not(.warm) .photo{background-image:none}
 @media(max-width:850px){.photo{width:118px}.pencil{width:170px;right:0}.stain{width:120px}.clip{left:40px}}
 .world-nav{background:linear-gradient(#141a16d9,#141a1600);text-shadow:0 1px 3px #000}
+
+/* Measured contrast fixes */
+.world-nav .brand{color:#fff}

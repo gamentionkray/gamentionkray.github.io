@@ -12,3 +12,10 @@ header{display:grid;grid-template-columns:1.15fr 1fr;gap:1rem 2rem;align-items:c
 .skill-groups{gap:0;border:2px solid;grid-template-columns:1fr}.skill-group{display:grid;grid-template-columns:210px 1fr;border-bottom:1px solid}.skill-group:last-child{border:0}.skill-group h3{margin:0;padding:.8rem 1.2rem;border-right:2px solid;font-size:1.15rem}.skill-group .stack{margin:0;padding:.8rem 1.2rem;align-items:center}
 .learning{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}.learning h2{grid-column:1/-1}.learning h3{margin-bottom:.2rem}footer{border-top:3px solid;padding-top:2rem}
 @media(max-width:800px){header,.learning,.job,.skill-group{grid-template-columns:minmax(0,1fr)}.sheet:first-child{grid-column:auto;display:block}.job .dates,.skill-group h3{border-right:0;padding-bottom:0}.block tr{display:grid;grid-template-columns:auto 1fr}.block th{width:auto}.zoom{justify-content:flex-start}}
+
+/* Finer drawing, seal, folded sheet */
+.hat.hat{fill:url(#hatch)}.flat{fill:none;stroke-width:1.4}.flat path,.flat circle{vector-effect:non-scaling-stroke}.flat .teeth{stroke-width:7}.axo .dash{opacity:.8}
+.frame{position:relative}.frame:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0000 calc(33.3% - 26px),#0002 33.3%,#ffffff24 calc(33.3% + 1px),#0000 calc(33.3% + 26px) calc(66.6% - 26px),#ffffff1f 66.6%,#0002 calc(66.6% + 1px),#0000 calc(66.6% + 26px)),repeating-linear-gradient(#0000 0 674px,#0002 700px,#ffffff24 701px,#0000 727px 900px)}
+header{position:relative}.seal{position:absolute;right:1.2rem;bottom:-3.2rem;width:132px;rotate:-11deg;fill:none;stroke:#ffe59a;stroke-width:3;opacity:.92}.seal text{fill:#ffe59a;stroke:none;font:20px var(--mono)}.seal>path{stroke-width:8;stroke-linecap:round}
+.block{border:4px double}.block td{font-size:1.15rem}
+@media(max-width:800px){.seal{position:static;width:112px;margin:1rem 0 0 auto;display:block}}

@@ -17,3 +17,5 @@ footer{background:#20201d;color:#f5f3eb;margin-inline:calc(clamp(1.1rem,3vw,2.5r
 .grid-overlay{display:none;position:absolute;inset:0 clamp(1.1rem,3vw,2.5rem);grid-template-columns:repeat(12,1fr);gap:1.5rem;pointer-events:none;z-index:5}.grid-overlay i{background:#0a7cff2b}.grid .grid-overlay{display:grid}
 .abt .about{font-size:clamp(1.5rem,4vw,3.6rem);line-height:1.050;font-weight:700;letter-spacing:-.045em;max-width:24em}
 @media(max-width:800px){.poster{min-height:600px}.poster h1{margin-top:4.5rem}.poster-text{grid-column:1/-1;margin-top:3rem}.arcs{width:120%;bottom:-10%;right:-50%;opacity:.9}.poster-text{background:var(--accent);padding:.8rem .8rem 0 0;width:min(100%,21rem)}.work>*,.work>:not(.work-meta):not(h3),.job>*,.work-meta{grid-column:1/-1!important;grid-row:auto}.job-body{display:block}.skill-groups{grid-template-columns:1fr 1fr}.learning{display:block}}
+
+.poster{overflow:hidden}.arcs{overflow:visible}
