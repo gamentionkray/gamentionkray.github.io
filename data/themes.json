@@ -498,7 +498,7 @@
   "slug": "dota2",
   "name": "Dota 2",
   "category": "Gaming",
-  "description": "A hero screen with projects as abilities on Q, W, E, R, D, F and G.",
+  "description": "The current hero page: talents, ability details, and Q, W, E, R, D, F, G to switch projects.",
   "bg": "#0b0d10",
   "fg": "#dfe0dc",
   "accent": "#e3b866",
@@ -507,7 +507,7 @@
   "projects": "abilities",
   "file": "dota2.html",
   "new": false,
-  "interaction": "A hero screen with projects as abilities on Q, W, E, R, D, F and G."
+  "interaction": "The current hero page: talents, ability details, and Q, W, E, R, D, F, G to switch projects."
  },
  {
   "slug": "chalkboard",
