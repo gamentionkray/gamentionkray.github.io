@@ -68,9 +68,6 @@ offs.forEach(o=>rails.add(mesh(new TubeGeometry(new CatmullRomCurve3(o),1500,.08
 const tie=new InstancedMesh(new CapsuleGeometry(.055,.72,4,10),mat(C.cream),190),dummy=new Object3D();tie.castShadow=true;
 for(let i=0;i<190;i++){const u=i/189*railEnd*.985;curve.getPointAt(u,dummy.position);curve.getTangentAt(u,tan);lat.crossVectors(tan,up).normalize();dummy.position.y-=.5;dummy.quaternion.setFromUnitVectors(up,lat);dummy.updateMatrix();tie.setMatrixAt(i,dummy.matrix);}
 rails.add(tie);scene.add(rails);
-// One mast holds every deck.
-const depth=(stops.length-1)*gap;scene.add(mesh(cyl(.42,.42,depth+40,32),C.cream,0,-depth/2,-7));
-const arm=s=>{const c=new CatmullRomCurve3([new Vector3(0,-1.4,0),new Vector3(-s*1.2,-2.1,-2.2),new Vector3(-s*4.1,-2.6,-5.5)]);return mesh(new TubeGeometry(c,40,.26,16),C.cream);};
 const PAD=[C.orange,C.violet,C.green,C.red,C.yellow,C.blue,C.pink];
 const counts=canvas.dataset.counts.split(',').map(Number);
 stations.forEach((st,i)=>{
@@ -78,7 +75,7 @@ stations.forEach((st,i)=>{
  if(k==='name'){toy=new Group();const a=text('KRISHNA',2.05,.7,[C.red,C.yellow,C.blue,C.green,C.pink,C.orange,C.violet]),b=text('THORAT',2.05,.7,[C.blue,C.green,C.red,C.violet,C.yellow,C.pink]);a.position.y=2.75;b.position.y=.45;toy.add(a,b);}
  else if(k.startsWith('year')){toy=text(k.slice(4),2.6,.8,[PAD[i%7],PAD[(i+2)%7],PAD[(i+4)%7],PAD[(i+5)%7]]);toy.children.forEach(c=>c.position.y=.25);const g=new Group();g.add(toy);toy=g;}
  else toy=k==='tray'?toys.tray(counts):toys[k]();
- const g=new Group();g.position.set(st.x,st.y-.75,k==='cup'?0:-1.5);const deck=k==='name'?mesh(box(9.4,.5,3,.2),PAD[i%7],0,-.25):mesh(cyl(3.35,3.35,.5,80),PAD[i%7],0,-.25);if(k!=='cup')g.add(deck,mesh(cyl(1.5,.5,1.1,48),C.cream,0,-1),arm(st.s));g.add(toy);scene.add(g);st.group=g;st.toy=toy;st.spin=0;st.v=0;st.hit=0;
+ const g=new Group();g.position.set(st.x,st.y-.75,k==='cup'?0:-1.5);const deck=k==='name'?mesh(box(9.4,.5,3,.2),PAD[i%7],0,-.25):mesh(cyl(3.35,3.35,.5,80),PAD[i%7],0,-.25);if(k!=='cup')g.add(deck);g.add(toy);scene.add(g);st.group=g;st.toy=toy;st.spin=0;st.v=0;st.hit=0;
 });
 const marble=mesh(ball(R,64),mat(C.red,{roughness:.08,metalness:.1}));const stripe=mesh(new TorusGeometry(R*.985,.055,14,70),C.cream);marble.add(stripe);scene.add(marble);
 /* ---------- moving ---------- */
