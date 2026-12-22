@@ -15,6 +15,21 @@
   "interaction": "One quiet column. Projects open in place, and focus mode hides everything else."
  },
  {
+  "slug": "grandpuneauto",
+  "name": "Grand Pune Auto",
+  "category": "New",
+  "description": "An open-world game parody where the auto is a rickshaw. Missions, a radio, cheat codes and hidden chai.",
+  "bg": "#15122e",
+  "fg": "#ffffff",
+  "accent": "#ffb0c8",
+  "font": "sans",
+  "layout": "open-world",
+  "projects": "open-world",
+  "file": "grandpuneauto.html",
+  "new": true,
+  "interaction": "An open-world game parody where the auto is a rickshaw. Missions, a radio, cheat codes and hidden chai."
+ },
+ {
   "slug": "timemachine",
   "name": "Time Machine",
   "category": "New",
