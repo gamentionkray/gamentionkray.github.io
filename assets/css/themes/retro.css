@@ -16,3 +16,11 @@ header{position:relative;margin-inline:calc(50% - 50vw);padding:clamp(3rem,10vh,
 .learning{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}.learning h2{grid-column:1/-1}footer{padding:4rem max(1.1rem,calc(50vw - 572px)) 9rem;margin-inline:calc(50% - 50vw);background:linear-gradient(var(--ye) 0 14px,#e8792b 14px 28px,var(--or) 28px 42px,var(--br) 42px);color:#f8e7c4}footer h2{color:var(--ye);margin-top:2rem}
 @media(max-width:1100px){header>div{max-width:440px}.rainbow{width:50%}}
 @media(max-width:850px){header>div{max-width:none}.hifi,.sleeve,.notes,.job,.learning{grid-template-columns:minmax(0,1fr)}.rainbow{display:none}header{min-height:0;padding-block:2.5rem 6.5rem;background:linear-gradient(#0000 calc(100% - 70px),#5b2a17 0 calc(100% - 56px),#c2431f 0 calc(100% - 42px),#e8792b 0 calc(100% - 28px),#f3b13d 0 calc(100% - 14px),#2f7f77 0)}.deck{padding:18px}.art{min-height:150px}.job{gap:.4rem}.notes .portrait{width:190px}.tracks button{grid-template-columns:1.5rem 1fr}.tracks small{display:none}}
+/* ---- printed and polished ---- */
+.deck{background:#7a4222 url(../../art/retro/wood.webp?v=49cb6d38)}.arm{width:auto;height:84%;aspect-ratio:330/1143;right:9%;top:22px;transform-origin:45% 21.7%;rotate:-5deg}.playing .arm{rotate:calc(21deg + var(--sel,0)*2.4deg)}.knobs{right:26px;bottom:24px}
+.art{background:url(../../art/retro/covers.webp?v=6cd402dd) calc(var(--sel,0)*100%/6) 0/700% 100%;aspect-ratio:1;min-height:0;transition:none}.sleeve{align-items:center}
+.hifi{position:relative}.spk{position:absolute;width:150px;height:auto;top:70px;filter:drop-shadow(0 18px 14px #43200f66)}.spk.l{left:-178px}.spk.r{right:-178px}@media(max-width:1520px){.spk{display:none}}
+.tool{float:right;width:120px;aspect-ratio:1;margin:-.9rem -.8rem .2rem .4rem;background:url(../../art/retro/tools.webp?v=2ee28660) calc(var(--i)*100%/6) 0/700% 100%;filter:drop-shadow(3px 6px 4px #0004)}
+.js:not(.warm) :is(.art,.tool){background-image:none}
+@media(max-width:850px){.sleeve .art{width:100%}}
+.tool{float:none;display:block;margin:-.4rem 0 .3rem -.3rem}@media(max-width:420px){.world-nav .brand{font-size:1.25rem}.world-nav button{padding-inline:.9rem;font-size:.9rem}}
