@@ -37,6 +37,23 @@ button[aria-pressed=true]{background:#1b1503;color:#ffc22e}
 .lucky path{stroke-dasharray:1;stroke-dashoffset:0}
 .lucky:hover{rotate:2deg;scale:1.05}.lucky:hover path{animation:loop .6s ease-out}
 @keyframes loop{from{stroke-dashoffset:1}}
+.choice{border:0;padding:0;width:min(920px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);border-radius:18px;background:#fffdf6;color:#1b1503;overflow:auto;box-shadow:0 30px 90px #3a270099}
+.choice[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}
+.choice::backdrop{background:#2b1e00a6}
+.choice>img{display:block;width:calc(100% - 1.6rem);height:auto;aspect-ratio:16/10;object-fit:cover;margin:1.6rem 0 1.6rem 1.6rem;border-radius:10px;box-shadow:0 0 0 1px #1b150326}
+.choice>div{padding:2rem 1.8rem 1.6rem}
+.choice h2{font:400 clamp(2.4rem,5vw,3.5rem)/1 hand,cursive;padding-right:2.4rem}
+.choice .about-it{margin:.8rem 0 1.4rem;font-size:1.15rem}
+.acts{display:flex;flex-wrap:wrap;gap:.7rem}
+.acts>*{display:inline-flex;align-items:center;justify-content:center;flex:1 1 9rem;min-height:54px;padding:0 1.2rem;border:2px solid #1b1503;border-radius:12px;font-weight:600;font-size:1.1rem;text-decoration:none}
+.acts .open{background:#1b1503;color:#ffc22e}.acts .open:hover{background:#3d2f07}
+.acts .copy{background:#ffc22e}.acts .copy:hover{background:#ffd566}
+.choice .how{margin:1.1rem 0 0;color:#4d400f}
+.choice .said{font-weight:600;color:#9c1f17;min-height:1.6em;margin:.5rem 0 0}
+.choice summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:.25em}
+.choice textarea{display:block;width:100%;font:14px/1.5 hk,Arial,sans-serif;padding:.8rem;border:1px solid #1b150355;border-radius:10px;background:#fff;color:inherit;resize:vertical}
+.choice .close{position:absolute;right:.7rem;top:.7rem;width:44px;padding:0;border:0;background:#fffdf6;font-size:1.7rem;line-height:1;z-index:1}
+@media(max-width:700px){.choice[open]{grid-template-columns:minmax(0,1fr)}.choice>img{width:calc(100% - 2rem);margin:1rem 1rem 0}.choice>div{padding:1.3rem 1.2rem}}
 html:not(.js) :is(.filters,.lucky){display:none}
 @media(max-width:1000px){.routes{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.lucky{margin:-.6rem 0 0;order:1;padding:.9rem 2rem 1.1rem}.ask p{order:0}.ask .routes{order:2}.who nav{margin:0;width:100%;justify-content:space-between}.routes{gap:1.4rem 1rem}.routes strong{font-size:1.15rem}.filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-1rem;padding:4px 1rem;scrollbar-width:none;width:100vw;max-width:none}.filters button{white-space:nowrap}}

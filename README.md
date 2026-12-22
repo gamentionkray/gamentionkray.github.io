@@ -14,6 +14,9 @@ assets/js/themes/<slug>.js is loaded only by that theme. The 3D bundle is built 
 `npx esbuild src/3d.js --bundle --minify --format=iife --target=es2021 --outfile=assets/js/themes/3d.js` after `npm i --no-save three@0.170 esbuild`.
 Living Ink samples assets/img/krishna-ink.webp: red holds the dark tones, green the light tones.
 
+## Prompts
+Visitors can copy a prompt for each theme from the home page. scripts/recipes.mjs holds one design brief per theme, and scripts/prompts.mjs adds the fonts and colours from its stylesheet. A new theme needs a recipe or the build stops.
+
 ## Theme implementation
 - scripts/worlds.mjs: shared factual atoms (projects, career, skills, contact).
 - scripts/worlds/*.mjs: one renderer per theme, grouped by family.

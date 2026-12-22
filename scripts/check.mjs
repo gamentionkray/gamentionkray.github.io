@@ -42,6 +42,9 @@ for(const t of themes){
 // Home page: a choice of every theme, never a theme itself.
 const front=fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const t of themes)assert(front.includes(`href="${t.file}"`),`index.html: missing ${t.file}`);
+const prompts=JSON.parse(fs.readFileSync(path.join(root,'assets/js/prompts.js'),'utf8').replace(/^window\.THEME_PROMPTS=|;\s*$/g,''));
+for(const t of themes)assert(prompts[t.slug]?.includes(t.name)&&prompts[t.slug].length>2500&&!prompts[t.slug].includes('undefined'),`${t.slug}: prompt missing or thin`);
+assert.equal(new Set(themes.map(t=>prompts[t.slug].split('THE LOOK')[1].split('COLOURS')[0])).size,themes.length,'Every prompt needs its own look');
 assert(!themes.some(t=>t.file==='index.html'),'index.html must stay the chooser');
 for(const f of fs.readdirSync(root).filter(f=>f.endsWith('.html')))assert(!/pulse-widget|pulse\.hire\.rest/.test(fs.readFileSync(path.join(root,f),'utf8')),`${f}: Pulse widget must stay removed`);
 const picker=fs.readFileSync(path.join(root,'assets/js/template-switcher.js'),'utf8');
