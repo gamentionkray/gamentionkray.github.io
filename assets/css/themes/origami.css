@@ -26,3 +26,6 @@ body{background:#f3e9dd url(../../art/origami/paper.webp?v=155e78c2)}.crane{heig
 @media(max-width:800px){.flock{position:static;display:block;height:300px;margin:1rem auto 0}.abt{min-height:0}.plane{width:170px;top:-10px;right:0}.model{width:150px}}
 @media(prefers-reduced-motion:reduce){.flock,.plane{animation:none}}
 @media(max-width:800px){.plane{top:-46px}}
+
+/* Last refinements */
+.fold .work{background-image:linear-gradient(90deg,#0000 calc(33.3% - 22px),#0000001f 33.3%,#ffffff8c calc(33.3% + 1px),#0000 calc(33.3% + 20px) calc(66.6% - 20px),#ffffff80 66.6%,#0000001c calc(66.6% + 1px),#0000 calc(66.6% + 22px))}

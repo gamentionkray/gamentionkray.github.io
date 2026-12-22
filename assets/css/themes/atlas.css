@@ -23,3 +23,6 @@ body{background:#eee0bf url(../../art/atlas/paper.webp?v=23efbc86) 0 0/520px}.wo
 .mid .portrait{filter:none;background:#f6ebcd;object-fit:cover}
 .js:not(.warm) .pin{background-image:none}
 @media(max-width:1150px){.sea{height:230px;bottom:auto}.sea .rose{display:none}}
+
+/* Last refinements */
+.map-stop i{background:radial-gradient(circle,var(--red) 0 24%,#f6ebcd 27%);position:relative}.map-stop i:after{content:"";position:absolute;inset:-11px;border:1.500px dashed var(--red);border-radius:50%;opacity:.7}.work{background:repeating-radial-gradient(ellipse at calc(20% + var(--i)*11%) calc(110% - var(--i)*9%),#0000 0 21px,#8a6d3633 22px 23px),repeating-radial-gradient(ellipse at calc(96% - var(--i)*7%) -6%,#0000 0 17px,#8a6d3624 18px 19px,#0000 20px 90px) 100% 0/46% 40% no-repeat,#f6ebcd}

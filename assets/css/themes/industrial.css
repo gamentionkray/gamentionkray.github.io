@@ -29,3 +29,6 @@ header,.bench,.career,.skills,.learning,footer{background:url(../../art/industri
 .js:not(.warm) :is(.tool,.degree){background-image:none}
 @media(max-width:800px){.show{float:none;width:min(240px,76%);margin:0 auto 1rem}}
 .sheet .subtitle,.sheet .stack{overflow:hidden}
+
+/* Last refinements */
+.stripe{mask:linear-gradient(#000,#000),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.35' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 7.8'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/260px;mask-composite:intersect}

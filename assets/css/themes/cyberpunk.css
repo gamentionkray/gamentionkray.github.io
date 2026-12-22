@@ -56,3 +56,6 @@ header{min-height:min(88vh,900px)}
 /* Measured contrast fixes */
 figcaption{color:#000;font-weight:700}
 figcaption{background:#ff5c9f}
+
+/* Last refinements */
+figure:before{filter:drop-shadow(0 0 7px var(--c2))}.project-reader{box-shadow:inset 0 0 0 1px #ffffff1f,inset 0 0 60px color-mix(in srgb,var(--c) 14%,#0000)}.data{border-left:4px solid var(--c)}

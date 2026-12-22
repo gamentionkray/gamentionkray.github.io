@@ -32,3 +32,6 @@ header .scene:after{content:"";position:absolute;inset:0;background:linear-gradi
 .job{border-left:26px solid #5a1f1c;border-image:linear-gradient(90deg,#3b1210,#8a3a30 40%,#c79a3e 88%,#6b4a12) 1}
 .js:not(.warm) :is(.low,.bookopen){background-image:none}
 @media(max-width:850px){header .scene:after{background:linear-gradient(#101a14b3,#101a14d9)}.library-book span{font-size:1.15rem}.case{padding:10px 8px 14px}.shelf{height:330px}.low{height:120px}img.lamp{display:none}.job{border-left-width:14px}}
+
+/* Last refinements */
+.skill-group{position:relative;padding-bottom:2.4rem}.skill-group:after{content:"";position:absolute;left:50%;bottom:11px;width:15px;height:15px;margin-left:-8px;border-radius:50%;background:#1f140c;box-shadow:inset 0 2px 3px #000,0 1px #fff}

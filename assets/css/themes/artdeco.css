@@ -25,3 +25,6 @@ h2:after{width:min(330px,82%);height:36px;bottom:-1.05em;background:url(../../ar
 footer{max-width:900px;margin:3rem auto 8rem;padding:clamp(3.4rem,8vw,5.6rem) 3rem;background:url(../../art/artdeco/ticket.webp?v=50a17f33) center/100% 100% no-repeat;color:#17342e}footer h2{background:none;color:#17342e;margin-bottom:.4em}footer h2:after{display:none}
 .js:not(.warm) :is(.emb,footer){background-image:none}
 @media(max-width:900px){footer{padding:4.4rem 2.6rem}.emb{width:130px}.bill{padding-inline:2.2rem}}
+
+/* Last refinements */
+.act summary:after,.act[open] summary:after{content:"";justify-self:end;width:30px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 7l6 6 6-6M4 3l6 6 6-6' fill='none' stroke='%23d9b566' stroke-width='1.6' stroke-linecap='square'/%3E%3C/svg%3E") 50%/contain no-repeat;transition:rotate .25s}.act[open] summary:after{rotate:180deg}.towers i{background:repeating-linear-gradient(90deg,#0000 0 11px,#f3dc9c 11px 12px,#9a7636 12px 13px,#0000 13px 22px),linear-gradient(#1f3b36,#0c1413)}

@@ -31,3 +31,7 @@ body{background:#33231a}body:before{content:"";position:fixed;inset:0;z-index:-1
 @media(max-width:850px){.fern{right:-22px;top:70px;bottom:auto;width:104px;rotate:20deg}.ring{right:-30px;top:-46px;opacity:.5}}
 .leaf,.wax,.fern,.string{height:auto}.fern{transition:opacity .4s}header:has(.stamp:not([hidden])) .fern{opacity:0}
 @media(max-width:850px){.leaf{right:52px;top:-92px;width:80px}.wax{width:66px;right:8px;top:-64px}.post h2{padding-right:120px}}
+
+/* Last refinements */
+.stamp{mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.35' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 7.2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/190px}.entry:before{width:20px;height:20px;left:-12px;border-radius:52% 48% 57% 43%/46% 55% 45% 54%;background:radial-gradient(circle at 36% 30%,#b9513a,#7d2a1c 45%,#4d150c);box-shadow:0 2px 4px #0007}
+.stamp{opacity:1}
