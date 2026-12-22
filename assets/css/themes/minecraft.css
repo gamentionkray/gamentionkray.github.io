@@ -15,3 +15,13 @@ main>.about{font-size:1.5rem;line-height:1.400;text-shadow:3px 3px #2b1b0d;paddi
 .jobs{gap:14px}.job{background:#212121;box-shadow:inset 3px 3px #555,inset -3px -3px #000,0 0 0 3px #000;padding:1.2rem;display:grid;grid-template-columns:70px 1fr;gap:.2rem 1.3rem}.ico{grid-row:1/4;width:70px;height:70px;background:#8b6d2f;box-shadow:inset 3px 3px #f7e08a,inset -3px -3px #6b4a12;padding:13px}.job .dates{color:#ffff6b;margin:0}.job h3{margin:0;font-size:1.5rem}.job-body{grid-column:2}
 .skill-groups{gap:12px}.skill-group{background:#8b8b8b;box-shadow:inset 3px 3px #373737,inset -3px -3px #fff;padding:1rem;color:#fff;text-shadow:2px 2px #3f3f3f}.gui .stack li{background:#5e5e5e}.tip .stack li{background:#3c2a63}.gui .learning{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.learning h2{grid-column:1/-1}.learning h3{font-size:1.2rem;margin-bottom:.2rem}footer{padding-block:3rem 9rem}.footer-links{gap:12px;margin:1.5rem 0}
 @media(max-width:750px){.inv .selector{grid-template-columns:repeat(4,1fr)}.inv .selector button{font-size:clamp(.66rem,3.2vw,.92rem);padding-inline:0}.tip h3{font-size:1.6rem}.inv .px{width:38px}.gui .learning{grid-template-columns:1fr}.terrain-cell{aspect-ratio:1}.hotbar button{width:calc(33% - 6px)}.sunb{width:60px;height:60px;top:20px}.cl{display:none}.job{grid-template-columns:46px 1fr}.ico{width:46px;height:46px;padding:8px}.job-body{grid-column:1/-1}}
+
+/* Hills, items and advancements on one grid */
+.it,.aw,.hotbar .erase{image-rendering:pixelated;display:block}
+header{background:linear-gradient(#1f5cb8,#3a78cc)}.build{background:url(../../art/minecraft/hills.webp?v=6d0079e4) 50% calc(31.8vw - 196px)/960px 196px repeat-x,linear-gradient(#3a78cc,#a9ccff);image-rendering:pixelated}
+
+.inv .it{width:80px;height:80px;background:url(../../art/minecraft/items.webp?v=40329671) calc(var(--i)*100%/6) 0/700% 100% no-repeat}.aw{width:100%;height:100%;background:url(../../art/minecraft/awards.webp?v=69afa4b1) calc(var(--i)*100%/4) 0/500% 100% no-repeat}.ico{width:98px;height:98px;padding:9px}.job{grid-template-columns:98px 1fr}
+.hotbar .erase{background:url(../../art/minecraft/pick.webp?v=1143ae02) 50%/100% no-repeat;width:48px;height:48px;margin:-5px}
+.js:not(.warm) :is(.it,.aw){background-image:none}
+@media(max-width:750px){.inv .it{width:60px;height:60px}.ico{width:58px;height:58px}.job{grid-template-columns:58px 1fr}.build{background-position:50% calc(51vw - 98px),0 0;background-size:480px 98px,auto}}
+@media(min-width:751px) and (max-width:1100px){.cl{display:none}header h1{max-width:6.5em;font-size:4.8rem}}

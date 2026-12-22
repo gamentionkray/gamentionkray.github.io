@@ -18,3 +18,14 @@ h2{font-size:clamp(2.5rem,6vw,4.8rem)}.jobs{gap:0}.job{display:grid;grid-templat
 footer{padding-top:0;padding-inline:0;margin-bottom:7rem}footer h2,.bench>h2{background-size:auto;color:#fff;background:linear-gradient(#1c1f20,#1c1f20) 0 0/100% 100%;border-bottom:14px solid;border-image:repeating-linear-gradient(-45deg,#1c1f20 0 14px,var(--haz) 14px 28px) 14;padding:1rem 1.5rem}footer>:not(h2){margin-left:1.5rem}footer .email{font-weight:700}.footer-links{margin-block:1rem;flex-wrap:wrap}.footer-links .link{background:none;border:0;padding:0;text-decoration:underline;text-transform:none;font-weight:400}
 .abt{background:var(--haz);border:3px solid;padding:clamp(1.3rem,3vw,2.5rem);margin:1.5rem 0}.abt .about{font-size:clamp(1.5rem,3vw,2.3rem);font-weight:700;line-height:1.150;margin:0;max-width:none}
 @media(max-width:800px){header,.rack,.job,.learning{grid-template-columns:1fr}header>*{grid-column:1!important;grid-row:auto!important}.rack .selector{grid-template-columns:1fr 1fr}.rack button{font-size:1.05rem;gap:.5rem;padding:.4rem;min-height:48px}.rack [aria-pressed=true]{translate:0}.rack{padding-inline:.8rem}}
+
+/* Steel, tread plate, painted machines */
+body{background:#6d7071 url(../../art/industrial/floor.webp?v=5695365c) 0 0/380px}
+header,.bench,.career,.skills,.learning,footer{background:url(../../art/industrial/steel.webp?v=fa58f51c) 0 0/520px,#e0e3e2;background-blend-mode:screen;box-shadow:inset 0 0 0 6px #e4e5e1,inset 0 0 0 7px #8d9291,0 14px 26px #0007}
+.plate{background:url(../../art/industrial/steel.webp?v=fa58f51c) 0 0/420px}
+.sheet{position:relative}.show{float:right;width:min(44%,340px);margin:0 0 1rem 1.5rem}.unit{display:none;width:100%;aspect-ratio:1;background:url(../../art/industrial/units.webp?v=5ffe08bc) calc(var(--i)*100%/6) 0/700% 100% no-repeat;filter:drop-shadow(0 12px 8px #0005)}.show .on,.show:not(:has(.on)) :first-child{display:block}
+.skill-group{position:relative;padding-top:1.1rem;overflow:hidden}.tool{float:right;width:92px;aspect-ratio:1;margin:-.4rem -.3rem 0 .6rem;background:url(../../art/industrial/tools.webp?v=adee923c) calc(var(--i)*100%/6) 0/700% 100% no-repeat;filter:drop-shadow(0 5px 3px #0005)}.skill-group h3{overflow:hidden;min-height:78px;display:flex;align-items:flex-end}.skill-group .stack{clear:both}
+.degree{padding-left:112px;min-height:128px;background:url(../../art/industrial/tag0.webp?v=afb794a3) 0 0/92px no-repeat;margin-bottom:1.4rem}.degree+.degree{background-image:url(../../art/industrial/tag1.webp?v=d6ddf7d7)}
+.js:not(.warm) :is(.tool,.degree){background-image:none}
+@media(max-width:800px){.show{float:none;width:min(240px,76%);margin:0 auto 1rem}}
+.sheet .subtitle,.sheet .stack{overflow:hidden}

@@ -21,3 +21,11 @@ footer{border-top:4px double;padding:1.5rem 0 7rem;text-align:center}footer h2{f
 .edition{--bg:#ffe4d3;background:#ffe4d3}
 @media(max-width:900px){.mast{grid-template-columns:1fr}.ear{display:none}.front{display:block}.front .story,.splash{border-right:0;padding:0!important;margin:0 0 1.5rem}.front .story{border-top:3px double!important;padding-top:.9rem!important}.jobs{columns:1}.skill-groups,.skill-group:last-child{grid-template-columns:1fr 1fr}.learning{grid-template-columns:1fr}.dateline span:last-child{display:none}}
 @media(max-width:460px){.splash figure{float:none;width:100%;margin-right:0}.dateline{font-size:.8rem}}
+
+/* Engravings on newsprint */
+body{background:#f3eee1 url(../../art/newspaper/paper.webp?v=88efdb0a) 0 0/420px;background-blend-mode:luminosity}.edition{background-color:#ffd9c4}
+.crest{grid-column:1/-1;justify-self:center;width:min(430px,78%);aspect-ratio:1934/471;margin-bottom:-.9rem;background:url(../../art/newspaper/mast.webp?v=b79237c5) 50%/contain no-repeat;mix-blend-mode:multiply}
+.splash .portrait{filter:brightness(1.09) contrast(1.15);mix-blend-mode:multiply;aspect-ratio:.86;object-position:50% 30%}
+.cut{float:right;width:128px;aspect-ratio:1;margin:0 0 .4rem .9rem;background:url(../../art/newspaper/leads.webp?v=f766d742) calc(var(--i)*100%/6) 0/700% 100% no-repeat}.second .cut,.third .cut{width:150px}.front .story:nth-child(5) .cut,.front .story:nth-child(4) .cut{width:170px}
+.ad{display:block;width:104px;aspect-ratio:1;margin:0 auto .5rem;background:url(../../art/newspaper/ads.webp?v=d74afce0) calc(var(--i)*100%/6) 0/700% 100% no-repeat}
+.js:not(.warm) .ad{background-image:none}
