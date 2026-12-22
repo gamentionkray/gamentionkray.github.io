@@ -1,4 +1,8 @@
 node_modules/
 .impeccable/review/
 .impeccable/build/
-art/
+/art/**
+!/art/*/
+!/art/AUDIT.md
+!/art/log.csv
+!/art/*/STYLE.md

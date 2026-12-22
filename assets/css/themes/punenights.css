@@ -99,36 +99,6 @@ h2 {
 .go a {
   font-weight: 700;
 }
-.strip {
-  display: block;
-  position: relative;
-  height: 56px;
-  overflow: hidden;
-  background:
-    linear-gradient(
-      90deg,
-      #8f7ae0,
-      #ffa9b8 50%,
-      #8f7ae0);
-  color: #251046;
-  text-decoration: none;
-  text-align: center;
-  font-weight: 700;
-  letter-spacing: .08em;
-  line-height: 56px;
-}
-.strip svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.strip span {
-  position: relative;
-  background: #ffa9b8;
-  padding: 0 .8em;
-  border-radius: 99px;
-}
 .world-nav {
   padding-right: min(30rem, 42vw);
 }
@@ -232,11 +202,6 @@ header {
   overflow: hidden;
   background: var(--deep);
 }
-.panel svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
 .cover:before {
   content: "";
   position: absolute;
@@ -244,44 +209,45 @@ header {
   background: var(--deep);
   border-radius: 4px;
 }
-html[data-hour=night] .panel {
-  filter: hue-rotate(28deg) saturate(1.05) brightness(.62);
+/* The light of the hour, laid over the painting, so faces keep their own colour. */
+.panel:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  background: linear-gradient(#7f7ad6, #a884dc);
+  transition: opacity 1s;
 }
-html[data-hour=dawn] .panel {
-  filter: hue-rotate(-14deg) saturate(.85) brightness(1.1);
+html[data-hour=night] .panel:after {
+  opacity: .92;
+}
+html[data-hour=dawn] .panel:after {
+  mix-blend-mode: soft-light;
+  background: linear-gradient(#bfeaff, #fff1dc);
+  opacity: .8;
 }
 .gold .cover:before {
   background:
     linear-gradient(
       120deg,
       #ffe58f,
-      #c98a12,
-      #fff3b8,
+      #c98a12 18%,
+      #fff3b8 34%,
+      #a86c08 52%,
+      #ffe58f 70%,
       #c98a12);
+  box-shadow: 0 0 40px #ffd23f80, inset 0 0 0 2px #fff6cf, inset 0 0 0 5px #8a5a06;
 }
 .p-me {
   cursor: pointer;
 }
-.p-me .rays {
-  position: absolute;
-  inset: 0;
-}
-.p-me img {
-  position: absolute;
-  left: 50%;
-  bottom: -3%;
-  width: auto;
-  height: 97%;
-  max-width: none;
-  translate: -52% 0;
-  transition: scale .6s cubic-bezier(.2, 1.6, .4, 1);
-  transform-origin: 50% 100%;
-}
-.bighead .p-me img {
+.bighead .p-me .who {
   scale: 1.7;
   transform-origin: 50% 45%;
 }
-.dance :is(.p-me img, .chai-cup, .bird, h2) {
+.dance :is(.p-me .who, .chai-cup, .bird, h2) {
   animation: dance .61s ease-in-out infinite alternate;
 }
 @keyframes dance {
@@ -303,20 +269,9 @@ html[data-hour=dawn] .panel {
 .honk:focus-visible {
   outline-offset: -8px;
 }
-.auto {
-  animation: idle .28s linear infinite alternate;
-}
 @keyframes idle {
   to {
     transform: translateY(-2.5px);
-  }
-}
-.lane {
-  animation: lane .7s linear infinite;
-}
-@keyframes lane {
-  to {
-    stroke-dashoffset: 108;
   }
 }
 .beep .auto {
@@ -330,12 +285,6 @@ html[data-hour=dawn] .panel {
     transform: translateY(4px);
   }
 }
-.beam {
-  opacity: .38;
-}
-.beep .beam {
-  opacity: .9;
-}
 .steam path {
   stroke-dasharray: 60 200;
   animation: steam 3.4s linear infinite;
@@ -348,25 +297,8 @@ html[data-hour=dawn] .panel {
     stroke-dashoffset: 60;
   }
 }
-.flag {
-  animation: flag 1.6s ease-in-out infinite alternate;
-  transform-origin: 183px 44px;
-}
-@keyframes flag {
-  to {
-    transform: skewY(7deg) scaleX(.94);
-  }
-}
 .train {
   animation: train 9s linear infinite;
-}
-@keyframes train {
-  from {
-    transform: translate(-460px, 72px);
-  }
-  to {
-    transform: translate(480px, -75px);
-  }
 }
 .bird {
   animation: bird 2.4s ease-in-out infinite alternate;
@@ -485,12 +417,6 @@ html[data-hour=dawn] .panel {
     opacity .8s,
     translate 1.4s,
     visibility 0s .8s;
-}
-.ufo svg {
-  width: 100%;
-  height: auto;
-  display: block;
-  animation: hop 1.3s ease-in-out infinite alternate;
 }
 html[data-hour=night] .ufo {
   visibility: visible;
@@ -736,11 +662,6 @@ html[data-hour=night] .ufo.gone {
   transition: opacity .2s, scale .2s;
   z-index: 4;
 }
-.chai svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
 .chai:hover,
 .chai:focus-visible {
   opacity: 1;
@@ -821,20 +742,6 @@ html[data-hour=night] .ufo.gone {
 #city .roof {
   fill: var(--roof);
 }
-.kerb {
-  fill: none;
-  stroke: #17123a;
-  stroke-width: 19;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.road {
-  fill: none;
-  stroke: var(--road);
-  stroke-width: 11;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
 .names text {
   font: 700 17px var(--body);
   fill: #e7e0ff;
@@ -871,18 +778,6 @@ html[data-hour=night] .ufo.gone {
   gap: .35rem;
   font-weight: 700;
 }
-.atlas .selector button b {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: #fff;
-  color: #1a0b33;
-  font: 400 1.35rem var(--display);
-  box-shadow: 0 0 0 4px #17123a;
-  transition: scale .2s, background .2s;
-}
 .atlas .selector button span {
   position: absolute;
   left: 50%;
@@ -895,11 +790,6 @@ html[data-hour=night] .ufo.gone {
   font-size: .95rem;
 }
 .atlas .selector button:hover b {
-  scale: 1.14;
-}
-.atlas .selector button[aria-pressed=true] b {
-  background: var(--hot);
-  color: #1a0b33;
   scale: 1.14;
 }
 .atlas .selector button[aria-pressed=true] span {
@@ -1028,11 +918,6 @@ html[data-hour=night] .ufo.gone {
   margin: 12px 12px 0;
   overflow: hidden;
 }
-.job .pic svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
 .job .pic span {
   position: absolute;
   left: 1rem;
@@ -1059,17 +944,6 @@ html[data-hour=night] .ufo.gone {
 .job .back {
   position: relative;
   padding: 1.2rem 1.4rem 1rem;
-}
-.job .stamp {
-  position: absolute;
-  right: 1.1rem;
-  top: 1rem;
-  margin: 0;
-  border: 3px dashed #c22a5a;
-  color: #b31f4f;
-  font: 400 1.3rem/1 var(--display);
-  padding: .75rem .55rem;
-  rotate: 4deg;
 }
 .job .dates {
   font-weight: 700;
@@ -1149,18 +1023,6 @@ html[data-hour=night] .ufo.gone {
   overflow: hidden;
   transition: border-color .12s, background .12s;
 }
-.slot svg {
-  position: absolute;
-  left: 50%;
-  top: 41%;
-  translate: -50% -50%;
-  height: 56%;
-  fill: none;
-  stroke: #fff;
-  stroke-width: 2.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
 .slot span {
   position: absolute;
   left: 0;
@@ -1219,29 +1081,6 @@ html[data-hour=night] .ufo.gone {
   overflow: hidden;
   background: linear-gradient(#ff4f8b, #ffd36e);
   border: 4px solid #fff;
-}
-.face img {
-  position: absolute;
-  width: 236%;
-  height: auto;
-  max-width: none;
-  left: -66%;
-  top: -4%;
-}
-.face svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.face g {
-  opacity: 0;
-  translate: 0 -30px;
-  transition: opacity .2s, translate .25s;
-}
-:is(.w-topi .w-topi, .w-shades .w-shades, .w-scarf .w-scarf) {
-  opacity: 1;
-  translate: 0 0;
 }
 .wheelbox .skill-groups {
   display: block;
@@ -1313,20 +1152,6 @@ html[data-hour=night] .ufo.gone {
 .stations button[aria-pressed=true] i {
   color: #1a0b33;
 }
-.stations button:nth-child(2) {
-  background:
-    linear-gradient(
-      140deg,
-      #17697f,
-      #15285c);
-}
-.stations button:nth-child(3) {
-  background:
-    linear-gradient(
-      140deg,
-      #8f3a1c,
-      #4a1747);
-}
 .stations button[aria-pressed=true][aria-pressed=true] {
   background:
     linear-gradient(
@@ -1385,11 +1210,6 @@ html[data-hour=night] .ufo.gone {
       #6b4a0c,
       #2a1d5c 70%);
 }
-.trophy b {
-  font-size: 3rem;
-  line-height: 1;
-  color: var(--gold);
-}
 .call {
   display: grid;
   grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
@@ -1422,12 +1242,6 @@ html[data-hour=night] .ufo.gone {
   height: 26px;
   border-radius: 99px;
   background: #08061a;
-}
-.phone h2 {
-  background: none;
-  color: #fff;
-  font-size: 2.8rem;
-  text-shadow: 0 2px 0 #1d083899;
 }
 .phone .email {
   display: block;
@@ -1684,8 +1498,8 @@ html[data-hour=night] .ufo.gone {
 .fx .petal {
   width: 15px;
   height: 20px;
-  border-radius: 70% 0 70% 0;
-  background: hsl(calc(330 + var(--h)*.18) 95% 66%);
+  border-radius: 80% 10% 80% 10%;
+  background: radial-gradient(at 20% 90%, #ffd23f, #0000 40%), linear-gradient(130deg, #ff7a4a, hsl(calc(345 + var(--h)*.06) 88% 48%));
 }
 @keyframes drop {
   to {
@@ -1694,6 +1508,506 @@ html[data-hour=night] .ufo.gone {
 }
 html:not(.js) :is(.roam, .wheel-ui, .mini, .hud, .banner, .danger, .stations, .dial, .chai, .texts ul, .done, .tally, .hub) {
   display: none;
+}
+/* Pictures further down wait until the first screen is ready. */
+.js:not(.warm) :is(.tool, .town, .atlas .selector button b, .stations button, .phone) {
+  background-image: none !important;
+}
+/* ---- the living city ---- */
+.stage {
+  --f:0;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+.living {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 21/9;
+  margin-top: 1.4rem;
+  background: #2a1450;
+}
+.living :is(.day, canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.living canvas {
+  opacity: 0;
+  transition: opacity .6s;
+}
+.living.gl canvas {
+  opacity: 1;
+}
+.frame {
+  display: flex;
+  flex-direction: column-reverse;
+}
+html:not(.js) :is(.sun, .hint) {
+  display: none;
+}
+.sun {
+  position: absolute;
+  width: max(12vh, 84px);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  cursor: grab;
+  touch-action: none;
+  z-index: 3;
+}
+.sun:active {
+  cursor: grabbing;
+}
+.sun:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px dashed #ffffffb0;
+  border-radius: 50%;
+  animation: turn 26s linear infinite;
+}
+.sun:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.living:not(.gl) .sun {
+  background: radial-gradient(#fff6cf 38%, #ffd23f60 42%, #0000 70%);
+}
+@keyframes turn {
+  to {
+    rotate: 360deg;
+  }
+}
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: 1.6rem;
+  translate: -50%;
+  margin: 0;
+  z-index: 3;
+  padding: .55em 1.3em;
+  border-radius: 99px;
+  background: #1d0838e0;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  transition: opacity .4s;
+  pointer-events: none;
+}
+.used .hint {
+  opacity: 0;
+}
+.cover {
+  width: min(1240px, 100vw - 2.4rem);
+  margin: 1.2rem auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .js .stage {
+    height: 235vh;
+    height: 235svh;
+  }
+  .js .frame {
+    display: block;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+  }
+  .js .living {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    aspect-ratio: auto;
+  }
+  .js .cover {
+    top: max(1.2rem, 50svh - min(620px, 50vw - 1.2rem)*.525 - 60px);
+    transform: translateY(calc(var(--o,0)*4vh));
+  }
+  .js .cover:before {
+    opacity: calc(1 - var(--o,0)*9);
+  }
+  .js .panel {
+    transform: translate(calc(var(--dx)*var(--o,0)*1.5), calc(var(--dy)*var(--o,0)*1.5)) rotate(calc(var(--dr)*var(--o,0))) scale(calc(1 + var(--o,0)*.35));
+    will-change: transform;
+  }
+  .js .cover.away {
+    pointer-events: none;
+  }
+  .js .hint {
+    opacity: clamp(0, var(--o,0)*4 - 2, 1);
+  }
+  .js .used .hint {
+    opacity: 0;
+  }
+  .js .sun {
+    opacity: clamp(0, var(--o,0)*4 - 1.6, 1);
+  }
+  .js .sun:focus-visible {
+    opacity: 1;
+  }
+}
+.p-chai {
+  --dx:-62vw;
+  --dy:-46vh;
+  --dr:-16deg;
+}
+.p-fort {
+  --dx:-66vw;
+  --dy:52vh;
+  --dr:12deg;
+}
+.p-me {
+  --dx:-6vw;
+  --dy:-120vh;
+  --dr:-5deg;
+}
+.p-metro {
+  --dx:26vw;
+  --dy:-104vh;
+  --dr:9deg;
+}
+.p-parrot {
+  --dx:66vw;
+  --dy:-56vh;
+  --dr:22deg;
+}
+.p-ride {
+  --dx:88vw;
+  --dy:24vh;
+  --dr:7deg;
+}
+/* ---- painted panels ---- */
+.panel .bg {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  max-width: none;
+  height: 108%;
+  object-fit: cover;
+}
+.p-me .bg {
+  object-position: 50% 30%;
+}
+.p-me .who {
+  position: absolute;
+  left: 55%;
+  bottom: 0;
+  height: 78%;
+  width: auto;
+  max-width: none;
+  translate: -50% 0;
+  transform-origin: 50% 100%;
+  transition: scale .6s cubic-bezier(.2, 1.6, .4, 1);
+  filter: drop-shadow(0 6px 22px #3b0d4a88);
+}
+.chai-cup {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  width: 44%;
+  translate: -50% 0;
+}
+.chai-cup img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 14px 10px #1d083899);
+}
+.steam {
+  position: absolute;
+  left: 4%;
+  bottom: 88%;
+  width: 92%;
+  height: auto;
+  opacity: .6;
+  filter: blur(2px);
+}
+.p-fort .bg {
+  object-position: 42% 70%;
+}
+.p-metro .train {
+  position: absolute;
+  width: 78%;
+  height: auto;
+  left: 0;
+  top: 36%;
+  transform-origin: 0 50%;
+  animation: train 11s cubic-bezier(.45, 0, .8, .6) infinite;
+}
+/* The track runs from far right to near left, so the train comes towards us. */
+@keyframes train {
+  from {
+    transform: translate(112%, 14%) scale(-.16, .16) rotate(4deg);
+  }
+  to {
+    transform: translate(-60%, 118%) scale(-1.35, 1.35) rotate(4deg);
+  }
+}
+.bird {
+  position: absolute;
+  left: 12%;
+  top: 22%;
+  width: 72%;
+  aspect-ratio: 1.3;
+}
+.bird img {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+.bird img:first-child {
+  bottom: 38%;
+  animation: flap .5s steps(1) infinite;
+}
+.bird img:last-child {
+  top: 38%;
+  animation: flap .5s steps(1) -.25s infinite;
+}
+@keyframes flap {
+  50%,
+  to {
+    visibility: hidden;
+  }
+}
+.p-ride .auto {
+  position: absolute;
+  left: 13%;
+  bottom: 5%;
+  width: 74%;
+  height: auto;
+  animation: idle .28s linear infinite alternate;
+  filter: drop-shadow(0 16px 7px #1a083699);
+}
+.strip {
+  display: block;
+  height: 56px;
+  background: #ffa9b8 url(../../art/punenights/city.webp?v=d44b4df8) 50% 38%/max(100%, 1100px) auto;
+  color: #251046;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 56px;
+}
+.strip span {
+  background: #ffd9df;
+  padding: .35em 1.1em;
+  border-radius: 99px;
+}
+.ufo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: hop 1.3s ease-in-out infinite alternate;
+}
+.chai img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* ---- painted map ---- */
+.atlas .town {
+  background: url(../../art/punenights/map.webp?v=18352d01) 0 0/100% 100%;
+}
+.mini {
+  --base: var(--land);
+}
+.kerb {
+  fill: none;
+}
+.road {
+  fill: none;
+  stroke: #cfc2ff;
+  stroke-opacity: .28;
+  stroke-width: 9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.route {
+  filter: drop-shadow(0 0 5px #ff4fa0);
+}
+.atlas .selector button b {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: url(../../art/punenights/marks.webp?v=677505b4) calc(var(--i)*100%/6) 0/700% 100%;
+  box-shadow: 0 5px 12px #000b;
+  transition: scale .2s, box-shadow .2s;
+}
+.atlas .selector button[aria-pressed=true] b {
+  scale: 1.22;
+  box-shadow: 0 0 0 4px #fff, 0 0 22px 6px #ff5f8f;
+}
+.mini {
+  outline: 3px solid var(--gold);
+  outline-offset: -8px;
+}
+/* ---- postcards ---- */
+.job .pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.job .pic:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(170deg, #1d083899, #0000 34% 48%, #1d0838b0);
+}
+.job .pic :is(span, strong) {
+  z-index: 1;
+}
+.job .stamp {
+  position: absolute;
+  right: 1rem;
+  top: .8rem;
+  width: 84px;
+  margin: 0;
+  rotate: 3deg;
+}
+.job .stamp img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 2px 2px #2b174850);
+}
+.job .stamp svg {
+  position: absolute;
+  right: 26%;
+  top: 34%;
+  width: 150%;
+  height: auto;
+  rotate: -9deg;
+  fill: none;
+  stroke: #2b1748;
+  stroke-width: 1.7;
+  opacity: .72;
+}
+.job .stamp text {
+  fill: #2b1748;
+  stroke: none;
+  font: 700 14px var(--ui);
+  text-anchor: middle;
+}
+/* ---- tool wheel ---- */
+.wheel-ui:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: 78%;
+  aspect-ratio: 1.12;
+  translate: -50% -50%;
+  border-radius: 50%;
+  border: 2px solid #ffd23f55;
+  box-shadow: inset 0 0 0 16px #ffffff0d, 0 0 60px #ff5f8f40;
+}
+.tool,
+.slot img {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  translate: -50% -50%;
+  height: 76%;
+  aspect-ratio: 1;
+  transition: scale .2s;
+}
+.tool {
+  background: url(../../art/punenights/tools.webp?v=8da0481e) calc(var(--i)*100%/6) 0/700% 100%;
+}
+.slot img {
+  width: 76%;
+  object-fit: contain;
+}
+.slot:is(:hover, [aria-pressed=true]) :is(.tool, img) {
+  scale: 1.13;
+}
+.face .who {
+  position: absolute;
+  width: 200%;
+  left: -46%;
+  top: 14%;
+}
+.face .who img {
+  position: absolute;
+  height: auto;
+  max-width: none;
+}
+.face .who img:first-child {
+  position: static;
+  display: block;
+  width: 100%;
+}
+.face .who [class] {
+  opacity: 0;
+  translate: 0 -30px;
+  transition: opacity .2s, translate .25s;
+}
+.face .who .w-topi {
+  width: 38%;
+  left: 29%;
+  top: -11%;
+}
+.face .who .w-shades {
+  width: 32%;
+  left: 32%;
+  top: 18.5%;
+}
+.face .who .w-scarf {
+  width: 47%;
+  left: 24%;
+  top: 28%;
+}
+:is(.w-topi .who .w-topi, .w-shades .who .w-shades, .w-scarf .who .w-scarf) {
+  opacity: 1 !important;
+  translate: 0 0 !important;
+}
+/* ---- radio, medals, phone ---- */
+.stations button {
+  min-height: 210px;
+  align-content: end;
+  background: linear-gradient(#1d083810 20%, #1d0838e8 78%), url(../../art/punenights/fm-1.webp?v=bb871f71) 50%/cover;
+}
+.stations button:nth-child(2) {
+  background: linear-gradient(#0b1f3810 20%, #0b1f38e8 78%), url(../../art/punenights/fm-2.webp?v=71c601cc) 50%/cover;
+}
+.stations button:nth-child(3) {
+  background: linear-gradient(#2a0b1810 20%, #2a0b18e8 78%), url(../../art/punenights/fm-3.webp?v=bbcbebfe) 50%/cover;
+}
+.stations button[aria-pressed=true][aria-pressed=true] {
+  background-image: none;
+}
+.trophy img {
+  width: 92px;
+  height: 124px;
+  object-fit: contain;
+  flex: none;
+}
+.phone {
+  background: url(../../art/punenights/wallpaper.webp?v=f3e75b47) 50% 0/cover;
+}
+.phone h2 {
+  background: none;
+  color: #1d0838;
+  font-size: 2.8rem;
+  margin-top: 5.4rem;
+}
+.hud .clues svg {
+  width: 27px;
+  height: 27px;
+  box-shadow: 0 0 0 2px #ffffff55;
+}
+html[data-hour=night] .strip {
+  background-image: url(../../art/punenights/city-night.webp?v=b05f4805);
+}
+html[data-hour=dawn] .strip {
+  background-image: url(../../art/punenights/city-dawn.webp?v=90225972);
 }
 @media (max-width: 1420px) {
   .mini {
@@ -1804,9 +2118,9 @@ html:not(.js) :is(.roam, .wheel-ui, .mini, .hud, .banner, .danger, .stations, .d
     bottom: auto;
     top: 34%;
   }
-  .p-me img {
-    height: 100%;
-    bottom: 0;
+  .p-me .who {
+    height: 82%;
+    left: 50%;
   }
   .under {
     grid-template-columns: minmax(0, 1fr);
@@ -1840,6 +2154,29 @@ html:not(.js) :is(.roam, .wheel-ui, .mini, .hud, .banner, .danger, .stations, .d
     grid-template-columns: minmax(0, 1fr);
   }
 }
+@media (max-aspect-ratio: 1/1) {
+  .js .stage .cover {
+    top: 1.4rem;
+  }
+}
+@media (max-width: 760px) {
+  .strip {
+    background-image: url(../../art/punenights/city-s.webp?v=40581611);
+  }
+  .js .stage .cover {
+    max-width: calc((100svh - 13rem)*.727);
+  }
+  .hint {
+    left: 1.1rem;
+    translate: 0;
+  }
+  .living {
+    aspect-ratio: 4/3;
+  }
+  .stations button {
+    min-height: 180px;
+  }
+}
 @media (max-width: 420px) {
   .hud {
     gap: .45rem;
@@ -1851,13 +2188,20 @@ html:not(.js) :is(.roam, .wheel-ui, .mini, .hud, .banner, .danger, .stations, .d
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .bird img:last-child {
+    display: none;
+  }
+  .panel *,
+  .sun:before {
+    animation: none !important;
+  }
+  .p-metro .train {
+    transform: translate(26%, 62%) scale(-.62, .62) rotate(4deg);
+  }
   .monsoon body:before,
   .chased body:after {
     animation: none;
     opacity: .3;
-  }
-  .train {
-    transform: translate(20px, 0);
   }
   .steam path {
     stroke-dasharray: none;
