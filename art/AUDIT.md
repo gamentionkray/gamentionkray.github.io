@@ -21,66 +21,18 @@ Cost per finished picture allows for two 1K tests, 1.3 final versions, and $0.01
 
 ## Pilot
 
-### Pune Nights (`punenights`)
+### Costa Krishna (`punenights`)
 
-Markup: `scripts/worlds/pune.mjs`. Average score 2.6. 56 pictures, about $10.62.
+Markup: `scripts/worlds/pune.mjs`. Style: `art/costa/STYLE.md`. Replaced Pune Nights on 22 December 2026 because Krishna found it too much Pune and too little of an open-world game coast. The page address stays the same.
 
-| Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
-|---|---|---|---|---|---|---|---|
-| Cover: my portrait | `.p-me img, krishna-comic.webp` | Photo pushed to flat colours | 3 | Posterised; skin and shirt break into blobs | Paint | 1 at 4K | Done, `assets/art/punenights` |
-| Cover: sunset, palms and towers behind me | `.rays` | SVG | 2 | Flat cut-out palms, identical windows | Paint | 1 at 2K | Done, `assets/art/punenights` |
-| Cover: chai panel | `.p-chai art.chai` | SVG | 2 | Glass has no liquid depth; disc for a sun | Paint | 2 at 2K | Done, `assets/art/punenights` |
-| Cover: old gate panel | `.p-fort art.fort` | SVG | 2 | Reads as a grey block; needs stone, wood and spikes | Paint | 2 at 2K | Done, `assets/art/punenights` |
-| Cover: metro panel and train ×2 | `.p-metro .train` | SVG | 2 | Train is a plain wedge | Paint | 2 at 2K | Done, `assets/art/punenights` |
-| Cover: parrot and bay ×2 | `.p-parrot .bird` | SVG | 2 | Broken wing anatomy | Paint | 2 at 2K | Done, `assets/art/punenights` |
-| Cover: auto-rickshaw and street ×2 | `.p-ride .auto .lane .beam` | SVG | 2 | Body is right, no weight or reflections | Paint | 2 at 2K | Done, `assets/art/punenights` |
-| Cover: panel cuts and dark border | `.cover::before .panel clip-path` | CSS | 4 | Strong composition | Keep |  | No change |
-| Cover: name lettering | `h1::before h1::after` | CSS gradient text | 4 | Works; stays live text | Keep |  | No change |
-| Moving parts: steam, flag, bird, train, wheels ×5 | `.steam .flag .bird .train .wheel` | CSS animation | 3 | Must be rebuilt on the painted layers | Combine |  | Done, `assets/art/punenights` |
-| Gold frame for all chai found | `.gold .cover::before` | CSS gradient | 3 | Flat gold | Refine |  | Done, `assets/art/punenights` |
-| Top strip with palms | `.strip svg` | SVG | 2 | Palms are slivers | Refine |  | Done, `assets/art/punenights` |
-| Sticky status bar, stars ×2 | `.hud .stars` | CSS, text | 4 | Clear | Keep |  | No change |
-| Wanted clues ×6 | `.clues svg` | SVG | 2 | Unreadable at 21 px | Refine |  | Done, `assets/art/punenights` |
-| UFO | `.ufo svg` | SVG | 2 | Toy-like next to the cover | Paint | 1 at 1K | Done, `assets/art/punenights` |
-| Rating box | `.rating` | CSS | 4 | Good joke, crisp | Keep |  | No change |
-| Drive: auto from behind, straight, left, right ×3 | `cab()` | Canvas paths | 3 | Good shape, no material; lean is only a rotation | Paint | 3 at 2K | Done, `assets/art/punenights` |
-| Drive: bus, scooter, cow, dog ×4 | `art() in punenights.js` | Canvas paths | 2 | Cow and dog look broken up close | Paint | 4 at 1K | Done, `assets/art/punenights` |
-| Drive: palms, gulmohar ×2 | `art() palm` | Canvas paths | 2 | One palm shape repeated; no gulmohar yet | Paint | 2 at 1K | Done, `assets/art/punenights` |
-| Drive: buildings ×3 | `art() block` | Canvas rectangles | 1 | Coloured boxes | Paint | 3 at 2K | Done, `assets/art/punenights` |
-| Drive: lamp, chai glass, billboard frame ×3 | `art() lamp cup board` | Canvas paths | 2 | Plain; billboard words must stay live | Combine | 3 at 1K | Done, `assets/art/punenights` |
-| Drive: three skies on one skyline ×3 | `render() PAL` | Canvas gradient, bars | 1 | Skyline is a bar chart | Paint | 3 at 4K | Done, `assets/art/punenights` |
-| Drive: road surface and roadside ×2 | `quad() land` | Canvas fills | 2 | No texture; must keep 50 frames a second | Combine | 2 at 1K | Done, `assets/art/punenights` |
-| Drive: night glow and headlights | `cab() lamp` | Canvas | 2 | Night has no light on the road | Refine |  | Done, `assets/art/punenights` |
-| Status bars ×3 | `.bars svg` | SVG | 3 | Fine shapes, thin at small size | Refine |  | Kept after review |
-| Round map on the drive and its route | `.nav-plate canvas map2()` | Canvas | 3 | Pale plate ignores the night palette | Refine |  | Done, `assets/art/punenights` |
-| Buttons: take the wheel, dog choices, steering ×7 | `.take .prompt .pad` | CSS | 4 | Clear states | Keep |  | No change |
-| City map base | `.map #city` | SVG | 2 | Random tilted boxes; no landmarks | Combine | 1 at 4K | Done, `assets/art/punenights` |
-| Map roads, names, route | `.road .kerb .names .route` | SVG | 4 | Must stay exact and live | Keep |  | No change |
-| Map markers ×7 | `.selector b` | CSS circles with letters | 2 | Letters only; use project marks | Combine | 1 at 2K | Done, `assets/art/punenights` |
-| Auto arrow on the maps ×2 | `.cab .mini-cab` | SVG | 3 | Generic arrow | Refine |  | Kept after review |
-| Corner map and frame | `.mini` | SVG | 3 | Bare circle; needs a frame | Refine |  | Done, `assets/art/punenights` |
-| Red deploy button | `.friday .danger` | CSS | 4 | Good | Keep |  | No change |
-| Postcard scenes ×5 | `.job .pic svg` | SVG | 1 | The same skyline five times | Paint | 5 at 2K | Done, `assets/art/punenights` |
-| Postcard paper, stamps and postmarks ×11 | `.job .stamp` | CSS | 2 | Dashed box for a stamp | Combine | 2 at 2K | Done, `assets/art/punenights` |
-| Tool wheel plate and slots ×10 | `.wheel-ui .slot` | CSS | 3 | Boxes on a ring, not a wheel | Refine |  | Done, `assets/art/punenights` |
-| Tool pictures ×7 | `.slot svg` | SVG lines | 2 | Thin generic line icons | Paint | 1 at 2K | Done, `assets/art/punenights` |
-| Disguises on my face ×3 | `.face .w-topi .w-shades .w-scarf` | SVG | 1 | Do not fit the head | Paint | 3 at 1K | Done, `assets/art/punenights` |
-| Disguise icons ×3 | `.ring.items svg` | SVG | 2 | Hard to recognise | Paint | 1 at 1K | Done, `assets/art/punenights` |
-| Radio station cards ×3 | `.stations button` | CSS gradient | 2 | No picture at all | Combine | 3 at 1K | Done, `assets/art/punenights` |
-| Medals ×2 | `.trophy b` | Star character | 1 | A plain star | Paint | 1 at 1K | Done, `assets/art/punenights` |
-| Certificate stars ×8 | `#education li::before` | Text star | 3 | Fine as bullets | Refine |  | Kept after review |
-| Phone body and wallpaper | `.phone .notch` | CSS | 3 | Flat gradient | Combine | 1 at 1K | Done, `assets/art/punenights` |
-| Message bubbles | `.texts li` | CSS | 4 | Readable | Keep |  | No change |
-| Hidden chai glasses ×6 | `.chai svg` | SVG | 3 | Must match the new chai | Paint | 1 at 1K | Done, `assets/art/punenights` |
-| Falling notes, petals, rain ×3 | `.fx .monsoon` | CSS | 3 | Petals are plain; rain is good | Refine |  | Done, `assets/art/punenights` |
-| Night and dawn covers ×2 | `html[data-hour] .panel` | CSS filter | 2 | Only a colour filter; faces go green | Refine |  | Done: light laid over the painting, faces keep their colour |
-| Monsoon cover | `.monsoon` | CSS filter | 3 | Needs wet light and puddles | Combine | 1 at 4K | Done, `assets/art/punenights` |
-| Banner messages | `.banner::before` | CSS | 4 | Strong | Keep |  | No change |
-| Section headings ×7 | `h2` | CSS gradient text | 4 | Strong and live | Keep |  | No change |
-| Mission panel | `.brief` | CSS gradient | 4 | Readable | Keep |  | No change |
-| Cheat code field and progress line ×2 | `.dial input .done::after` | CSS | 4 | Clear | Keep |  | No change |
-
-| New: living city behind the cover | `.living` | WebGL, 4 paintings and a depth map | 5 | Drag the sun; rain with the MONSOON code | Paint | 5 at 2K | Done |
+| Element | Where it is defined | How it is made now | Status |
+|---|---|---|---|
+| Opening shot | `.cover.key` | Three painted layers: street, me with the car, palm leaves. A second painting for night | Done, `assets/art/costa` |
+| Living city | `.living` | One scene in four kinds of light, plus a depth map | Done, `assets/art/costa` |
+| Places I have worked | `.reel` | Five film scenes with depth maps, joined into one camera flight | Done, `assets/art/costa` |
+| Missions | `#projects` | Painted map with live streets, seven icons, one picture per project | Done, `assets/art/costa` |
+| Free roam | `#drive` | Painted car, traffic, trees, buildings, skies and ground | Done, `assets/art/costa` |
+| Loadout, radio, trophies, phone | `#skills`, `.fm`, `#education`, `.call` | Painted objects and backgrounds | Done, `assets/art/costa` |
 
 ## Group A
 

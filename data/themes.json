@@ -16,10 +16,10 @@
  },
  {
   "slug": "punenights",
-  "name": "Pune Nights",
+  "name": "Costa Krishna",
   "category": "New",
-  "description": "Pune as an open-world game. Drive an auto, pick missions on the map, tune the radio and hunt for secrets.",
-  "bg": "#15122e",
+  "description": "An open-world game on an invented tropical coast. Fly through five places, drive the strip, pick missions and hunt for secrets.",
+  "bg": "#0c0d1b",
   "fg": "#ffffff",
   "accent": "#ffb0c8",
   "font": "sans",
@@ -27,7 +27,7 @@
   "projects": "open-world",
   "file": "punenights.html",
   "new": true,
-  "interaction": "Pune as an open-world game. Drive an auto, pick missions on the map, tune the radio and hunt for secrets."
+  "interaction": "An open-world game on an invented tropical coast. Fly through five places, drive the strip, pick missions and hunt for secrets."
  },
  {
   "slug": "timemachine",
