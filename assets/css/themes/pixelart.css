@@ -24,3 +24,6 @@ section{margin-block:3.5rem}h2{font-size:clamp(1.2rem,3vw,2rem);color:#6cc55a;te
 .lv{width:192px;height:192px;grid-row:1/3;background:url(../../art/pixelart/levels.webp?v=ddfae7b8) calc(var(--i)*100%/4) 0/500% 100% no-repeat}.job .dates{grid-column:1;grid-row:3}.job-body{grid-column:2;grid-row:1/4}
 .js:not(.warm) .lv{background-image:none}
 @media(max-width:750px){.dialog{grid-template-columns:minmax(0,1fr)}.dialog img{width:144px}.game>.selector{grid-template-columns:repeat(3,1fr)}.it{width:64px;height:64px}.lv{width:144px;height:144px}.job>*{grid-column:1!important;grid-row:auto!important}}
+
+/* Measured contrast fixes */
+footer h2{color:#ff7a70}

@@ -23,3 +23,6 @@ header{padding-top:2.5rem}h1{font-size:clamp(3rem,7.5vw,6.2rem);margin-bottom:.2
 body{transition:background-color .8s}.evening{background:linear-gradient(#101a3c,#33406f 900px);color:#eef3ff}.evening :is(h1,h2){color:#fff}.evening h1{text-shadow:1px 1px #4a5cad,2px 2px #4a5cad,3px 3px #4a5cad,4px 4px #4a5cad,5px 5px #4a5cad}.evening .role{color:#ffb3c9}.evening :is(.job,.skill-group,.project-reader){color:#22305c}.evening :is(.job,.project-reader) .role,.evening .subtitle{color:#c02f5d}.evening .ground.top{fill:#2f5a55}.evening .ground.left{fill:#4a3a4a}.evening .ground.right{fill:#3a2d3e}.evening .park.top{fill:#2c6358}.evening .road{fill:#2b3150}.evening .city>image,.evening .car image{filter:brightness(.6)}
 .js:not(.warm) .crate{background-image:none}
 @media(max-width:1000px){.crate{width:96px}}
+
+/* Measured contrast fixes */
+.role{color:#a92350}.evening :is(.job,.project-reader) .role{color:#a92350}

@@ -34,11 +34,9 @@ Markup: `scripts/worlds/pune.mjs`. Style: `art/costa/STYLE.md`. Replaced Pune Ni
 | Free roam | `#drive` | Painted car, traffic, trees, buildings, skies and ground | Done, `assets/art/costa` |
 | Loadout, radio, trophies, phone | `#skills`, `.fm`, `#education`, `.call` | Painted objects and backgrounds | Done, `assets/art/costa` |
 
-## Text contrast to check
+## Text contrast
 
-A design checker flagged possible low-contrast text in these themes on 22 December 2026. It guesses at text over gradients, so check each by eye when redoing the theme and fix anything under 4.5 to 1 (3 to 1 for large text).
-
-aero, claymorphism, desert, dieselpunk, dossier, dota2, handwritten, isometric, kanban, maximalist, minecraft, neubrutalism, pixelart, retro, risograph, rpg, skeuomorphic, studio (hover), underwater, vaporwave, weathered.
+Measured on 22 December 2026 from the real pixels behind the text, on all 50 pages at 1440 and 390 px wide, in the opening state. Real failures were fixed. Remaining reports are Film Grain's hidden heading, cards off the side of the phone board in Kanban, and Maximalist's large outlined headings, which carry a dark or pink shadow edge.
 
 ## Group A
 
@@ -778,43 +776,46 @@ Markup: `scripts/worlds/vintage.mjs`. Average score 3.6. 8 pictures, about $1.49
 ## Group C
 
 ### 3D (`3d`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/3d`. Style: `art/3d/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/wonders.mjs`. Average score 3.9. 1 picture, about $0.16.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Letters and shelf | `src/3d.js name` | three.js | 4 | Lovely; wood grain could be finer | Refine |  | To do |
-| Project toys ×7 | `src/3d.js` | three.js | 4 | Clear ideas; add small details | Refine |  | To do |
+| Letters and shelf | `src/3d.js name` | three.js | 4 | Lovely; wood grain could be finer | Refine |  | Done |
+| Project toys ×7 | `src/3d.js` | three.js | 4 | Clear ideas; add small details | Refine |  | No change |
 | Ball and track ×2 | `src/3d.js` | three.js | 4 | Good | Keep |  | No change |
 | Year numbers ×5 | `src/3d.js` | three.js | 4 | Good | Keep |  | No change |
-| Platforms ×13 | `src/3d.js` | three.js | 3 | Wood pattern is coarse | Combine | 1 at 1K | To do |
+| Platforms ×13 | `src/3d.js` | three.js | 3 | Painted maple on the name shelf; round decks keep their plain colours | Combine | 1 at 1K | Done |
 | Marbles, cap, bucket ×3 | `src/3d.js` | three.js | 4 | Good | Keep |  | No change |
 | Text panels ×16 | `.slab::before` | CSS | 4 | Readable | Keep |  | No change |
 | Buttons ×2 | `.run-tools button` | CSS | 4 | Good | Keep |  | No change |
 | Small portrait and no-JavaScript fallback ×2 | `.first .portrait .run-canvas` | Photo | 4 | Good | Keep |  | No change |
 
 ### Living Ink (`livingink`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/livingink`. Style: `art/livingink/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/wonders.mjs`. Average score 3.5. 9 pictures, about $1.50.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Portrait source | `krishna-ink.webp` | Two-tone map | 3 | Eyes and glasses turn to noise | Paint | 1 at 2K | To do |
-| Project figures ×7 | `livingink.js` | Canvas shapes | 3 | Some unclear when formed | Paint | 7 at 1K | To do |
-| Graduation cap | `livingink.js` | Canvas shape | 3 | Simple | Paint | 1 at 1K | To do |
+| Portrait source | `krishna-ink.webp` | Two-tone map | 3 | Eyes and glasses turn to noise | Paint | 1 at 2K | Done |
+| Project figures ×7 | `livingink.js` | Canvas shapes | 3 | Some unclear when formed | Paint | 7 at 1K | Done |
+| Graduation cap | `livingink.js` | Canvas shape | 3 | Simple | Paint | 1 at 1K | Done |
 | Signature | `livingink.js` | My font | 4 | Personal | Keep |  | No change |
 | Years and words ×2 | `livingink.js` | Canvas text | 4 | Good | Keep |  | No change |
 | Controls ×3 | `.ink-tools button` | CSS | 4 | Good | Keep |  | No change |
 
 ### Neubrutalism (`neubrutalism`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/neubrutalism`. Style: `art/neubrutalism/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/bold.mjs`. Average score 3.6. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Burst | `.burst` | SVG | 3 | Empty star | Refine |  | To do |
-| Project icons ×7 | `.sticker-work` | Missing | 2 | Cards need chunky marks | Refine |  | To do |
-| Loose stickers ×5 | none yet | Missing | 2 | Only one sticker | Refine |  | To do |
+| Burst | `.burst` | SVG | 3 | Empty star | Refine |  | Done |
+| Project icons ×7 | `.sticker-work` | Missing | 2 | Cards need chunky marks | Refine |  | Done |
+| Loose stickers ×5 | none yet | Missing | 2 | Only one sticker | Refine |  | Done |
 | Cards and shadows ×16 | `.sticker-work .jobs .skill-group .degree .certs` | CSS | 5 | Exactly right | Keep |  | No change |
 | Tape | `.tape` | CSS | 4 | Good | Keep |  | No change |
 | Photo | `.shot` | CSS tint | 4 | Strong | Keep |  | No change |
@@ -827,46 +828,49 @@ Markup: `scripts/worlds/bold.mjs`. Average score 3.8. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Hero composition ×7 | `.comp i` | CSS | 4 | Good; tighten alignments | Refine |  | To do |
-| Project marks ×7 | `.geo` | SVG | 3 | Balance differs; two look alike | Refine |  | To do |
+| Hero composition ×7 | `.comp i` | CSS | 4 | Good; tighten alignments | Refine |  | No change |
+| Project marks ×7 | `.geo` | SVG | 3 | Balance differs; two look alike | Refine |  | Done |
 | Career shapes ×5 | `.job::before` | CSS | 4 | Right | Keep |  | No change |
 | Recompose button | `.world-nav button` | CSS | 4 | Good | Keep |  | No change |
 
 ### Bento Box (`bentobox`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/bentobox`. Style: `art/bentobox/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 4.0. 1 picture, about $0.19.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
 | Portrait tile | `.pic` | Photo | 4 | Good | Keep |  | No change |
-| Project objects ×7 | `.tile` | Missing | 3 | Clean without; try one small object each | Paint | 1 at 2K | To do |
+| Project objects ×7 | `.tile` | Missing | 3 | Clean without; try one small object each | Paint | 1 at 2K | Done |
 | Clock face | `.face` | CSS | 4 | Good | Keep |  | No change |
 | Tiles ×12 | `.tile` | CSS | 5 | Right | Keep |  | No change |
 | Shuffle button | `.world-nav button` | CSS | 4 | Good | Keep |  | No change |
 
 ### Mobile App (`mobile`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/mobile`. Style: `art/mobile/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 3.0. 1 picture, about $0.19.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Wallpaper | `body` | CSS | 3 | Soft blobs | Refine |  | To do |
-| Phone body | `.phone .phone::before .island` | CSS | 3 | Needs a metal edge | Refine |  | To do |
-| Project app icons ×7 | `.stories i` | CSS circle with a letter | 2 | Letters only | Paint | 1 at 2K | To do |
-| Project covers ×7 | `.cover` | CSS gradient | 2 | Only a name | Combine |  | To do |
-| Tab icons ×5 | `.app-tabs svg` | SVG | 3 | Uneven weights | Refine |  | To do |
+| Wallpaper | `body` | CSS | 3 | Soft blobs | Refine |  | Done |
+| Phone body | `.phone .phone::before .island` | CSS | 3 | Needs a metal edge | Refine |  | Done |
+| Project app icons ×7 | `.stories i` | CSS circle with a letter | 2 | Letters only | Paint | 1 at 2K | Done |
+| Project covers ×7 | `.cover` | CSS gradient | 2 | Only a name | Combine |  | Done |
+| Tab icons ×5 | `.app-tabs svg` | SVG | 3 | Uneven weights | Refine |  | Done |
 | Portrait ring | `.who .portrait` | CSS | 4 | Good | Keep |  | No change |
 | Buttons and rows ×7 | `.acts .footer-links` | CSS | 4 | Good | Keep |  | No change |
 
 ### Corporate (`corporate`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/corporate`. Style: `art/corporate/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 3.7. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Hero texture | `.lead` | Flat fill | 3 | A little empty | Refine |  | To do |
+| Hero texture | `.lead` | Flat fill | 3 | A little empty | Refine |  | Done |
 | Portrait | `.lead .portrait` | Photo | 4 | Right | Keep |  | No change |
-| Project icons ×7 | `.case-study` | Missing | 3 | Quiet matching set would help scanning | Refine |  | To do |
+| Project icons ×7 | `.case-study` | Missing | 3 | Quiet matching set would help scanning | Refine |  | Done |
 | Tabs, filters, table ×3 | `.filterbar .tablist .tablewrap` | CSS | 4 | Clear | Keep |  | No change |
 | Certificate cards ×10 | `.creds .certgrid` | CSS | 4 | Clean | Keep |  | No change |
 | Role tabs and call button ×6 | `.exp button .cta` | CSS | 4 | Clear | Keep |  | No change |
@@ -877,23 +881,24 @@ Markup: `scripts/worlds/places.mjs`. Average score 3.3. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Exploded drawing | `.axo` | SVG | 3 | Simple slabs; add real detail and hatching | Refine |  | To do |
-| Project wiring sheets ×7 | `.sch schematic()` | SVG from data | 4 | Accurate; keep the logic | Refine |  | To do |
-| Title block | `.block` | HTML table | 3 | Too plain | Refine |  | To do |
+| Exploded drawing | `.axo` | SVG | 3 | Simple slabs; add real detail and hatching | Refine |  | Done |
+| Project wiring sheets ×7 | `.sch schematic()` | SVG from data | 4 | Accurate; keep the logic | Refine |  | No change |
+| Title block | `.block` | HTML table | 3 | Too plain | Refine |  | Done |
 | Sheet frame and grid ×2 | `.frame body` | CSS | 4 | Good | Keep |  | No change |
-| Approval stamp | none yet | Missing | 2 | None | Refine |  | To do |
-| Paper folds | `body` | Missing | 2 | None | Refine |  | To do |
+| Approval stamp | none yet | Missing | 2 | None | Refine |  | Done |
+| Paper folds | `body` | Missing | 2 | None | Refine |  | Done |
 | Heading lines ×2 | `h1::after` | CSS | 4 | Good | Keep |  | No change |
 | Zoom slider | `input` | CSS | 4 | Works | Keep |  | No change |
 
 ### Terminal (`terminal`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/terminal`. Style: `art/terminal/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/light.mjs`. Average score 3.9. 1 picture, about $0.27.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Glass and scan lines | `.crt body` | CSS | 3 | Hardly visible | Refine |  | To do |
-| Screen curve and bezel | none yet | Missing | 2 | A page, not a screen | Combine | 1 at 4K | To do |
+| Glass and scan lines | `.crt body` | CSS | 3 | Hardly visible | Refine |  | Done |
+| Screen curve and bezel | none yet | Missing | 2 | A page, not a screen | Combine | 1 at 4K | Done |
 | Text banner | `pre` | Text art | 4 | Stays real text | Keep |  | No change |
 | Prompt, brackets, tree lines ×7 | `.cmd::before h3::before li::before` | Text | 5 | Perfect | Keep |  | No change |
 | Buttons ×8 | `.quick button` | CSS | 4 | Good | Keep |  | No change |
@@ -901,16 +906,17 @@ Markup: `scripts/worlds/light.mjs`. Average score 3.9. 1 picture, about $0.27.
 | Command field and tags ×22 | `#command .work-meta::before .work-meta::after .subtitle::before` | Text | 5 | Right | Keep |  | No change |
 
 ### Kanban (`kanban`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/kanban`. Style: `art/kanban/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 3.7. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Background | `body` | CSS gradient | 3 | Busy at the lower end | Refine |  | To do |
+| Background | `body` | CSS gradient | 3 | Busy at the lower end | Refine |  | Done |
 | Cards and labels ×14 | `.board-card .lab` | CSS | 4 | Right | Keep |  | No change |
 | Portrait | `.hello .portrait` | Photo | 4 | Good | Keep |  | No change |
 | Menus ×7 | `select` | Browser | 4 | Accessible | Keep |  | No change |
-| Drag states | `.lifting .drag-over` | CSS | 3 | Subtle | Refine |  | To do |
+| Drag states | `.lifting .drag-over` | CSS | 3 | Subtle | Refine |  | Done |
 | Reset button, career and skill cards ×13 | `.kbar button .job .skill-group` | CSS | 4 | Right | Keep |  | No change |
 
 ### Studio (`studio`)
@@ -919,30 +925,32 @@ Markup: `scripts/worlds/places.mjs`. Average score 4.3. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Portrait | `header .portrait` | Photo | 4 | Good; finer black and white tone | Refine |  | To do |
+| Portrait | `header .portrait` | Photo | 4 | Good; finer black and white tone | Refine |  | Done |
 | Type and rules | `.works` | CSS | 5 | The design is the type | Keep |  | No change |
 | Spotlight state | `.spotlit` | CSS | 4 | Good | Keep |  | No change |
 | Next project button | `.world-nav button` | CSS | 4 | Good | Keep |  | No change |
 
 ### Dashboard (`dashboard`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/dashboard`. Style: `art/dashboard/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 3.8. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
 | Charts ×2 | `.gantt .bars` | CSS | 4 | Honest and clear | Keep |  | No change |
-| Side menu icons ×5 | `.rail nav` | Missing | 3 | Small line icons would help | Refine |  | To do |
+| Side menu icons ×5 | `.rail nav` | Missing | 3 | Small line icons would help | Refine |  | Done |
 | Portrait | `.who .portrait` | Photo | 4 | Fine | Keep |  | No change |
 | Cards ×6 | `.card` | CSS | 4 | Right | Keep |  | No change |
 | Compact and résumé buttons ×2 | `.top button .resume` | CSS | 4 | Good | Keep |  | No change |
 
 ### Scientific (`scientific`)
+Batch six, 22 December 2026: painted and wired in. Files: `assets/art/scientific`. Style: `art/scientific/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/modern.mjs`. Average score 4.0. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Figure 1 | `figure svg` | SVG | 3 | Very basic for a paper | Refine |  | To do |
+| Figure 1 | `figure svg` | SVG | 3 | Very basic for a paper | Refine |  | Done |
 | Sticky notes ×2 | `.note` | CSS | 4 | Good | Keep |  | No change |
 | Numbering, table, references ×6 | `h2::before li::before` | CSS counters | 5 | Excellent | Keep |  | No change |
 | Sheet | `.sheet` | CSS | 4 | Right | Keep |  | No change |
@@ -954,7 +962,7 @@ Markup: `scripts/worlds/modern.mjs`. Average score 4.3. 0 pictures, about $0.00.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Arcs | `.arcs` | SVG | 4 | Strong; name crosses the arc slightly low in contrast | Refine |  | To do |
+| Arcs | `.arcs` | SVG | 4 | Strong; name crosses the arc slightly low in contrast | Refine |  | Done |
 | Grid overlay | `.grid-overlay` | CSS | 4 | Works | Keep |  | No change |
 | Type and rules | `.works` | CSS | 5 | The design is the type | Keep |  | No change |
 | Grid button | `.world-nav button` | CSS | 4 | Good | Keep |  | No change |
@@ -977,13 +985,13 @@ Markup: `scripts/home.mjs, assets/js/template-switcher.js`. Average score 3.2. 1
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Theme previews ×50 | `assets/previews .grid img .routes img` | Screenshots | 4 | Retake for every changed theme | Refine |  | To do |
-| Hand-drawn loop | `.lucky svg` | SVG | 4 | Stretches on wide screens | Refine |  | To do |
-| Choice window and close ×2 | `.choice .close` | HTML | 4 | Close is a text character | Refine |  | To do |
+| Theme previews ×50 | `assets/previews .grid img .routes img` | Screenshots | 4 | Retake for every changed theme | Refine |  | Done |
+| Hand-drawn loop | `.lucky svg` | SVG | 4 | Stretches on wide screens | Refine |  | Done |
+| Choice window and close ×2 | `.choice .close` | HTML | 4 | Close is a text character | Refine |  | Done |
 | Filters ×11 | `.filters button` | CSS | 4 | Good | Keep |  | No change |
 | Header photo | `.who img` | Photo | 4 | Good | Keep |  | No change |
-| Picker button icon | `.launch` | SVG | 3 | Generic grid | Refine |  | To do |
-| Picker panel, search, close ×3 | `template-switcher.js` | CSS | 4 | Good; close matches the home page | Refine |  | To do |
-| Favicon | `assets/favicon.svg` | SVG | 2 | "KT" lines do not read at 16 px | Refine |  | To do |
-| Social sharing picture | none yet | Missing | 1 | Links share with no picture | Paint | 1 at 2K | To do |
-| Arrow, download, external link, close ×4 | `resume() visit() links()` | Text characters | 2 | Different in every font | Refine |  | To do |
+| Picker button icon | `.launch` | SVG | 3 | Generic grid | Refine |  | Done |
+| Picker panel, search, close ×3 | `template-switcher.js` | CSS | 4 | Good; close matches the home page | Refine |  | Done |
+| Favicon | `assets/favicon.svg` | SVG | 2 | "KT" lines do not read at 16 px | Refine |  | Done |
+| Social sharing picture | none yet | Missing | 1 | Links share with no picture | Paint | 1 at 2K | Done |
+| Arrow, download, external link, close ×4 | `resume() visit() links()` | Text characters | 2 | Different in every font | Refine |  | Done |

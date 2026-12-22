@@ -32,3 +32,6 @@ body{overflow-x:clip}
 :is(.career,.skills,.learning):after{right:-120px;width:520px}
 @media(max-width:900px){:is(.career,.skills,.learning):after{right:0;width:300px}.mach{width:104px}.plated .work-meta+h3,.work h3{font-size:2.3rem}}
 header{overflow:clip}
+
+/* Measured contrast fixes */
+.job .role{color:#ffd09a}

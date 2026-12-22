@@ -19,3 +19,6 @@ figure{margin:1.2rem 0;break-inside:avoid;text-align:center}figcaption{font-size
 footer{break-inside:avoid;border-top:1px solid;padding-top:.6rem;text-align:left}footer h2{font-size:1rem;margin-bottom:.2rem}footer .email{font-size:1rem}.footer-links{gap:0 1rem}.place{display:none}
 .note{display:none;position:absolute;right:-1rem;width:180px;background:#fff3a3;color:#222;font:italic 1rem/1.300 var(--body);padding:.8rem;box-shadow:0 3px 8px #0003;rotate:1.5deg}.n1{top:18rem}.n2{top:44rem;right:auto;left:-1rem;rotate:-1.5deg}.annotations .note{display:block}.annotations .desc{background:linear-gradient(transparent 12%,#fff0808f 12% 88%,transparent 88%)}
 @media(max-width:760px){.cols{columns:1;text-align:left}main{padding:0}.sheet{box-shadow:none;padding-bottom:7rem}.note{position:static;width:auto;margin-top:1rem}}
+
+/* Figure 1 as an ink plate with live labels */
+.plate{position:relative;width:min(78%,300px);margin:0 auto;padding-right:4.6rem}.plate img{display:block;width:100%;height:auto}.plate ol{list-style:none;margin:0;padding:0;position:absolute;inset:0;font-size:.86rem;font-style:italic}.plate li{position:absolute;right:0;width:4rem;border-top:1px solid;padding-top:.1rem}.plate li:nth-child(1){top:17%}.plate li:nth-child(2){top:50%}.plate li:nth-child(3){top:83%}

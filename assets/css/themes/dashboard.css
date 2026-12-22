@@ -16,3 +16,7 @@ section{margin:1.3rem 0}h2{font-size:1.1rem;margin-bottom:1rem;letter-spacing:-.
 .compact .detail,.compact .work .stack,.compact .points,.compact .job .stack,.compact .desc{display:none}.compact .work,.compact .job{padding-block:.5rem}
 @media(max-width:1100px){.cards{grid-template-columns:1fr 1fr}.work{grid-template-columns:1fr}.work>*{grid-column:1!important;grid-row:auto!important}}
 @media(max-width:800px){main{display:block}.rail{position:static;height:auto;gap:.8rem;padding:.8rem 1rem}.rail nav{display:flex;flex-wrap:wrap;justify-content:space-between}.rail nav a{padding:.6rem .4rem;font-size:.95rem}.who{display:none}.split,.job{grid-template-columns:1fr;gap:.6rem}.split{gap:1rem}.card.wide,.card.chart{grid-column:span 2}.gantt>div{grid-template-columns:110px 1fr}.gantt u:nth-child(even){visibility:hidden}}
+
+/* Menu icons */
+.rail nav a{display:flex;align-items:center;gap:.75rem}.rail nav a:before{content:"";width:20px;height:20px;flex:none;background:currentColor;mask:url(../../art/dashboard/icons.webp?v=9ab34bd7) calc(var(--n)*25%) 0/500% 100%}.rail nav a:nth-child(1){--n:0}.rail nav a:nth-child(2){--n:1}.rail nav a:nth-child(3){--n:2}.rail nav a:nth-child(4){--n:3}.rail nav a:nth-child(5){--n:4}
+@media(max-width:850px){.rail nav a:before{display:none}}

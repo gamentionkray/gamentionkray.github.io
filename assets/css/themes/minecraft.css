@@ -25,3 +25,7 @@ header{background:linear-gradient(#1f5cb8,#3a78cc)}.build{background:url(../../a
 .js:not(.warm) :is(.it,.aw){background-image:none}
 @media(max-width:750px){.inv .it{width:60px;height:60px}.ico{width:58px;height:58px}.job{grid-template-columns:58px 1fr}.build{background-position:50% calc(51vw - 98px),0 0;background-size:480px 98px,auto}}
 @media(min-width:751px) and (max-width:1100px){.cl{display:none}header h1{max-width:6.5em;font-size:4.8rem}}
+
+/* Measured contrast fixes */
+.world-nav button,.hotbar button,.link,.selector button,.inv .selector button{background:#6b6b6b}.skill-group h3{color:#fff;text-shadow:2px 2px #1c1c1c}
+.skill-group h3{color:#1c1c1c;text-shadow:none}

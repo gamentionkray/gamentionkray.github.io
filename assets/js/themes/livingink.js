@@ -31,18 +31,13 @@ function draw(){
 
 /* ---------- what the ink can become ---------- */
 const face=new Image();face.decoding='async';
-const TAU=Math.PI*2;
-// Each figure is drawn on a 400 by 400 board: black becomes ink, red becomes the accent drops.
-const fig={
- cue(c,k){k(0);c.beginPath();c.roundRect(150,40,100,190,50);c.fill();c.lineWidth=16;c.beginPath();c.arc(200,180,88,0,Math.PI);c.stroke();c.fillRect(192,266,16,60);c.beginPath();c.roundRect(130,322,140,18,9);c.fill();c.globalCompositeOperation='destination-out';for(let y=78;y<170;y+=22)c.fillRect(172,y,56,7);c.globalCompositeOperation='source-over';k(1);[[62,40],[34,96],[6,56]].forEach(([x,h])=>{for(const X of [x,400-x-14]){c.beginPath();c.roundRect(X,150-h/2,14,h,7);c.fill();}});},
- nexus(c,k){k(0);for(const s of [1,-1]){c.save();c.translate(200,0);c.scale(s,1);c.beginPath();c.moveTo(6,170);c.quadraticCurveTo(80,120,185,150);c.lineTo(185,330);c.quadraticCurveTo(80,300,6,352);c.fill();c.globalCompositeOperation='destination-out';c.lineWidth=7;for(let i=0;i<4;i++){c.beginPath();c.moveTo(34,196+i*34);c.quadraticCurveTo(90,162+i*34,158,178+i*34);c.stroke();}c.restore();}k(1);const n=[[200,40],[120,76],[280,76],[160,122],[240,122]];c.lineWidth=5;c.beginPath();for(const [a,b] of [[0,1],[0,2],[1,3],[2,4],[3,4],[0,3],[0,4]]){c.moveTo(...n[a]);c.lineTo(...n[b]);}c.stroke();n.forEach(([x,y])=>{c.beginPath();c.arc(x,y,15,0,TAU);c.fill();});},
- ems(c,k){const man=(x,y,s)=>{c.beginPath();c.arc(x,y,22*s,0,TAU);c.fill();c.beginPath();c.arc(x,y+66*s,40*s,Math.PI,0);c.fill();};c.lineWidth=9;k(0);c.beginPath();c.moveTo(200,150);c.lineTo(200,205);c.moveTo(70,250);c.lineTo(70,205);c.lineTo(330,205);c.lineTo(330,250);c.moveTo(200,205);c.lineTo(200,250);c.stroke();man(70,285,1);man(200,285,1);man(330,285,1);k(1);man(200,64,1.3);},
- pulse(c,k){k(0);c.lineWidth=17;c.lineJoin='round';c.lineCap='round';c.beginPath();c.moveTo(6,215);c.lineTo(110,215);c.lineTo(145,120);c.lineTo(200,320);c.lineTo(245,170);c.lineTo(270,215);c.lineTo(394,215);c.stroke();const cur=(x,y,s,r)=>{c.save();c.translate(x,y);c.scale(s,s);c.beginPath();c.moveTo(0,0);c.lineTo(0,62);c.lineTo(16,48);c.lineTo(27,72);c.lineTo(38,67);c.lineTo(27,44);c.lineTo(48,44);c.closePath();c.fill();c.restore();};k(1);cur(70,40,1.1);cur(300,270,1.35);k(0);cur(300,60,.9);cur(60,290,.8);},
- mailcraft(c,k){k(0);c.beginPath();c.roundRect(20,90,360,240,18);c.fill();c.globalCompositeOperation='destination-out';c.lineWidth=11;c.lineJoin='round';c.beginPath();c.moveTo(20,108);c.lineTo(200,240);c.lineTo(380,108);c.moveTo(26,324);c.lineTo(150,206);c.moveTo(374,324);c.lineTo(250,206);c.stroke();c.globalCompositeOperation='source-over';k(1);c.beginPath();c.arc(352,96,34,0,TAU);c.fill();},
- sftp(c,k){k(0);for(let i=0;i<3;i++){c.beginPath();c.roundRect(20,70+i*92,210,76,12);c.fill();c.globalCompositeOperation='destination-out';c.beginPath();c.arc(52,108+i*92,9,0,TAU);c.arc(82,108+i*92,9,0,TAU);c.fill();c.fillRect(120,102+i*92,84,12);c.globalCompositeOperation='source-over';}k(1);const arrow=(x,y,d)=>{c.beginPath();c.moveTo(x,y);c.lineTo(x+44,y+58*d);c.lineTo(x+17,y+58*d);c.lineTo(x+17,y+150*d);c.lineTo(x-17,y+150*d);c.lineTo(x-17,y+58*d);c.lineTo(x-44,y+58*d);c.fill();};arrow(290,120,1);arrow(355,290,-1);},
- talentscan(c,k){c.lineWidth=3.5;const n=[];for(let i=0;i<16;i++){const a=i/16*TAU,r=i%2?178:122;n.push([200+Math.cos(a)*r,200+Math.sin(a)*r]);}k(0);c.beginPath();n.forEach(([x,y],i)=>{c.moveTo(200,200);c.lineTo(x,y);c.lineTo(...n[(i+1)%16]);});c.stroke();n.forEach(([x,y])=>{c.beginPath();c.arc(x,y,17,0,TAU);c.fill();});c.globalCompositeOperation='destination-out';c.beginPath();c.arc(200,200,66,0,TAU);c.fill();c.globalCompositeOperation='source-over';k(1);c.beginPath();c.arc(200,178,24,0,TAU);c.fill();c.beginPath();c.arc(200,248,40,Math.PI,0);c.fill();},
- cap(c,k){k(0);c.beginPath();c.moveTo(200,80);c.lineTo(392,170);c.lineTo(200,260);c.lineTo(8,170);c.fill();c.beginPath();c.moveTo(90,222);c.lineTo(200,274);c.lineTo(310,222);c.lineTo(310,296);c.quadraticCurveTo(200,352,90,296);c.fill();k(1);c.lineWidth=9;c.beginPath();c.moveTo(200,170);c.lineTo(352,196);c.lineTo(352,290);c.stroke();c.beginPath();c.moveTo(352,276);c.lineTo(374,344);c.lineTo(330,344);c.fill();}
-};
+// Figures are pictures in one strip: dark becomes ink, red becomes the accent drops.
+const art=new Image(),FIG=['cue','nexus','ems','pulse','mailcraft','sftp','talentscan','cap'];art.decoding='async';
+function figure(c,kind,w,h){
+ if(!art.naturalWidth)return;
+ const s=Math.round(Math.min(w,h)*.96),t=document.createElement('canvas');t.width=t.height=s;const g=t.getContext('2d',{willReadFrequently:true});g.drawImage(art,FIG.indexOf(kind)*480,0,480,480,0,0,s,s);
+ const d=g.getImageData(0,0,s,s),q=d.data;for(let i=0;i<q.length;i+=4){const red=q[i]-q[i+2]>70,v=255-(q[i+1]*.7+q[i+2]*.3);q[i]=red?255:0;q[i+1]=q[i+2]=0;q[i+3]=v<24?0:Math.min(255,v*1.1);}g.putImageData(d,0,0);c.drawImage(t,(w-s)/2,(h-s)/2);
+}
 const DISPLAY='"bricolage-grotesque"',HAND='"krishna-hand"';
 function word(c,w,h,text,font,weight){let s=h*.8;c.font=`${weight} ${s}px ${font}`;const m=c.measureText(text).width;s=Math.min(s,s*w*.96/m);c.font=`${weight} ${s}px ${font}`;const b=c.measureText(text);c.fillText(text,(w-b.width)/2,h/2+(b.actualBoundingBoxAscent-b.actualBoundingBoxDescent)/2);}
 function portrait(c,x,y,w,h){
@@ -59,7 +54,7 @@ function paint(key,slot,w,h,c){
   $$('.ink-hero h1 span').forEach(s=>{const r=s.getBoundingClientRect(),m=c.measureText('K');c.fillText(s.textContent,r.x-o.x,r.y-o.y+(r.height-m.fontBoundingBoxAscent-m.fontBoundingBoxDescent)/2+m.fontBoundingBoxAscent);});
  }else if(kind==='year'||kind==='word')word(c,w,h,arg,DISPLAY,800);
  else if(kind==='sign'){word(c,w,h*.86,'Krishna',HAND,400);colour(1);c.lineWidth=Math.max(4,w*.009);c.lineCap='round';c.beginPath();c.moveTo(w*.2,h*.86);c.bezierCurveTo(w*.4,h*.78,w*.6,h*.94,w*.82,h*.8);c.stroke();}
- else{const s=Math.min(w,h)/400*.96;c.translate((w-400*s)/2,(h-400*s)/2);c.scale(s,s);fig[kind](c,colour);}
+ else figure(c,kind,w,h);
 }
 const cache=new Map();
 // Spread the drops evenly over the drawing, like a printer placing dots.
@@ -139,7 +134,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.inkAct==='night'){night=!night;root.classList.toggle('night',night);b.setAttribute('aria-pressed',String(night));key='';}
  queue();
 });
-face.src=canvas.dataset.face;
+face.src=canvas.dataset.face;art.src='assets/art/livingink/figures.webp?v=e68fef34';art.decode().catch(()=>{}).then(()=>{cache.clear();key='';queue();});
 Promise.all([face.decode().catch(()=>{}),document.fonts.load(`800 80px ${DISPLAY}`),document.fonts.load(`80px ${HAND}`)]).then(()=>{
  size();try{const [k,s]=current();become(k,s,still);}catch{root.classList.add('no-ink');return;}
  ready=true;scrolled=scrollY;root.classList.add('inked');queue();

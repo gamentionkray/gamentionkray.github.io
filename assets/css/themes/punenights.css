@@ -1806,3 +1806,6 @@ html[data-hour=dawn] .cover .bg{filter:hue-rotate(28deg) brightness(1.08) satura
 html:not(.js) :is(.atlas,.brief .gps){display:none}html:not(.js) .play{display:block}html:not(.js) .project-reader{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
 @media(min-width:761px) and (max-aspect-ratio:1/1){.cover h1{font-size:16.5vw;top:7.4rem}.frond{width:32vw}.frond.l{left:-19vw;top:-6%}.frond.r{right:-15vw;top:-4%}}
 .slot,.slot :is(b,span,small){font-size:max(11.2px,.7rem)}.slot span{padding-inline:0;letter-spacing:-.025em}
+
+/* Measured contrast fixes */
+.world-nav{background:linear-gradient(#0d0820d9,#0d082000)}.phone h2{color:#fff;text-shadow:0 2px 10px #1b0a3a,0 0 3px #1b0a3a}
