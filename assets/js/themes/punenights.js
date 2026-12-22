@@ -146,7 +146,7 @@ void main(){
 })();
 /* ---------- the flight: every scene opens inside the depth of the one before ---------- */
 (()=>{
- const reel=$('.reel'),view=$('.lens canvas'),shots=$$('.reel .place');if(reduced||!reel)return;
+ const reel=$('.reel'),view=$('.lens canvas'),shots=$$('.reel .place');if(reduced||!reel)return;reel.classList.add('tall'); // Full height from the start, so menu links below land in the right place.
  const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
  const FS=`precision highp float;uniform sampler2D A,ZA,B,ZB;uniform vec2 res,look,ca,cb;uniform float u,t,time;
 vec2 fit(vec2 f,vec2 c){float ra=res.x/res.y,ri=1.7778;vec2 s=ra<ri?vec2(ra/ri,1.):vec2(1.,ri/ra);return (1.-s)*vec2(c.x,.5)+f*s;}
@@ -162,11 +162,11 @@ void main(){vec2 f=gl_FragCoord.xy/res;f.y=1.-f.y;
  const get=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src;});
  const make=im=>{const x=gl.createTexture();gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,x);for(const [k,v] of [[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);return x;};
  async function need(i){if(i<0||i>4||asked[i])return;asked[i]=true;try{const [a,z]=await Promise.all([get(FILES[i]),get(DEEP[i])]);if(!gl)return;tex[i]=[make(a),make(z)];wake();}catch{asked[i]=false;}}
- async function start(){if(begun)return;begun=true;try{gl=view.getContext('webgl',{antialias:false,alpha:false});if(!gl)return;const pr=gl.createProgram();
+ async function start(){if(begun)return;begun=true;try{gl=view.getContext('webgl',{antialias:false,alpha:false});if(!gl)throw Error('no WebGL');const pr=gl.createProgram();
   for(const [k,src] of [[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const s=gl.createShader(k);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(pr,s);}
   gl.linkProgram(pr);gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
   for(const n of ['A','ZA','B','ZB','res','look','ca','cb','u','t','time'])U[n]=gl.getUniformLocation(pr,n);['A','ZA','B','ZB'].forEach((n,i)=>gl.uniform1i(U[n],i));await need(0);if(tex[0])reel.classList.add('live');need(1);
- }catch(e){gl=null;console.warn('The flight is off:',e.message);}}
+ }catch(e){gl=null;reel.classList.remove('tall');console.warn('The flight is off:',e.message);}}
  function draw(now){raf=0;if(!gl||!seen||document.hidden||!tex[0])return;const dt=Math.min(.05,(now-last)/1000);last=now;px+=(tx-px)*Math.min(1,dt*3.5);py+=(ty-py)*Math.min(1,dt*3.5);
   const h=shots[0].offsetHeight||1,s=Math.max(0,Math.min(4.999,-reel.getBoundingClientRect().top/h)),want=Math.floor(s);let i=want,v=s-want;need(want);need(want+1);while(i&&!tex[i]){i--;v=1;}
   const w=view.clientWidth,g=view.clientHeight,q=Math.min(devicePixelRatio||1,small?1.5:1.3),W=Math.round(w*q),H=Math.round(g*q);if(view.width!==W||view.height!==H){view.width=W;view.height=H;gl.viewport(0,0,W,H);}
