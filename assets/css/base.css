@@ -1,0 +1,62 @@
+/* Shared reset and readable defaults only. Every theme owns its look in assets/css/themes/<slug>.css.
+   Selectors use :where() so any theme rule wins without specificity fights. */
+@font-face{font-family:Sans;src:url('../fonts/sans.otf');font-display:swap}
+@font-face{font-family:Sans;src:url('../fonts/sans-bold.otf');font-weight:700;font-display:swap}
+@font-face{font-family:Serif;src:url('../fonts/serif.otf');font-display:swap}
+@font-face{font-family:Serif;src:url('../fonts/serif-bold.otf');font-weight:700;font-display:swap}
+@font-face{font-family:Mono;src:url('../fonts/mono.otf');font-display:swap}
+:root{--sans:Sans,Arial,sans-serif;--serif:Serif,Georgia,serif;--mono:Mono,monospace;--body:var(--sans);--display:var(--body);--line:color-mix(in srgb,var(--fg) 26%,transparent)}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--accent) var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 var(--body);overflow-x:clip}
+::selection{color:var(--bg);background:var(--fg)}
+:where(h1,h2,h3,h4){font-family:var(--display);line-height:1.08;margin:0 0 .6em;text-wrap:balance;overflow-wrap:break-word}
+:where(h1){font-size:clamp(2.8rem,7vw,6rem)}
+:where(h2){font-size:clamp(1.8rem,3.4vw,3rem)}
+:where(h3){font-size:1.5rem}
+:where(p){margin:0 0 1em;max-width:68ch}
+:where(ul){margin:0 0 1em;padding-left:1.2em}
+:where(a){color:inherit;text-underline-offset:.22em}
+:where(button,input,select,textarea){font:inherit;color:inherit;border-radius:0}
+:where(button,select,summary){cursor:pointer}
+:where(button){background:none;border:1px solid currentColor;padding:.6em 1em;min-height:44px;line-height:1.25}
+:where(input,select,textarea){background:var(--bg);border:1px solid currentColor;padding:.6em;max-width:100%}
+:where(input[type=range]){accent-color:var(--accent);padding:0;width:100%;min-height:44px;border:0;background:none}
+:where(img,svg){max-width:100%}
+:where(summary){min-height:44px}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+[hidden]{display:none!important}
+section,article,footer{scroll-margin-top:1.5rem}
+.skip-link{position:fixed;left:1rem;top:-100px;z-index:9999;background:var(--fg);color:var(--bg);padding:1rem}
+.skip-link:focus{top:1rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:where(main){display:block;max-width:1240px;margin:auto;padding:0 clamp(1.1rem,4vw,3rem)}
+:where(.portrait){display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+:where(.stack){display:flex;flex-wrap:wrap;gap:.4em .5em;list-style:none;padding:0;margin:0 0 1em;font-size:.85em}
+:where(.world-nav){display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.4rem;padding:.8rem clamp(1.1rem,4vw,3rem);position:relative;z-index:20;font-size:.95rem}
+:where(.world-nav>.brand){margin-right:auto;text-decoration:none;font-weight:700}
+:where(.world-nav>div){display:flex;flex-wrap:wrap;gap:.2rem 1.3rem}
+:where(.world-nav a){display:inline-flex;align-items:center;min-height:40px}
+:where(.jobs){display:grid;gap:2rem}
+:where(.job .role){font-weight:700;margin:0}
+:where(.skill-groups){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1.5rem 2rem}
+:where(.skill-group h3){font-size:1rem;margin-bottom:.5rem}
+:where(.degrees){display:grid;gap:1.2rem;margin-bottom:1.5rem}
+:where(.degree p){margin:0}
+:where(.footer-links){display:flex;flex-wrap:wrap;gap:.5rem 1.6rem}
+:where(.footer-links a,.link){display:inline-flex;align-items:center;min-height:40px}
+:where(footer .email){font-size:clamp(1.05rem,3vw,2rem);overflow-wrap:anywhere}
+:where(.selector,.tabs){display:flex;flex-wrap:wrap;gap:.5rem}
+:where(.range-label){display:block;max-width:360px}
+:where(output){display:block}
+:where(section){margin-block:clamp(3rem,7vw,6rem)}
+/* With JavaScript a reader shows one record; without it every record stays readable. */
+.js [data-reader]>.work:not(.active){display:none}
+.theme-directory{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:1.5rem}
+.theme-directory a{text-decoration:none;display:block}
+.theme-directory img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line);margin-bottom:.7rem}
+.theme-directory span{display:block;font-size:.9rem}
+@media(max-width:360px){html{font-size:86%}}
+@media(max-width:850px){:where(main){overflow-x:clip}}
+@media(max-width:700px){body{font-size:16px}:where(.world-nav>div){order:9;width:100%;justify-content:space-between;gap:.2rem .8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}

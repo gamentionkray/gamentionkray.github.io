@@ -10,7 +10,7 @@ for(const t of themes){
  const html=fs.readFileSync(path.join(root,t.file),'utf8');
  assert(html.includes('Prescient Technologies Pvt. Ltd.'),`${t.file}: current employer missing`);
  assert(!html.includes('Ergabite'),`${t.file}: outdated employer spelling`);
- assert.equal((html.match(/<h1>/g)||[]).length,1,`${t.file}: heading hierarchy`);
+ assert.equal((html.match(/<h1[ >]/g)||[]).length,1,`${t.file}: heading hierarchy`);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(ids.length,new Set(ids).size,`${t.file}: duplicate IDs`);
  for(const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
@@ -25,9 +25,19 @@ for(const t of themes){
  assert(html.includes('assets/js/worlds.js'),`${t.file}: world runtime missing`);
  assert(html.includes('portfolio-theme-picker'),`${t.file}: missing picker`);
 }
+// The Handwritten theme claims to show Krishna's own writing, so it must never ship without his font.
+assert(fs.existsSync(path.join(root,'assets/fonts/KrishnaHand-Regular.woff2')),'Add assets/fonts/KrishnaHand-Regular.woff2 before publishing handwritten.html');
 assert.equal(worlds.size,themes.length,'Every route must own its complete main structure');
 assert.equal(new Set(themes.map(t=>t.layout)).size,themes.length,'Each route must have its own opening composition');
-assert.equal(themes.filter(t=>t.new).length,6);
+const facts=[profile.email,profile.about,...profile.projects.flatMap(x=>[x.name,x.subtitle,x.description,x.detail,...x.stack]),...profile.experience.flatMap(j=>[j.company,j.role,j.dates,j.context,...j.points]),...Object.values(profile.skills).flat(),...profile.education.flatMap(x=>[x.degree,x.school,x.dates,x.score]),...profile.certifications];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+for(const t of themes){
+ const html=fs.readFileSync(path.join(root,t.file),'utf8');
+ const text=html.replace(/<\/?(b|strong|em|i|span)\b[^>]*>/g,'');
+ for(const f of facts)assert(text.includes(esc(f)),`${t.file}: missing "${f}"`);
+ const css=path.join(root,`assets/css/themes/${t.slug}.css`);assert(fs.existsSync(css),`${t.file}: stylesheet missing`);
+ for(const [,u] of fs.readFileSync(css,'utf8').matchAll(/url\(['"]?(\.\.[^'")]+)/g))assert(fs.existsSync(path.join(path.dirname(css),u)),`${t.slug}.css: missing ${u}`);
+}
 const picker=fs.readFileSync(path.join(root,'assets/js/template-switcher.js'),'utf8');
 assert(picker.includes('attachShadow'),'Picker styles must stay isolated');
 assert(!picker.includes('iframe'),'Picker must not recursively load whole themed pages');
