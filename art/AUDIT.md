@@ -366,83 +366,87 @@ Markup: `scripts/worlds/modern.mjs`. Average score 2.9. 12 pictures, about $2.62
 | Evening button | `.world-nav button` | CSS | 4 | Quiet | Keep |  | No change |
 
 ### Vaporwave (`vaporwave`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/vaporwave`. Style: `art/vaporwave/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/vintage.mjs`. Average score 2.7. 6 pictures, about $1.16.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Sunset sky | `.set` | SVG | 3 | Right colours; no clouds | Paint | 1 at 4K | To do |
+| Sunset sky | `.set` | SVG | 3 | Right colours; no clouds | Paint | 1 at 4K | Done |
 | Striped sun | `.set circle` | SVG | 4 | Iconic; keep crisp | Keep |  | No change |
-| Mountains | `.set path` | SVG | 2 | Rough triangles | Paint |  | To do |
-| Palms ×2 | `palm()` | SVG | 2 | Leaves are blades | Paint | 1 at 2K | To do |
-| Marble bust | none yet | Missing | 1 | The signature of the style is absent; must be original | Paint | 1 at 2K | To do |
+| Mountains | `.set path` | SVG | 2 | Rough triangles | Paint |  | Done |
+| Palms ×2 | `palm()` | SVG | 2 | Leaves are blades | Paint | 1 at 2K | Done |
+| Marble bust | none yet | Missing | 1 | The signature of the style is absent; must be original | Paint | 1 at 2K | Done |
 | Neon floor | `.floor` | CSS | 4 | Good perspective | Keep |  | No change |
 | Chrome name | `h1` | CSS | 3 | Outline type; hard to read at the overlap | Refine |  | To do |
 | Window frames ×7 | `.desk-window .window-handle` | CSS | 4 | Accurate and crisp | Keep |  | No change |
 | Window buttons ×21 | `.window-buttons i` | CSS | 3 | Empty squares; no symbols | Refine |  | To do |
-| Desktop icons ×7 | `.selector` | Missing | 1 | Tabs have no icons | Paint | 1 at 1K | To do |
-| Cassette and disc ×2 | none yet | Missing | 1 | None | Paint | 1 at 1K | To do |
-| Lower desktop | `.desktop` | CSS gradient | 2 | Plain teal | Combine | 1 at 2K | To do |
+| Desktop icons ×7 | `.selector` | Missing | 1 | Tabs have no icons | Paint | 1 at 1K | Done |
+| Cassette and disc ×2 | none yet | Missing | 1 | None | Paint | 1 at 1K | Done |
+| Lower desktop | `.desktop` | CSS gradient | 2 | Plain teal | Combine | 1 at 2K | Done |
 | CRT mode | `body.crt` | CSS | 4 | Good | Keep |  | No change |
 | Portrait window and nav bar ×2 | `.w2 .portrait, .world-nav` | Photo, CSS | 4 | Good | Keep |  | No change |
 
 ### Art Deco (`artdeco`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/artdeco`. Style: `art/artdeco/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/vintage.mjs`. Average score 2.9. 6 pictures, about $1.26.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Gold sunburst | `.burst` | SVG | 4 | Fine lines; no metal | Combine | 1 at 4K | To do |
+| Gold sunburst | `.burst` | SVG | 4 | Fine lines; no metal | Combine | 1 at 4K | Done |
 | Side towers ×6 | `.towers i` | CSS | 3 | Flat stripes | Refine |  | To do |
-| Name frame | `.bill` | CSS | 3 | Lines only | Paint | 1 at 2K | To do |
+| Name frame | `.bill` | CSS | 3 | Lines only | Paint | 1 at 2K | Done |
 | Fans top and bottom ×2 | `.bill::before .bill::after` | CSS | 3 | Good; needs foil | Refine |  | To do |
 | Gold lettering ×7 | `h1 h2` | CSS gradient | 4 | Excellent | Keep |  | No change |
 | Dividers ×6 | `h2::after` | CSS | 3 | Very small | Refine |  | To do |
-| Curtain and stage | none yet | Missing | 1 | A theatre bill with no theatre | Paint | 1 at 4K | To do |
-| Act emblems ×7 | `.act` | Missing | 1 | Numerals only | Paint | 1 at 2K | To do |
+| Curtain and stage | none yet | Missing | 1 | A theatre bill with no theatre | Paint | 1 at 4K | Done |
+| Act emblems ×7 | `.act` | Missing | 1 | Numerals only | Paint | 1 at 2K | Done |
 | Open and close signs ×7 | `summary::after` | Text | 3 | Swap for a drawn chevron | Refine |  | To do |
-| Portrait cameo | `.oval .portrait` | Photo in a ring | 3 | Tint is good; ring is flat | Paint | 1 at 2K | To do |
+| Portrait cameo | `.oval .portrait` | Photo in a ring | 3 | Tint is good; ring is flat | Paint | 1 at 2K | Done |
 | Career frames, line and markers ×11 | `.job .job::before .jobs::before` | CSS | 4 | Elegant | Keep |  | No change |
 | Repertoire plaques ×7 | `.skill-group` | CSS | 3 | Good shape | Refine |  | To do |
-| Box office ticket | `footer` | Missing | 2 | Plain text | Paint | 1 at 1K | To do |
+| Box office ticket | `footer` | Missing | 2 | Plain text | Paint | 1 at 1K | Done |
 | Header glow and nav line ×2 | `header .world-nav` | CSS | 3 | Fine under the stage | Refine |  | To do |
 
 ### Dossier (`dossier`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/dossier`. Style: `art/dossier/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/places.mjs`. Average score 2.6. 9 pictures, about $1.59.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Desk | `body` | CSS gradient | 2 | Green void | Paint | 1 at 2K | To do |
-| Folder and tab ×2 | `.folder .tab` | CSS | 3 | No worn edge | Paint | 1 at 2K | To do |
-| Paper sheets ×12 | `.paper .career .skill-group .degree .certs` | CSS | 2 | Perfectly clean paper | Paint | 1 at 2K | To do |
-| Paper clip | `.clip .clip::after` | CSS | 2 | Thick grey loop | Paint | 1 at 1K | To do |
+| Desk | `body` | CSS gradient | 2 | Green void | Paint | 1 at 2K | Done |
+| Folder and tab ×2 | `.folder .tab` | CSS | 3 | No worn edge | Paint | 1 at 2K | Done |
+| Paper sheets ×12 | `.paper .career .skill-group .degree .certs` | CSS | 2 | Perfectly clean paper | Paint | 1 at 2K | Done |
+| Paper clip | `.clip .clip::after` | CSS | 2 | Thick grey loop | Paint | 1 at 1K | Done |
 | Photograph | `.mug` | Photo | 4 | Good police-file look | Keep |  | No change |
 | Open file stamp | `.stampd` | CSS | 3 | Edges too clean; keep live text | Refine |  | To do |
-| Fingerprint | `.print` | SVG arcs | 2 | Looks like a Wi-Fi icon | Paint | 1 at 1K | To do |
-| Exhibit tape ×7 | `.exhibit::before` | CSS | 2 | Faint strips | Paint | 1 at 1K | To do |
+| Fingerprint | `.print` | SVG arcs | 2 | Looks like a Wi-Fi icon | Paint | 1 at 1K | Done |
+| Exhibit tape ×7 | `.exhibit::before` | CSS | 2 | Faint strips | Paint | 1 at 1K | Done |
 | Exhibit tags ×7 | `.ex` | CSS | 3 | Red labels; add string and hole | Refine |  | To do |
-| Exhibit photos ×7 | `.exhibit` | Missing | 1 | No evidence to look at | Paint | 2 at 2K | To do |
+| Exhibit photos ×7 | `.exhibit` | Missing | 1 | No evidence to look at | Paint | 2 at 2K | Done |
 | Highlighter ×7 | `.desc` | CSS | 4 | Nice detail | Keep |  | No change |
-| Staples and coffee stain ×2 | none yet | Missing | 1 | None | Paint | 1 at 1K | To do |
+| Staples and coffee stain ×2 | none yet | Missing | 1 | None | Paint | 1 at 1K | Done |
 | Redaction bars | `body.redacted` | CSS | 4 | Works; add marker texture | Refine |  | To do |
 | Redact button | `.world-nav button` | CSS | 4 | Clear | Keep |  | No change |
 
 ### Dota 2 (`dota2`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/dota2`. Style: `art/dota2/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/play.mjs`. Average score 2.8. 14 pictures, about $2.71.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Hero portrait | `.hero img, krishna-cutout.webp` | Cut-out photo | 2 | A holiday photo, not a hero | Paint | 1 at 4K | To do |
-| Backdrop | `header` | CSS | 2 | Grey diagonal | Paint | 1 at 4K | To do |
-| Embers | none yet | Missing | 1 | Still scene | Combine | 1 at 1K | To do |
-| Ability icons ×7 | `.tile` | SVG glyphs | 2 | Line icons on gradients | Paint | 2 at 2K | To do |
-| Large ability art ×7 | `.show svg` | SVG glyphs | 1 | The small icon, enlarged | Paint | 7 at 2K | To do |
-| Talent tree emblem ×2 | `.talent .attr svg` | SVG | 3 | Fine; add metal | Paint | 1 at 1K | To do |
-| Talent levels ×7 | `.lvl` | CSS | 3 | Plain rings | Combine | 1 at 1K | To do |
+| Hero portrait | `.hero img, krishna-cutout.webp` | Cut-out photo | 2 | A holiday photo, not a hero | Paint | 1 at 4K | Done |
+| Backdrop | `header` | CSS | 2 | Grey diagonal | Paint | 1 at 4K | Done |
+| Embers | none yet | Missing | 1 | Still scene | Combine | 1 at 1K | Done |
+| Ability icons ×7 | `.tile` | SVG glyphs | 2 | Line icons on gradients | Paint | 2 at 2K | Done |
+| Large ability art ×7 | `.show svg` | SVG glyphs | 1 | The small icon, enlarged | Paint | 7 at 2K | Done |
+| Talent tree emblem ×2 | `.talent .attr svg` | SVG | 3 | Fine; add metal | Paint | 1 at 1K | Done |
+| Talent levels ×7 | `.lvl` | CSS | 3 | Plain rings | Combine | 1 at 1K | Done |
 | Talent bars ×14 | `.skill-groups h3 .stack` | CSS | 4 | Good fade | Keep |  | No change |
-| Small card | `.card .portrait` | Photo | 3 | Should use the hero painting | Combine |  | To do |
+| Small card | `.card .portrait` | Photo | 3 | Should use the hero painting | Combine |  | Done |
 | Area bars ×7 | `.roles i` | CSS | 4 | Clear | Keep |  | No change |
 | Selected ability state | `button[aria-pressed]` | CSS | 3 | White border; add glow | Refine |  | To do |
 | Match rows ×5 | `.job` | CSS | 3 | Plain | Refine |  | To do |
@@ -453,94 +457,99 @@ Markup: `scripts/worlds/play.mjs`. Average score 2.8. 14 pictures, about $2.71.
 ## Group B
 
 ### Claymorphism (`claymorphism`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/claymorphism`. Style: `art/claymorphism/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/bold.mjs`. Average score 2.5. 7 pictures, about $1.28.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Project objects ×7 | `.shape` | CSS shapes | 1 | Two pills each; nobody can tell what they are | Paint | 2 at 2K | To do |
-| Hero blobs ×4 | `.blob` | CSS | 2 | Plain balls | Paint | 1 at 2K | To do |
-| Portrait frame | `.bust` | CSS | 3 | Fine; needs thumb marks | Paint | 1 at 2K | To do |
+| Project objects ×7 | `.shape` | CSS shapes | 1 | Two pills each; nobody can tell what they are | Paint | 2 at 2K | Done |
+| Hero blobs ×4 | `.blob` | CSS | 2 | Plain balls | Paint | 1 at 2K | Done |
+| Portrait frame | `.bust` | CSS | 3 | Fine; needs thumb marks | Paint | 1 at 2K | Done |
 | Buttons ×4 | `.resume .visit .world-nav button` | CSS | 3 | Good; pressed state is weak | Refine |  | To do |
 | Cards ×7 | `.clay-object` | CSS | 4 | Soft and clear | Keep |  | No change |
-| Career beads ×5 | `.ball` | CSS | 2 | Shiny buttons with letters | Paint | 1 at 2K | To do |
+| Career beads ×5 | `.ball` | CSS | 2 | Shiny buttons with letters | Paint | 1 at 2K | Done |
 | String | `.string` | CSS line | 1 | Ruler-straight | Refine |  | To do |
-| Glass jars ×7 | `.scoop` | CSS | 2 | A white outline | Combine | 1 at 2K | To do |
+| Glass jars ×7 | `.scoop` | CSS | 2 | A white outline | Combine | 1 at 2K | Done |
 | Marbles ×48 | `.jar li` | CSS | 3 | Hold live words; better light | Refine |  | To do |
-| Medals ×2 | `.medal b` | CSS | 2 | No ribbon | Combine | 1 at 1K | To do |
+| Medals ×2 | `.medal b` | CSS | 2 | No ribbon | Combine | 1 at 1K | Done |
 | Certificate buttons ×8 | `.buttons li` | CSS | 4 | Good | Keep |  | No change |
 | Footer slab | `footer` | CSS | 3 | Fine | Refine |  | To do |
 
 ### Isometric (`isometric`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/isometric`. Style: `art/isometric/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/bold.mjs`. Average score 2.4. 9 pictures, about $1.61.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Buildings ×7 | `.building box()` | SVG | 2 | Seven identical towers | Paint | 3 at 2K | To do |
+| Buildings ×7 | `.building box()` | SVG | 2 | Seven identical towers | Paint | 3 at 2K | Done |
 | Building signs ×7 | `.sign` | SVG text | 4 | Live and clear; two overlap | Refine |  | To do |
-| Ground and road ×2 | `.ground .road .dash` | SVG | 3 | Bare | Combine | 1 at 2K | To do |
-| Trees ×6 | `.tree` | SVG | 2 | Green dots | Paint | 1 at 1K | To do |
-| Park | `.park` | SVG | 2 | Three trees on a square | Paint |  | To do |
-| Car | `.car` | SVG | 1 | A box | Paint | 1 at 1K | To do |
-| People and street things | none yet | Missing | 1 | Nobody lives here | Paint | 1 at 1K | To do |
+| Ground and road ×2 | `.ground .road .dash` | SVG | 3 | Bare | Combine | 1 at 2K | Done |
+| Trees ×6 | `.tree` | SVG | 2 | Green dots | Paint | 1 at 1K | Done |
+| Park | `.park` | SVG | 2 | Three trees on a square | Paint |  | Done |
+| Car | `.car` | SVG | 1 | A box | Paint | 1 at 1K | Done |
+| People and street things | none yet | Missing | 1 | Nobody lives here | Paint | 1 at 1K | Done |
 | Selected building | `[aria-pressed]` | SVG | 2 | Hard to notice | Refine |  | To do |
-| Night windows | none yet | Missing | 2 | Asked for in the brief | Combine | 1 at 2K | To do |
+| Night windows | none yet | Missing | 2 | Asked for in the brief | Combine | 1 at 2K | Done |
 | Career storeys ×5 | `.job` | CSS | 3 | Clean | Keep |  | No change |
-| Supply crates ×7 | `.skill-group` | CSS skew | 2 | Tilted cards, not crates | Combine | 1 at 2K | To do |
+| Supply crates ×7 | `.skill-group` | CSS skew | 2 | Tilted cards, not crates | Combine | 1 at 2K | Done |
 | Sky | `body` | CSS | 3 | Add soft clouds | Refine |  | To do |
 | Project card | `.project-reader` | CSS | 4 | Clear | Keep |  | No change |
 
 ### Origami (`origami`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/origami`. Style: `art/origami/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/bold.mjs`. Average score 2.6. 6 pictures, about $1.08.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Crane | `.crane` | SVG | 3 | Good folds; no paper | Paint | 1 at 2K | To do |
+| Crane | `.crane` | SVG | 3 | Good folds; no paper | Paint | 1 at 2K | Done |
 | Panel behind the crane | `header::before` | CSS | 3 | Fine | Refine |  | To do |
-| Folded models ×7 | `.fold` | Missing | 1 | No model for any project | Paint | 2 at 2K | To do |
+| Folded models ×7 | `.fold` | Missing | 1 | No model for any project | Paint | 2 at 2K | Done |
 | Fold strips and corners ×14 | `.fold summary` | CSS | 4 | Clever and crisp | Keep |  | No change |
 | Unfolded sheet ×7 | `.fold .work` | CSS | 3 | Creases too soft | Refine |  | To do |
 | Career sheets and corners ×10 | `.job .job::after` | CSS | 3 | Good | Refine |  | To do |
-| Paper stock cards ×7 | `.skill-group` | CSS | 3 | Pattern hardly shows | Combine | 1 at 2K | To do |
-| Paper background | `body` | CSS lines | 2 | Thin lines; no fibre | Paint | 1 at 1K | To do |
-| Paper plane | `footer` | Missing | 1 | "Send a paper plane" has no plane | Paint | 1 at 1K | To do |
+| Paper stock cards ×7 | `.skill-group` | CSS | 3 | Pattern hardly shows | Combine | 1 at 2K | Done |
+| Paper background | `body` | CSS lines | 2 | Thin lines; no fibre | Paint | 1 at 1K | Done |
+| Paper plane | `footer` | Missing | 1 | "Send a paper plane" has no plane | Paint | 1 at 1K | Done |
 
 ### Retro (`retro`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/retro`. Style: `art/retro/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/vintage.mjs`. Average score 2.8. 11 pictures, about $2.03.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
 | Stripes | `.rainbow` | SVG | 4 | Perfect period shape; add ink texture | Refine |  | To do |
-| Turntable body | `.deck` | CSS stripes | 2 | Mechanical wood | Paint | 1 at 2K | To do |
+| Turntable body | `.deck` | CSS stripes | 2 | Mechanical wood | Paint | 1 at 2K | Done |
 | Vinyl and platter ×2 | `.vinyl .platter` | CSS | 4 | Convincing and turns well | Refine |  | To do |
 | Record label | `.vinyl i` | CSS | 3 | Plain halves | Refine |  | To do |
-| Tonearm | `.arm` | SVG | 2 | Grey pipe | Paint | 1 at 1K | To do |
+| Tonearm | `.arm` | SVG | 2 | Grey pipe | Paint | 1 at 1K | Done |
 | Knobs ×2 | `.knobs i` | CSS | 3 | Fine | Refine |  | To do |
-| Sleeve pictures ×7 | `.sleeve .art` | CSS rings | 2 | One pattern, recoloured seven times | Paint | 7 at 2K | To do |
+| Sleeve pictures ×7 | `.sleeve .art` | CSS rings | 2 | One pattern, recoloured seven times | Paint | 7 at 2K | Done |
 | Track list ×7 | `.selector button` | CSS | 4 | Clear | Keep |  | No change |
-| Speakers ×2 | none yet | Missing | 1 | Asked for in the brief | Paint | 1 at 2K | To do |
+| Speakers ×2 | none yet | Missing | 1 | Asked for in the brief | Paint | 1 at 2K | Done |
 | Portrait circle | `.notes .portrait` | Photo | 3 | Tint works | Keep |  | No change |
-| Instruments ×7 | `.skill-group` | CSS cards | 1 | Called instruments; shows none | Paint | 1 at 2K | To do |
+| Instruments ×7 | `.skill-group` | CSS cards | 1 | Called instruments; shows none | Paint | 1 at 2K | Done |
 | Footer stripes | `footer` | CSS | 4 | Good | Keep |  | No change |
 
 ### Aero (`aero`)
+Batch four, 22 December 2026: painted and wired in. Files: `assets/art/aero`. Style: `art/aero/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
 
 Markup: `scripts/worlds/light.mjs`. Average score 3.1. 8 pictures, about $1.44.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Wallpaper | `.wall` | SVG | 3 | Good mood; simple hills | Paint | 1 at 4K | To do |
-| Bubbles ×7 | `.wall circle` | SVG | 3 | Fine; painted light is better | Paint | 1 at 1K | To do |
-| Folder icons ×4 | `.icons i` | CSS | 2 | Four recoloured folders | Paint | 1 at 1K | To do |
-| Project program icons ×7 | `.explorer .selector` | Missing | 1 | Words only | Paint | 1 at 2K | To do |
+| Wallpaper | `.wall` | SVG | 3 | Good mood; simple hills | Paint | 1 at 4K | Done |
+| Bubbles ×7 | `.wall circle` | SVG | 3 | Fine; painted light is better | Paint | 1 at 1K | Done |
+| Folder icons ×4 | `.icons i` | CSS | 2 | Four recoloured folders | Paint | 1 at 1K | Done |
+| Project program icons ×7 | `.explorer .selector` | Missing | 1 | Words only | Paint | 1 at 2K | Done |
 | Window glass ×6 | `.desk-window` | CSS | 4 | Excellent | Keep |  | No change |
 | Window buttons ×18 | `.window-buttons i` | CSS | 3 | No symbols; close glow missing | Refine |  | To do |
 | Address bar arrows ×2 | `.address b` | CSS | 3 | Blue balls; no arrows | Refine |  | To do |
-| Glass orb | `.orb` | CSS | 3 | Letter K; needs normal, hover, pressed | Paint | 3 at 1K | To do |
-| Clock | `.face` | CSS | 3 | Plain dial | Combine | 1 at 1K | To do |
+| Glass orb | `.orb` | CSS | 3 | Letter K; needs normal, hover, pressed | Paint | 3 at 1K | Done |
+| Clock | `.face` | CSS | 3 | Plain dial | Combine | 1 at 1K | Done |
 | Taskbar and start menu ×2 | `.taskbar .start-menu` | CSS | 4 | Good | Keep |  | No change |
 | Lower page background | `.docs` | CSS | 3 | Repeats the sky | Refine |  | To do |
 | Panels and chips ×55 | `.skill-group li` | CSS | 4 | Good | Keep |  | No change |

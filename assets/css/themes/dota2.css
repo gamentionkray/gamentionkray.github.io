@@ -825,3 +825,14 @@ footer .footer-links {
     background: none;
   }
 }
+/* ---- painted hero ---- */
+header{background:#0c0d0f;isolation:isolate}header .scene{z-index:-1}header .scene:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 62%,#0c0d0f),linear-gradient(90deg,#0c0d0fc7,#0c0d0f00 60%)}
+.hero{height:92%;width:min(56vw,820px)}.hero img{filter:none;object-position:60% 100%}.hero:before{opacity:.5}
+.tile{background:url(../../art/dota2/tiles.webp?v=6514f711) calc(var(--i)*100%/6) 0/700% 100%;border-radius:3px;box-shadow:0 0 0 1px #ffffff4d,0 4px 10px #0009}.details .selector button[aria-pressed=true] .tile{box-shadow:0 0 0 1px #fff,0 0 22px #6fd0ffb0}
+.title .attr img,.quick .talent img{width:46px;height:46px}.quick .talent img{width:66px;height:66px;display:block}
+.show{background:#0c0d0f}.show img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;scale:1.08;transition:opacity .35s,scale .8s cubic-bezier(.2,.9,.2,1)}.show:not(:has(.on)) img:first-child,.show img.on{opacity:1;scale:1}.show:before{z-index:1}
+main>.strip .card .portrait{width:100%;height:auto;object-fit:cover;object-position:50% 6%;background:linear-gradient(120deg,#55301f,#1b3a4d)}main>.strip .card b{background:linear-gradient(#2c7f9a,#174b60)}
+footer .email{background:linear-gradient(#c5442f,#8f2a1b)!important;color:#fff!important;border-color:#ffb39f!important}
+@media(max-width:1000px){header .scene:after{background:linear-gradient(#0c0d0f99,#0c0d0f33 40%,#0c0d0f)}}
+@media(max-width:850px){header{padding-top:9.5rem}}
+@media(max-width:1000px){.hero{display:block;position:relative;right:auto;width:100%;height:370px;margin:1rem auto 0}.hero img{object-position:50% 100%}}
