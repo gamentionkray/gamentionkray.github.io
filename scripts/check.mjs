@@ -18,6 +18,8 @@ for(const t of themes){
   if(url.startsWith('#'))assert(ids.includes(url.slice(1)),`${t.file}: broken anchor ${url}`);
   else if(!/^[a-z]+:/i.test(url))assert(fs.existsSync(path.join(root,url)),`${t.file}: missing local asset ${url}`);
  }
+ for(const [,set] of html.matchAll(/srcset="([^"]+)"/g))for(const x of set.split(/,\s+/)){const url=x.split(' ')[0];assert(/\?v=[0-9a-f]{8}$/.test(url)&&fs.existsSync(path.join(root,url.split('?')[0])),`${t.file}: bad srcset ${url}`);}
+ for(const [img] of html.matchAll(/<img [^>]*assets\/art\/[^>]*>/g))assert(/ alt="/.test(img)&&/ width="\d+" height="\d+"/.test(img),`${t.file}: picture without alt or size`);
  const world=html.match(/<main id="main" class="([^"]+)"/);
  assert(world,`${t.file}: missing independently named world`);
  worlds.add(world[1]);
@@ -37,7 +39,7 @@ for(const t of themes){
  const text=html.replace(/<\/?(b|strong|em|i|span)\b[^>]*>/g,'');
  for(const f of facts)assert(text.includes(esc(f)),`${t.file}: missing "${f}"`);
  const css=path.join(root,`assets/css/themes/${t.slug}.css`);assert(fs.existsSync(css),`${t.file}: stylesheet missing`);
- for(const [,u] of fs.readFileSync(css,'utf8').matchAll(/url\(['"]?(\.\.[^'")]+)/g))assert(fs.existsSync(path.join(path.dirname(css),u)),`${t.slug}.css: missing ${u}`);
+ for(const [,u] of fs.readFileSync(css,'utf8').matchAll(/url\(['"]?(\.\.[^'")]+)/g))assert(fs.existsSync(path.join(path.dirname(css),u.split('?')[0])),`${t.slug}.css: missing ${u}`);
 }
 // Home page: a choice of every theme, never a theme itself.
 const front=fs.readFileSync(path.join(root,'index.html'),'utf8');

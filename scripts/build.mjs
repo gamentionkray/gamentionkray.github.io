@@ -9,9 +9,15 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const profile=JSON.parse(fs.readFileSync(path.join(root,'data/profile.json')));
 const themes=JSON.parse(fs.readFileSync(path.join(root,'data/themes.json')));
 const worlds=createWorlds(profile);
-const version=f=>createHash('sha1').update(fs.readFileSync(path.join(root,f))).digest('hex').slice(0,8);
+// Text is hashed without Windows line endings, so every computer builds the same addresses.
+const version=f=>{const b=fs.readFileSync(path.join(root,f));return createHash('sha1').update(/\.(css|js|svg)$/.test(f)?b.toString().replace(/\r\n/g,'\n'):b).digest('hex').slice(0,8);};
 // Any changed file gets a new address, so browsers never mix old and new copies.
-const stamp=html=>html.replace(/((?:href|src|data-face)=")(assets\/[^"?]+)"/g,(_,a,f)=>`${a}${f}?v=${version(f)}"`);
+const stamp=html=>html.replace(/(?<=["'(, ])assets\/[^\s"'?(),]+\.\w+(?=["'), ])/g,f=>`${f}?v=${version(f)}`);
+// Pictures named inside stylesheets and scripts get the same treatment, in the files themselves.
+for(const [dir,re,pre] of [['assets/css/themes',/(\.\.\/\.\.\/)(art\/[\w/.-]+?\.\w+)(\?v=\w+)?(?=['")])/g,'assets/'],['assets/js/themes',/()(assets\/art\/[\w/.-]+?\.\w+)(\?v=\w+)?(?=['"`])/g,'']])for(const f of fs.readdirSync(path.join(root,dir))){
+ const at=path.join(root,dir,f),old=fs.readFileSync(at,'utf8'),now=old.replace(re,(_,up,file)=>`${up}${file}?v=${version(pre+file)}`);
+ if(now!==old)fs.writeFileSync(at,now);
+}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 fs.writeFileSync(path.join(root,'assets/js/themes.js'),`window.PORTFOLIO_THEMES=${JSON.stringify(themes.map(t=>({...t,preview:`assets/previews/${t.slug}.webp?v=${version(`assets/previews/${t.slug}.webp`)}`})))};\n`);
 fs.writeFileSync(path.join(root,'assets/js/profile.js'),`window.PORTFOLIO_PROFILE=${JSON.stringify(profile)};\n`);
