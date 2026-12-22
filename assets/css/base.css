@@ -61,4 +61,4 @@ section,article,footer{scroll-margin-top:1.5rem}
 @media(max-width:700px){body{font-size:16px}:where(.world-nav>div){order:9;width:100%;justify-content:space-between;gap:.2rem .8rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 /* Painted scenes: the picture fills its box and the live canvas sits exactly on top. */
-:where(.scene){position:absolute;inset:0;overflow:hidden}:where(.scene>img,.scene-view){position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+:where(.scene[data-depth]){position:absolute;inset:0;overflow:hidden}:where(.scene[data-depth]>img,.scene-view){position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
