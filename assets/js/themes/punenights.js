@@ -249,7 +249,7 @@ function render(){
  let maxy=H,dx=-(road[base].curve*part),off=0;const pts=[];
  for(let n=0;n<DRAW;n++){const i=(base+n)%N,r=road[i],z1=n*SEG-part*SEG,z2=z1+SEG,p1=pr(z1,r.y0,off),p2=pr(z2,r.y1,off+dx);off+=dx;dx+=r.curve;
   const e={i,p1,p2,clip:maxy,n,ok:false};pts.push(e);if(z1<=CAM*60||p2.y>=maxy||p2.y>=p1.y)continue;e.ok=true;const lit=(i>>2)&1;
-  g.fillStyle=c.land[lit];g.fillRect(-20,p2.y,W+40,p1.y-p2.y+1);const near_=n<46&&pics.road&&ground();if(near_)lay(near_[1],p1,p2,i,n,8,0);quad(p1,p2,1.13,c.edge[lit]);quad(p1,p2,1,c.road[lit]);if(near_)lay(near_[0],p1,p2,i,n,1,1);if(lit)for(const l of [-.34,.34])strip(p1,p2,l,.018,'#ffe9b8');
+  g.fillStyle=c.land[lit];g.fillRect(-20,p2.y,W+40,p1.y-p2.y+1);const near_=n<46&&pics.road&&pics.verge&&ground();if(near_)lay(near_[1],p1,p2,i,n,8,0);quad(p1,p2,1.13,c.edge[lit]);quad(p1,p2,1,c.road[lit]);if(near_)lay(near_[0],p1,p2,i,n,1,1);if(lit)for(const l of [-.34,.34])strip(p1,p2,l,.018,'#ffe9b8');
   if(p2.f>.02){g.fillStyle=`rgba(${c.fog},${Math.min(.75,p2.f)})`;g.fillRect(-20,p2.y,W+40,p1.y-p2.y+1);}maxy=p2.y;}
  for(let n=DRAW-1;n>0;n--){const e=pts[n];if(!e)continue;const q=e.p1;if(q.s<=0)continue;
   for(const t of road[e.i].things)if(!(t.kind==='cup'&&t.got))stamp(t,q,e.clip,n);
