@@ -34,96 +34,110 @@ Markup: `scripts/worlds/pune.mjs`. Style: `art/costa/STYLE.md`. Replaced Pune Ni
 | Free roam | `#drive` | Painted car, traffic, trees, buildings, skies and ground | Done, `assets/art/costa` |
 | Loadout, radio, trophies, phone | `#skills`, `.fm`, `#education`, `.call` | Painted objects and backgrounds | Done, `assets/art/costa` |
 
+## Text contrast to check
+
+A design checker flagged possible low-contrast text in these themes on 22 December 2026. It guesses at text over gradients, so check each by eye when redoing the theme and fix anything under 4.5 to 1 (3 to 1 for large text).
+
+aero, claymorphism, desert, dieselpunk, dossier, dota2, handwritten, isometric, kanban, maximalist, minecraft, neubrutalism, pixelart, retro, risograph, rpg, skeuomorphic, studio (hover), underwater, vaporwave, weathered.
+
 ## Group A
 
-### Spatial (`spatial`)
+### Spatial (`spatial`)
+Batch one, 22 December 2026: painted and wired in. Files: `assets/art/spatial`. Style: `art/spatial/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
+
 
 Markup: `scripts/worlds/wonders.mjs`. Average score 3.3. 6 pictures, about $1.53.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Evening sky | `.env.dusk .stars` | CSS gradients | 3 | Good mood, no clouds or light | Paint | 1 at 4K | To do |
-| Hills ×3 | `.hills.h1 .hills.h2 .hills.h3` | SVG | 2 | Flat grey shapes | Paint | 3 at 4K | To do |
-| Lake | `.lake` | CSS stripes | 2 | Stripes instead of reflections | Paint | 1 at 4K | To do |
+| Evening sky | `.env.dusk .stars` | CSS gradients | 3 | Good mood, no clouds or light | Paint | 1 at 4K | Done |
+| Hills ×3 | `.hills.h1 .hills.h2 .hills.h3` | SVG | 2 | Flat grey shapes | Paint | 3 at 4K | Done |
+| Lake | `.lake` | CSS stripes | 2 | Stripes instead of reflections | Paint | 1 at 4K | Done |
 | Window glass ×6 | `.glass` | CSS blur | 4 | Convincing; add edge light | Refine |  | To do |
 | Window grab bar ×6 | `.grab i` | CSS | 4 | Right | Keep |  | No change |
 | Portrait circle | `.hello .portrait` | Photo | 4 | Natural | Keep |  | No change |
-| Project icons ×7 | `.app b` | CSS circle with a letter | 2 | Letters; need layered depth | Paint | 1 at 2K | To do |
+| Project icons ×7 | `.app b` | CSS circle with a letter | 2 | Letters; need layered depth | Paint | 1 at 2K | Done |
 | Dock icons ×6 | `.tabs-s svg` | SVG lines | 3 | Uneven detail between icons | Refine |  | To do |
 | Dock, slider, tidy button ×3 | `.dock .dial-s .tidy` | CSS | 4 | Clean; on phones the Themes button covers the last icon | Refine |  | To do |
 | Close button | `.shut` | Character | 3 | Swap for a drawn cross | Refine |  | To do |
 | Skill panels ×7 | `.skill-group` | CSS | 4 | Calm | Keep |  | No change |
 | Buttons and links ×4 | `.resume .footer-links` | CSS | 4 | Good | Keep |  | No change |
 
-### Ukiyo-e (`ukiyoe`)
+### Ukiyo-e (`ukiyoe`)
+Batch one, 22 December 2026: painted and wired in. Files: `assets/art/ukiyoe`. Style: `art/ukiyoe/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
+
 
 Markup: `scripts/worlds/play.mjs`. Average score 2.9. 14 pictures, about $2.61.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| Wave and mountain print | `.print waves()` | SVG | 3 | Good composition, but one repeated wave and no grain | Paint | 1 at 4K | To do |
-| Rising sun | `.print circle` | SVG | 3 | No colour bleed at the edge | Paint |  | To do |
+| Wave and mountain print | `.print waves()` | SVG | 3 | Good composition, but one repeated wave and no grain | Paint | 1 at 4K | Done |
+| Rising sun | `.print circle` | SVG | 3 | No colour bleed at the edge | Paint |  | Done |
 | Print border | `header` | CSS shadow | 3 | Needs a margin with real paper | Refine |  | To do |
-| Title strip | `.cart` | CSS | 3 | Plain box | Combine | 1 at 1K | To do |
+| Title strip | `.cart` | CSS | 3 | Plain box | Combine | 1 at 1K | Done |
 | KT seal | `.seal` | CSS | 3 | Too clean for a carved seal | Refine |  | To do |
-| Petals ×16 | `.petals i` | CSS | 3 | Ovals; need petal shape | Refine |  | To do |
-| Paper background | `body` | SVG noise | 3 | Stripes look mechanical | Paint | 1 at 1K | To do |
-| Project views ×7 | `.panel svg scenes` | SVG | 2 | Seven sparse sketches, unrelated to the projects | Paint | 7 at 2K | To do |
+| Petals ×16 | `.petals i` | CSS | 3 | Ovals; need petal shape | Refine |  | Done |
+| Paper background | `body` | SVG noise | 3 | Stripes look mechanical | Paint | 1 at 1K | Done |
+| Project views ×7 | `.panel svg scenes` | SVG | 2 | Seven sparse sketches, unrelated to the projects | Paint | 7 at 2K | Done |
 | Scroll border pattern | `.collection border-image` | CSS | 3 | Fine, slightly thin | Refine |  | To do |
-| Portrait print | `.self .portrait` | Photo in a frame | 2 | A plain photo in a print theme | Paint | 1 at 2K | To do |
-| Hanging scrolls and rods ×5 | `.scroll::before .scroll::after` | CSS | 2 | Striped bars; needs brocade | Combine | 2 at 1K | To do |
+| Portrait print | `.self .portrait` | Photo in a frame | 2 | A plain photo in a print theme | Paint | 1 at 2K | Done |
+| Hanging scrolls and rods ×5 | `.scroll::before .scroll::after` | CSS | 2 | Striped bars; needs brocade | Combine | 2 at 1K | Done |
 | Scroll rail | `.kake` | CSS | 3 | Fine | Refine |  | To do |
 | Skill seals ×48 | `.seals li` | CSS | 3 | Good idea; edges too perfect | Refine |  | To do |
-| Fans ×2 | `.fan` | CSS cones | 2 | Ribs look like a chart | Paint | 1 at 2K | To do |
-| Certificate roll | `.roll` | CSS | 3 | Needs wooden ends | Refine |  | To do |
+| Fans ×2 | `.fan` | CSS cones | 2 | Ribs look like a chart | Paint | 1 at 2K | Done |
+| Certificate roll | `.roll` | CSS | 3 | Needs wooden ends | Refine |  | Done |
 | Footer waves | `footer` | CSS | 4 | Authentic pattern | Keep |  | No change |
 | Wind button | `.world-nav button` | CSS | 4 | Clear | Keep |  | No change |
 
-### Cyberpunk (`cyberpunk`)
+### Cyberpunk (`cyberpunk`)
+Batch one, 22 December 2026: painted and wired in. Files: `assets/art/cyberpunk`. Style: `art/cyberpunk/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
+
 
 Markup: `scripts/worlds/light.mjs`. Average score 2.8. 6 pictures, about $1.34.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| City skyline ×2 | `.city .far .near` | SVG rectangles | 1 | Boxes and dots; reads as confetti | Paint | 3 at 4K | To do |
-| Sky glow | `header` | CSS | 3 | Fine under a painting | Refine |  | To do |
-| Rain | none yet | Missing | 1 | Brief asks for rain | Combine |  | To do |
-| Portrait | `figure .portrait` | Photo with tint | 3 | White background fights the night | Paint | 1 at 2K | To do |
+| City skyline ×2 | `.city .far .near` | SVG rectangles | 1 | Boxes and dots; reads as confetti | Paint | 3 at 4K | Done |
+| Sky glow | `header` | CSS | 3 | Fine under a painting | Refine |  | Done |
+| Rain | none yet | Missing | 1 | Brief asks for rain | Combine |  | Done |
+| Portrait | `figure .portrait` | Photo with tint | 3 | White background fights the night | Paint | 1 at 2K | Done |
 | Portrait frame ×2 | `figure::before figure::after` | CSS | 3 | One thin line | Refine |  | To do |
 | Glitch name | `h1::before h1::after` | CSS | 4 | Strong | Keep |  | No change |
 | Heading bars ×6 | `h2::after` | CSS | 4 | Good rhythm | Keep |  | No change |
-| Project tabs ×7 | `.selector button` | CSS | 3 | No project marks | Combine | 1 at 2K | To do |
+| Project tabs ×7 | `.selector button` | CSS | 3 | No project marks | Combine | 1 at 2K | Done |
 | Project panel edge | `.project-reader` | CSS clip | 3 | Good cut; add edge light | Refine |  | To do |
-| Career hexagons ×5 | `.hub .hub::before` | CSS clip | 3 | Empty; sharpen and add nodes | Refine |  | To do |
+| Career hexagons ×5 | `.hub .hub::before` | CSS clip | 3 | Empty; sharpen and add nodes | Refine |  | Done |
 | Career line ×6 | `.net::before .node::after` | CSS | 3 | Dashes are fine | Keep |  | No change |
 | Career panels ×5 | `.data` | CSS | 3 | Flat | Refine |  | To do |
 | Skill hexagons ×48 | `.hexes li .hexes span` | CSS clip | 3 | Text wraps poorly; keep live | Refine |  | To do |
-| Skill group icons ×7 | `.cluster h3` | Missing | 1 | Labels only | Refine |  | To do |
-| Access cards ×3 | `.acard` | CSS | 2 | Flat boxes | Combine | 1 at 1K | To do |
-| Card chips ×2 | `.acard i` | CSS | 2 | Yellow squares | Refine |  | To do |
+| Skill group icons ×7 | `.cluster h3` | Missing | 1 | Labels only | Refine |  | Done |
+| Access cards ×3 | `.acard` | CSS | 2 | Flat boxes | Combine | 1 at 1K | Done |
+| Card chips ×2 | `.acard i` | CSS | 2 | Yellow squares | Refine |  | Done |
 | Three signal colours ×3 | `.signal-cyan .signal-magenta .signal-yellow` | CSS variables | 4 | Must keep working over the new art | Keep |  | No change |
 | Buttons ×4 | `.brand .resume .email .visit` | CSS clip | 4 | Right | Keep |  | No change |
 
-### Neon Noir (`neonnoir`)
+### Neon Noir (`neonnoir`)
+Batch one, 22 December 2026: painted and wired in. Files: `assets/art/neonnoir`. Style: `art/neonnoir/STYLE.md`. Rows still marked "To do" are small refinements not done yet.
+
 
 Markup: `scripts/worlds/light.mjs`. Average score 2.4. 9 pictures, about $1.98.
 
 | Element | Where it is defined | How it is made now | Score | Problem or note | Decision | Pictures | Status |
 |---|---|---|---|---|---|---|---|
-| City behind the rain ×2 | `.city .far .near` | SVG rectangles | 1 | Boxes with dots | Paint | 2 at 4K | To do |
-| Wet street | `.street` | SVG rectangle | 1 | No reflections, the heart of the style | Paint | 1 at 4K | To do |
+| City behind the rain ×2 | `.city .far .near` | SVG rectangles | 1 | Boxes with dots | Paint | 2 at 4K | Done |
+| Wet street | `.street` | SVG rectangle | 1 | No reflections, the heart of the style | Paint | 1 at 4K | Done |
 | Rain | `.rain` | CSS | 3 | Good; needs two depths | Refine |  | To do |
-| Portrait and blinds | `.figure .figure::after` | Photo with stripes | 3 | Great idea; stripes hide the eyes | Combine | 1 at 2K | To do |
+| Portrait and blinds | `.figure .figure::after` | Photo with stripes | 3 | Great idea; stripes hide the eyes | Combine | 1 at 2K | Done |
 | Neon name ×2 | `.n1 .n2` | CSS glow | 4 | Convincing | Keep |  | No change |
 | Neon tube brackets and wires | `.sign` | Missing | 2 | Letters float | Refine |  | To do |
-| Open late sign | `.open` | CSS | 3 | Needs a metal frame and hooks | Combine | 1 at 1K | To do |
-| Case folder | `.project-reader` | CSS gradient | 2 | Flat brown box | Paint | 1 at 2K | To do |
+| Open late sign | `.open` | CSS | 3 | Needs a metal frame and hooks | Combine | 1 at 1K | Done |
+| Case folder | `.project-reader` | CSS gradient | 2 | Flat brown box | Paint | 1 at 2K | Done |
 | Folder tabs ×7 | `.selector button` | CSS | 3 | No paper edge | Refine |  | To do |
-| Desk objects | `.cases` | Missing | 1 | Empty dark space around the file | Paint | 1 at 2K | To do |
-| Project evidence marks ×7 | `.cases` | Missing | 1 | No picture for any project | Paint | 1 at 2K | To do |
+| Desk objects | `.cases` | Missing | 1 | Empty dark space around the file | Paint | 1 at 2K | Done |
+| Project evidence marks ×7 | `.cases` | Missing | 1 | No picture for any project | Paint | 1 at 2K | Done |
 | Career rows ×5 | `.job` | CSS | 3 | Fine | Keep |  | No change |
-| Skill frames ×7 | `.skill-group` | CSS | 3 | Need tube ends | Refine |  | To do |
-| Lights-on version | `body.noir-light` | CSS | 2 | Hero barely changes when lights go on | Paint | 1 at 4K | To do |
+| Skill frames ×7 | `.skill-group` | CSS | 3 | Need tube ends | Refine |  | Done |
+| Lights-on version | `body.noir-light` | CSS | 2 | Hero barely changes when lights go on | Paint | 1 at 4K | Done |
 | Buttons ×2 | `.world-nav button .resume` | CSS | 4 | Good | Keep |  | No change |
 
 ### Underwater (`underwater`)
