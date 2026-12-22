@@ -154,6 +154,13 @@ for(const handle of $$('.window-handle,.sticker-work h3,.drag>.grip')){
 if(!reduced)$$('.foil').forEach(c=>c.addEventListener('pointermove',ev=>{const r=c.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;c.style.setProperty('--rx',((.5-y)*9).toFixed(2)+'deg');c.style.setProperty('--ry',((x-.5)*9).toFixed(2)+'deg');c.style.setProperty('--foil',(x*220+y*140).toFixed(0)+'deg');}));
 $$('.foil').forEach(c=>c.addEventListener('pointerleave',()=>['--rx','--ry','--foil'].forEach(v=>c.style.removeProperty(v))));
 
+// Mind map: hand-drawn spokes from the centre to every branch.
+const mind=$('.mind');
+if(mind){
+ const draw=()=>{const svg=$('.spokes',mind),o=mind.getBoundingClientRect(),m=$('.me',mind).getBoundingClientRect(),cx=m.x+m.width/2-o.x,cy=m.y+m.height/2-o.y;svg.replaceChildren(...$$('.branch',mind).map((b,i)=>{const r=b.getBoundingClientRect(),x=r.x-o.x,y=r.y-o.y,tx=Math.max(x+34,Math.min(x+r.width-34,cx)),ty=Math.max(y+24,Math.min(y+r.height-24,cy)),p=document.createElementNS('http://www.w3.org/2000/svg','path'),k=i%2?16:-16;p.setAttribute('d',`M${cx} ${cy}Q${(cx+tx)/2+k} ${(cy+ty)/2-k} ${tx} ${ty}`);p.style.stroke=getComputedStyle(b).getPropertyValue('--b');return p;}));};
+ new ResizeObserver(draw).observe(mind);document.fonts?.ready.then(draw);
+}
+
 // App views on the phone theme.
 const views=$$('.view');
 if(views.length){
