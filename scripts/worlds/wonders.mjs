@@ -10,7 +10,7 @@ export default h=>{
 <header class="mast"><p class="only only-web1 ticker" aria-hidden="true"><span>*** Welcome to my home page *** Best viewed with your eyes open *** Drag the year at the top to see what happens ***</span></p><div class="who">${name()}${intro()}<p class="cta">${resume()}</p><p class="only only-web1 counter">You have opened this page <b data-visits>1</b> time(s)</p><form class="only only-future ask"><label for="tm-ask">Ask this page about a technology</label><div><input id="tm-ask" autocomplete="off" placeholder="React"><button>Ask</button></div><p class="ask-answer" role="status">Try React, Python or PostgreSQL.</p></form></div><div class="pic">${image()}<b class="only only-web2 burst" aria-hidden="true">BETA!</b></div></header>
 <aside class="thatyear"><p class="ty-year" data-ty-year>1995</p><div aria-live="polite"><p data-ty-web>JavaScript appears for the first time.</p><p data-ty-me></p></div></aside>
 <div class="aboutbox">${about()}</div>
-${works('My projects')}${career('My jobs')}${skills('Things I know')}${learning('My schools')}${contact('Send me an e-mail')}</div></div></main>`,
+${works('My projects','',(x,i)=>`<i class="fl" style="--i:${i}" aria-hidden="true"></i>`)}${career('My jobs')}${skills('Things I know')}${learning('My schools')}${contact('Send me an e-mail')}</div></div></main>`,
 
  spatial:()=>{
   const win=(id,a,title,body,cl='')=>`<section class="pane ${cl}" ${id?`id="${id}" `:''}data-pane="${title}" style="--a:${a}"><div class="glass">${body}</div><div class="grab" aria-hidden="true"><i></i></div></section>`;

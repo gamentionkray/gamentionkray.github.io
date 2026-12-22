@@ -2453,3 +2453,12 @@ html[data-travel=back]::view-transition-new(root) {
     animation: none !important;
   }
 }
+
+/* Painted pieces of each era */
+.fl{display:none}
+[data-era=flash] .mast{background:linear-gradient(100deg,#0a1420f2 30%,#0a142066 68%),url(../../art/timemachine/splash.webp?v=44448819) 60% 50%/cover}
+[data-era=skeuo] .world-nav,[data-era=skeuo] .mast,[data-era=skeuo] #contact{background:linear-gradient(#5a2c10b8,#4a2008d9),url(../../art/timemachine/leather.webp?v=a9fdaf9c) 0 0/300px}
+[data-era=flat] .fl{display:block;width:120px;aspect-ratio:1;margin-bottom:1rem;background:url(../../art/timemachine/flat.webp?v=cb8faf4c) calc(var(--i)*100%/6) 0/700% 100% no-repeat}
+[data-era=startup] .aboutbox:before,[data-era=future] .aboutbox:before{content:"";display:block;width:min(560px,100%);aspect-ratio:1951/1344;margin:0 auto 1.5rem;background:url(../../art/timemachine/startup.webp?v=8a1be343) 50%/contain no-repeat}
+[data-era=future] .aboutbox:before{aspect-ratio:1986/1208;background-image:url(../../art/timemachine/future.webp?v=fb25c8d7);animation:floaty 9s ease-in-out infinite alternate}@keyframes floaty{to{translate:0 -18px;rotate:2deg}}
+@media(prefers-reduced-motion:reduce){[data-era=future] .aboutbox:before{animation:none}}
