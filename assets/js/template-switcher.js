@@ -23,7 +23,7 @@ class PortfolioThemePicker extends HTMLElement {
   </style><button class="launch" type="button" aria-haspopup="dialog" aria-controls="theme-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Themes</span></button><dialog id="theme-dialog" aria-labelledby="picker-title" aria-describedby="picker-description"><div class="head"><div class="title-row"><h2 id="picker-title">Choose your perspective.</h2><button class="close" type="button" aria-label="Close theme picker">×</button></div><p class="intro" id="picker-description">The same work, ${themes.length} ways to explore it. All themes work on your phone.</p><label class="search-label" for="theme-search">Find a theme</label><input id="theme-search" type="search" placeholder="Try Terminal, Newspaper, Blueprint…" autocomplete="off"></div><div class="filters" role="group" aria-label="Theme categories"></div><p class="count" role="status" aria-live="polite"></p><div class="results" aria-label="Available themes"></div><div class="foot">Viewing: <strong>${active.name}</strong> · <a href="themes.html">Browse all themes</a></div></dialog>`;
   const dialog=root.querySelector('dialog'), search=root.querySelector('input'),results=root.querySelector('.results'),filters=root.querySelector('.filters');
   const launch=root.querySelector('.launch');
-  if(current==='mobile')launch.style.bottom='82px';
+
   function render(){
    const visible=themes.filter(t=>(category==='All'||t.category===category)&&`${t.name} ${t.description} ${t.category}`.toLowerCase().includes(query));
    results.replaceChildren();

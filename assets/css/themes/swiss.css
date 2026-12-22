@@ -1,0 +1,19 @@
+/* swiss */
+main{max-width:1400px;position:relative;padding-inline:clamp(1.1rem,3vw,2.5rem)}
+.world-nav{padding-inline:clamp(1.1rem,3vw,2.5rem);font-weight:700}.world-nav a{text-decoration:none}.world-nav a:hover{color:var(--accent)}.world-nav button{border-width:2px}
+h1,h2,h3{font-weight:700;letter-spacing:-.045em}
+.poster{position:relative;background:var(--accent);color:#fff;margin-inline:calc(clamp(1.1rem,3vw,2.5rem)*-1);padding:2rem clamp(1.1rem,3vw,2.5rem);min-height:min(820px,calc(100vh - 68px));display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:1fr auto;overflow:hidden}
+.poster h1{grid-column:1/-1;font-size:clamp(4.2rem,18vw,17rem);line-height:.8;letter-spacing:-.07em;margin:0 0 0 -.05em;align-self:start;position:relative;z-index:1}
+.arcs{position:absolute;right:-9%;bottom:-24%;width:min(68%,900px);max-width:none;color:#20201d}
+.poster-text{grid-column:1/6;position:relative;z-index:1;font-size:1.15rem;line-height:1.35}.poster .role{font-weight:700;margin:0}.poster-side{position:absolute;right:clamp(1.1rem,3vw,2.5rem);top:2.2rem;font-weight:700;line-height:1.25;text-align:right}
+h2{font-size:clamp(3rem,8vw,7rem);line-height:.9;margin-bottom:2.5rem}
+.work,.job{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;border-top:4px solid var(--fg);padding:.8rem 0 2.5rem}
+.work-meta{grid-column:1/4;grid-row:1/9;font-weight:700}.work h3{grid-column:4/8;grid-row:1/9;font-size:clamp(2rem,3.6vw,3.4rem);line-height:.95}.work>:not(.work-meta):not(h3){grid-column:8/-1;margin-bottom:.5rem}.subtitle{font-weight:700;color:var(--accent)}
+.work:hover h3{color:var(--accent)}.stack{gap:0 1em;font-weight:700;font-size:.9rem}
+.job .dates{grid-column:1/4;font-size:clamp(1.3rem,2.2vw,2rem);font-weight:700;line-height:1;letter-spacing:-.04em}.job-body{grid-column:4/-1;display:grid;grid-template-columns:4fr 5fr;column-gap:1.5rem;align-content:start}.job-body>*{grid-column:1}.job-body .points{grid-column:2;grid-row:1/6;list-style:none;padding:0}.jobs{gap:0}.job h3{font-size:1.7rem;margin:0}.job-body .context{margin-bottom:.6rem}
+.skill-groups{grid-template-columns:repeat(4,1fr);gap:0 1.5rem}.skill-group{border-top:4px solid var(--fg);padding:.7rem 0 2rem}.skill-group .stack{display:block;font-weight:400;font-size:1rem}.skill-group h3{color:var(--accent);letter-spacing:-.02em;font-size:1.2rem}
+.learning{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem}.learning h2{grid-column:1/-1}.degrees{grid-column:1/7}.certs{grid-column:7/-1}.degree,.certs{border-top:4px solid var(--fg);padding-top:.7rem}.certs ul{list-style:none;padding:0}
+footer{background:#20201d;color:#f5f3eb;margin-inline:calc(clamp(1.1rem,3vw,2.5rem)*-1);padding:3rem clamp(1.1rem,3vw,2.5rem) 8rem}footer .email{font-size:clamp(1.2rem,5vw,4.5rem);font-weight:700;letter-spacing:-.04em;color:#ff5b45}
+.grid-overlay{display:none;position:absolute;inset:0 clamp(1.1rem,3vw,2.5rem);grid-template-columns:repeat(12,1fr);gap:1.5rem;pointer-events:none;z-index:5}.grid-overlay i{background:#0a7cff2b}.grid .grid-overlay{display:grid}
+.abt .about{font-size:clamp(1.5rem,4vw,3.6rem);line-height:1.050;font-weight:700;letter-spacing:-.045em;max-width:24em}
+@media(max-width:800px){.poster{min-height:600px}.poster h1{margin-top:4.5rem}.poster-text{grid-column:1/-1;margin-top:3rem}.arcs{width:120%;bottom:-10%;right:-50%;opacity:.9}.poster-text{background:var(--accent);padding:.8rem .8rem 0 0;width:min(100%,21rem)}.work>*,.work>:not(.work-meta):not(h3),.job>*,.work-meta{grid-column:1/-1!important;grid-row:auto}.job-body{display:block}.skill-groups{grid-template-columns:1fr 1fr}.learning{display:block}}

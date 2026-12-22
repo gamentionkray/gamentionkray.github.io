@@ -1,0 +1,21 @@
+/* scientific */
+@font-face{font-family:'stix-two-text';src:url('../../fonts/stix-two-text-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'stix-two-text';src:url('../../fonts/stix-two-text-400i.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'stix-two-text';src:url('../../fonts/stix-two-text-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+:root{--body:'stix-two-text',var(--serif);--display:var(--body)}
+body{background:#d8d9d6;font-size:16.5px;line-height:1.420;counter-reset:sec}
+.world-nav{background:#33383a;color:#f4f4f0;font-family:var(--sans);font-size:.9rem}.world-nav a{text-decoration:none}.world-nav button{border-color:#ffffff70;padding:.4rem .8rem}
+main{max-width:1000px;padding:2.5rem 1rem 6rem}.sheet{background:#fffefb;padding:clamp(1.5rem,7vw,5rem);box-shadow:0 2px 14px #0003;position:relative;color:#151515}
+.sheet header{text-align:center}h1{font-size:clamp(1.7rem,3.8vw,2.45rem);font-weight:400;line-height:1.200;margin-bottom:1.2rem}.authors{font-size:1.25rem;margin:0 auto}.affil{margin:.2rem auto 2rem;font-style:italic}
+.abstract{max-width:39rem;margin:0 auto 2.5rem;text-align:justify;hyphens:auto;font-size:.96em}.abstract h2{text-align:center;font-size:1rem;margin-bottom:.4rem;font-weight:700}
+.cols{columns:2;column-gap:2.3rem;text-align:justify;hyphens:auto}section{margin:0 0 1.5rem}h2,h3{text-align:left}
+.cols section>h2{counter-increment:sec;counter-reset:sub;font-size:1.3rem;font-weight:700;margin:0 0 .7rem;break-after:avoid}.cols section>h2:before{content:counter(sec) "\2003"}
+.work h3,.job h3{counter-increment:sub;font-size:1.05rem;margin:0 0 .15rem;break-after:avoid}.work h3:before,.job h3:before{content:counter(sec) "." counter(sub) "\2002"}
+.work-meta{display:none}.work,.job{margin-bottom:1.1rem}.subtitle,.job .role,.context{font-style:italic;font-weight:400;margin:0 0 .3rem}.work p,.job p{margin-bottom:.3rem}.desc,.detail{display:inline}.detail:before{content:" "}.jobs{display:block}.stack{display:block;margin:.3rem 0 .5rem;font-size:.92em;text-align:left}.stack li{display:inline}.stack li+li:before{content:", "}.work .stack:before,.job .stack:before{content:"Implemented with ";font-style:italic}
+.points{margin:.3rem 0;padding-left:1.1rem}.points li{margin:0}.link{min-height:0;color:#1a4c86}
+figure{margin:1.2rem 0;break-inside:avoid;text-align:center}figcaption{font-size:.9em;text-align:left}
+.skill-groups{display:block;border-block:2px solid;padding:.4rem 0;break-inside:avoid}.skill-groups:before{content:"Table 1. Languages, frameworks and platforms.";display:block;border-bottom:1px solid;padding-bottom:.3rem;margin-bottom:.3rem;font-size:.92em}.skill-group{display:grid;grid-template-columns:7.5rem 1fr;gap:.6rem}.skill-group h3{font-size:.92em;font-weight:700;margin:.15rem 0}.skill-group .stack{margin:.15rem 0}
+.degrees{display:block}.degree{margin-bottom:.7rem}.degree h3{font-size:1em;margin:0}.degree p{display:inline}.degree p+p:before{content:" "}.certs h3{font-size:1.3rem;margin:1.2rem 0 .6rem}.certs ul{list-style:none;padding:0;counter-reset:ref;font-size:.94em}.certs li{counter-increment:ref;padding-left:2rem;text-indent:-2rem;text-align:left}.certs li:before{content:"[" counter(ref) "]";display:inline-block;width:2rem;text-indent:0}
+footer{break-inside:avoid;border-top:1px solid;padding-top:.6rem;text-align:left}footer h2{font-size:1rem;margin-bottom:.2rem}footer .email{font-size:1rem}.footer-links{gap:0 1rem}.place{display:none}
+.note{display:none;position:absolute;right:-1rem;width:180px;background:#fff3a3;color:#222;font:italic 1rem/1.300 var(--body);padding:.8rem;box-shadow:0 3px 8px #0003;rotate:1.5deg}.n1{top:18rem}.n2{top:44rem;right:auto;left:-1rem;rotate:-1.5deg}.annotations .note{display:block}.annotations .desc{background:linear-gradient(transparent 12%,#fff0808f 12% 88%,transparent 88%)}
+@media(max-width:760px){.cols{columns:1;text-align:left}main{padding:0}.sheet{box-shadow:none;padding-bottom:7rem}.note{position:static;width:auto;margin-top:1rem}}
