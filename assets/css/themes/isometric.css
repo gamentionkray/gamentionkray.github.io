@@ -26,3 +26,6 @@ body{transition:background-color .8s}.evening{background:linear-gradient(#101a3c
 
 /* Measured contrast fixes */
 .role{color:#a92350}.evening :is(.job,.project-reader) .role{color:#a92350}
+
+/* Last refinements */
+body{background-image:radial-gradient(ellipse 190px 34px at 18% 210px,#fffc,#0000 70%),radial-gradient(ellipse 130px 30px at 24% 192px,#fffc,#0000 70%),radial-gradient(ellipse 230px 36px at 84% 130px,#ffffffb3,#0000 70%),linear-gradient(#bfe3ff,#eaf6ff 900px)}

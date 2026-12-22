@@ -601,3 +601,6 @@ html:not(.js) .dock {
 
 /* Measured contrast fixes */
 .world-nav{background:linear-gradient(#141c3ab8,#141c3a00)}.world-nav a{color:#fff}.stack li{background:#141c3a59}
+
+/* Last refinements */
+.glass{border:1px solid #ffffff47;border-bottom-color:#ffffff1f}

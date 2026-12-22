@@ -26,3 +26,6 @@ body{background:#2c352f}body:before{content:"";position:fixed;inset:0;z-index:-1
 
 /* Measured contrast fixes */
 .world-nav .brand{color:#fff}
+
+/* Last refinements */
+.stampd{mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.35' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 7'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/200px}.ex{padding-left:2.1rem;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);background:radial-gradient(circle at 20px 50%,#f1e6cd 0 4.500px,#0000 5px),#b3261c}.redacted :is(.detail,.context,.kw,.degree p,dd):not(:hover){background:repeating-linear-gradient(2deg,#111 0 7px,#1d1c1b 8px 9px)}

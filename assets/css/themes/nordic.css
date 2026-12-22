@@ -31,3 +31,6 @@ figure>div,.pr1>div{background:#fbfaf4;outline:0;padding:22px}figure>div img{wid
 @media(max-width:900px){.hut:nth-of-type(n)>.home{width:92px;left:-103px;top:-18px}.rail{padding-right:0}.tool{width:84px;top:-2px}.rail h3{padding-right:90px;min-height:3.4rem}}
 @media(max-width:760px){.fjord{height:min(88svh,720px)}.fjord .scene img{object-position:93% 100%}.mk{width:120px}}
 .fjord>.scene{position:absolute;inset:0;max-width:none;margin:0;padding:0}
+
+/* Last refinements */
+.sun{filter:drop-shadow(0 0 14px var(--sun))}.books li{background-image:linear-gradient(90deg,#0003,#ffffff26 6px,#0000 14px calc(100% - 26px),#ffffff59 calc(100% - 22px) calc(100% - 20px),#0000 calc(100% - 18px))}

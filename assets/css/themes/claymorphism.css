@@ -28,3 +28,6 @@ footer{background:#ffd45e;border-radius:60px;padding:3rem 2.5rem;margin:3rem 0 8
 .js:not(.warm) :is(.ball,.grp){background-image:none}
 @media(max-width:900px){.shape{width:140px}.hills{margin-bottom:-2.6rem}}
 @media(max-width:420px){.world-nav{padding:.6rem 1.1rem}.world-nav .brand{font-size:1.25rem}.world-nav button{padding-inline:.9rem;font-size:.9rem}}
+
+/* Last refinements */
+.string{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 30'%3E%3Cpath d='M0 6Q60 30 120 6' fill='none' stroke='%23a9a0f5' stroke-width='7'/%3E%3C/svg%3E") 0 72px/120px 30px repeat-x local}button:active,.resume:active,.visit:active{translate:0 3px;scale:.97;filter:brightness(.95)}

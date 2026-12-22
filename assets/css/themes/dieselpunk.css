@@ -35,3 +35,6 @@ header{overflow:clip}
 
 /* Measured contrast fixes */
 .job .role{color:#ffd09a}
+
+/* Last refinements */
+.world-nav{border-image:linear-gradient(90deg,#6b4a1c,#f0cf86 22%,#a87a35 48%,#f5dc9d 74%,#6b4a1c) 1}

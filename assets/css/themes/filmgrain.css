@@ -28,3 +28,6 @@ footer{background:#0c0b0a;color:#e9e6dd;margin:3rem calc(50% - 50vw) 0;padding:4
 .can{grid-template-columns:132px 1fr}.can>i{height:150px;margin-right:-22px;border-radius:0;background:url(../../art/filmgrain/cans.webp?v=04c1ad71) calc(var(--i)*100%/6) 0/700% 100% no-repeat;background-size:700% auto;background-position-y:50%}.can>i:before{content:none}.can>div{padding-left:2rem}
 .js:not(.warm) :is(.can>i,.win){background-image:none}
 @media(max-width:800px){.print{grid-template-columns:minmax(0,1fr)}.strips .loupe{width:26%;right:12%;bottom:3.2%}.strips .pencil{width:14%;right:2%;bottom:3.6%}}
+
+/* Last refinements */
+.strips [aria-pressed=true]:after{border-width:4px 5px 6px 4px;border-radius:44% 56% 41% 59%/60% 43% 57% 40%;box-shadow:inset 2px -1px 0 -1px var(--pen)}

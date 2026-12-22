@@ -26,3 +26,6 @@ h2{font-size:clamp(3.8rem,11vw,9rem);line-height:.9;color:#c4126a;text-shadow:7p
 .work .ink i:nth-child(2){background:radial-gradient(circle,var(--pk) 58%,#ff48a066 62%) 0 0/7px 7px;mask:url(../../art/risograph/fill.webp?v=9e3d600c) var(--m);translate:9px 7px}.work:nth-child(even) .ink i:nth-child(2){background:radial-gradient(circle,var(--tl) 58%,#00a19a66 62%) 0 0/7px 7px}
 .work .ink i:nth-child(3){background:#13304a;mask:url(../../art/risograph/line.webp?v=bfa6c1ba) var(--m)}
 .work:hover .ink i:nth-child(2){translate:-12px 12px}.overprint .work .ink i:nth-child(1){translate:40px -22px;rotate:10deg}.overprint .work .ink i:nth-child(2){translate:-26px 20px}.overprint .work .ink i:nth-child(3){translate:12px -8px}
+
+/* Last refinements */
+.skill-group .stack li,.skill-group h3{background:#f4efe2;box-shadow:0 0 0 3px #f4efe2;width:fit-content}
