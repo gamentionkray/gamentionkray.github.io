@@ -36,3 +36,5 @@ header .scene img{object-position:60% 60%}
 @media(min-width:851px){.fan{clip-path:none;aspect-ratio:900/545;background:url(../../art/ukiyoe/fan-1.webp?v=46bf8852) 50%/contain no-repeat;padding:11% 22% 0}.fan:nth-child(2){background-image:url(../../art/ukiyoe/fan-2.webp?v=142a98ba)}}
 @media(min-width:851px){.fans{margin-inline:-3rem;gap:.5rem}.fan{padding:9.5% 25% 0;line-height:1.2}.fan h3{font-size:1.2rem;margin-bottom:.2rem}.fan p{font-size:.84rem;margin:0}}
 @media(min-width:851px) and (max-width:1250px){.fans{grid-template-columns:minmax(0,680px);justify-content:center}}
+/* The words sit under the painted fans, so they stay large and clear of the leaves. */
+@media(min-width:851px){.fans{margin-inline:0;gap:2.5rem}.fan,.fan:nth-child(2){aspect-ratio:auto;background-position:50% 0;background-size:100% auto;padding:62% 1rem 0;line-height:1.45}.fan h3{font-size:1.6rem;margin-bottom:.4rem}.fan p{font-size:1.05rem}}
