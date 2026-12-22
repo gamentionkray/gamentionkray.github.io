@@ -4,6 +4,8 @@
 const p=window.PORTFOLIO_PROFILE,theme=document.documentElement.dataset.theme;
 if(!p)return;
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],body=document.body;
+// Heavy pictures below the first screen wait for the first sign of a visitor (see .warm in the theme styles).
+const warm=()=>document.documentElement.classList.add('warm');for(const t of ['scroll','pointerdown','keydown'])addEventListener(t,warm,{once:true,passive:true});if(location.hash||scrollY>0)warm();
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,behavior=reduced?'instant':'smooth';
 const storage={get:(k,f)=>{try{return JSON.parse(localStorage.getItem('kt-'+k))??f;}catch{return f;}},set:(k,v)=>{try{localStorage.setItem('kt-'+k,JSON.stringify(v));return true;}catch{return false;}}};
 const text=(s,v)=>{const el=$(s);if(el)el.textContent=v;};

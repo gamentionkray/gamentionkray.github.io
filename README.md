@@ -1,5 +1,5 @@
 # Krishna Thorat portfolio
-47 independent static theme worlds hosted on GitHub Pages. Each renderer owns its structure and interaction; shared facts live in data/profile.json.
+50 independent static theme worlds hosted on GitHub Pages. Each renderer owns its structure and interaction; shared facts live in data/profile.json.
 
 ## Build and check
 - `npm run build`: regenerates all HTML, browser data and the home page.
