@@ -2,9 +2,12 @@
 45 independent static theme worlds hosted on GitHub Pages. Each renderer owns its structure and interaction; shared facts live in data/profile.json.
 
 ## Build and check
-- `npm run build`: regenerates all HTML, browser data and the theme directory.
+- `npm run build`: regenerates all HTML, browser data and the home page.
 - `npm test`: checks content coverage, anchors, assets and unique IDs.
 - `node scripts/browser-check.cjs`: Playwright interaction checks. Install Playwright first; set PORTFOLIO_BROWSER to a Chromium path when needed.
+
+## Home page
+index.html lets visitors choose a theme. Its layout is in scripts/home.mjs and assets/css/home.css; the four suggested routes are listed in scripts/build.mjs.
 
 ## Theme implementation
 - scripts/worlds.mjs: shared factual atoms (projects, career, skills, contact).
